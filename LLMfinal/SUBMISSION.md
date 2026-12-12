@@ -1,6 +1,6 @@
 # LLMfinal 제출 자료 안내
 
-2026-12-12 정리. 프로젝트 이름은 MineAssist다. 제출 경로는 공개 과제 저장소 `abdhsdla3-sudo/MineAssist-LLMfinal`의 기본 브랜치에 있는 `LLMfinal/`이다. 빌드와 학습 데이터 검사 명령은 해당 폴더 안에서 실행한다.
+2026-12-12 정리. 프로젝트 이름은 MineAssist다. 제출 경로는 공개 과제 저장소 `abdhsdla3-sudo/LLMfinal`의 기본 브랜치에 있는 `LLMfinal/`이다. 빌드와 학습 데이터 검사 명령은 해당 폴더 안에서 실행한다.
 
 ## 코드와 데이터 위치
 
