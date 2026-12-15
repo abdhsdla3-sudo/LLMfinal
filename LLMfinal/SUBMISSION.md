@@ -52,7 +52,13 @@
 - 복원한 평가·학습 기록, 어댑터, 발표 PPTX 63개 파일의 SHA-256·크기를 [목록](docs/knowledge/evidence/model-size-2026-12-06/recovery-manifest.json)으로 기록했다.
 - `python -X utf8 tools\verify_submission.py`로 해시와 기존 평가 집계를 다시 확인할 수 있다. GPU·Ollama·추가 라이브러리가 필요하지 않다. 학습 데이터는 기존 검사 도구로 별도 확인한다.
 - 제출 폴더에서 `gradlew.bat check build --no-daemon --console=plain`이 통과했다. 백엔드 365개·Java·배포 JAR 검사와 빌드를 확인했고, [같은 빌드 실행 파일](artifacts/runtime/README.md)을 포함했다. [검증 결과](docs/reproduction/submission-verification-2026-12-15.json), [원본 집계 재검사 결과](docs/reproduction/recovered-artifacts-2026-12-15.json)를 보관한다.
-- 이번 보완은 원본 자료 복원과 기존 결과 재집계다. 새 모델 학습·답변 생성·독립 성능 평가를 수행한 것으로 표시하지 않는다.
+- 위 원본 복원 단계는 기존 결과의 확보·재집계이며 새 추론 결과로 표시하지 않는다. 실제 게임·모델 답변 검증은 다음 추가 단계에서 별도로 수행했다.
+
+### 2026-12-15 추가: 실제 게임·4B·8B 연결 재현
+
+위 원본 복원 검사 후 실제 게임 실행 재현을 추가했다. [교수자용 준비·실행 절차](docs/REPRODUCE_FOR_GRADING.md)와 [모델별 실제 답변·게임 화면·원본 요청](docs/reproduction/game-models-2026-12-15/README.md)을 제공한다. K 질문 창 입력부터 실제 백엔드·선택 모델을 거쳐 게임의 채팅·HUD에 답변이 도착하는 경로를 검사한다.
+
+기존 빌드·게임 설정이 없는 새 소스 폴더에서도 수행하되, Java·Python·Gradle 의존성 캐시·Ollama 및 설치 모델은 같은 데스크탑 환경을 사용한다. 새로운 PC 전체 설치, 61문항 정확도 재측정, QLoRA 재학습을 완료한 것으로 해석하지 않는다. 깊게 중첩된 경로에서 Fabric 초기화 오류가 발생해, 짧은 Windows 작업 경로를 재현 절차에 명시했다.
 
 ## 외부 자료와 기여 범위
 

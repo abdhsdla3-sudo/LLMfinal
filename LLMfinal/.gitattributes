@@ -5,3 +5,5 @@ training/**/*.json text eol=lf
 docs/knowledge/evidence/model-size-2026-12-06/** -text whitespace=-blank-at-eol,-blank-at-eof
 artifacts/pick-v4-adapter/** -text whitespace=-blank-at-eol,-blank-at-eof
 docs/presentation/original/*.pptx -text
+# Keep captured model requests, logs and screenshots byte-identical to the published evidence.
+docs/reproduction/game-models-2026-12-15/** -text whitespace=-blank-at-eol,-blank-at-eof

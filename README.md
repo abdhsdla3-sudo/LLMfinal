@@ -2,6 +2,8 @@
 
 [LLMfinal](LLMfinal/)에 제출용 코드, 학습 데이터, 발표 PDF와 재현 기록을 담았다.
 
+**실행 재현:** [교수자용 준비·실행 절차](LLMfinal/docs/REPRODUCE_FOR_GRADING.md) · [실제 게임의 4B·8B 답변·화면](LLMfinal/docs/reproduction/game-models-2026-12-15/README.md)
+
 - [제출 자료와 검증 결과](LLMfinal/SUBMISSION.md)
 - [빌드와 실행 방법](LLMfinal/docs/DEVELOPMENT_ENVIRONMENT.md)
 - [4B 보완 발표 PDF](LLMfinal/docs/presentation/4B-update/MineAssist-4B-보완발표.pdf)

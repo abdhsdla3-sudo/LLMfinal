@@ -11,6 +11,8 @@ fabric/run/
 out/
 *.iml
 *.log
+# Explicitly published, path-redacted game reproduction evidence.
+!docs/reproduction/game-models-2026-12-15/**/*.log
 __pycache__/
 *.pyc
 

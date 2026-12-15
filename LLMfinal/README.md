@@ -4,6 +4,8 @@
 
 [LLMfinal 제출 자료 안내](SUBMISSION.md) · [고정 학습 데이터와 검사 방법](training/README.md)
 
+**교수자 실행 재현:** [새 소스 폴더에서 준비·실행하기](docs/REPRODUCE_FOR_GRADING.md) · [실제 게임 4B·8B 답변과 캡처](docs/reproduction/game-models-2026-12-15/README.md)
+
 [4B 변경 사항 보완 발표 PDF](docs/presentation/4B-update/MineAssist-4B-보완발표.pdf) · [발표자료 구성과 배경](docs/presentation/4B-update/README.md)
 
 [기존 13쪽 발표 PPTX](docs/presentation/original/MineAssist-프로젝트발표본.pptx) · [원본 평가·학습 로그](docs/knowledge/evidence/model-size-2026-12-06/README.md) · [학습된 4B 어댑터](artifacts/pick-v4-adapter/README.md)

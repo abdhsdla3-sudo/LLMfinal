@@ -108,6 +108,23 @@ if (providers.gradleProperty('modelGameTests').isPresent()) {
 	}
 }
 
+// Submission smoke test uses its own local Backend and a disposable test world.
+if (providers.gradleProperty('submissionModelGameTests').isPresent()) {
+	if (!providers.gradleProperty('clientGameTests').isPresent()
+		|| ['modelGameTests', 'offlineGameTests', 'managedBackendGameTests'].any { providers.gradleProperty(it).isPresent() }) {
+		throw new GradleException('submissionModelGameTests requires clientGameTests without other Backend test modes')
+	}
+	def port = providers.gradleProperty('submissionBackendPort').getOrElse('18765').toInteger()
+	if (port < 1024 || port > 65535) { throw new GradleException('Invalid submission Backend port') }
+	def selectedModel = providers.gradleProperty('submissionModel').getOrElse('')
+	if (!selectedModel) { throw new GradleException('submissionModel is required') }
+	loom.runs.configureEach {
+		vmArg '-Dmineassist.test.submission=true'
+		vmArg "-Dmineassist.backendUrl=http://127.0.0.1:${port}"
+		vmArg "-Dmineassist.test.expectedModel=${selectedModel}"
+	}
+}
+
 processResources {
 	inputs.property 'version', project.version
 

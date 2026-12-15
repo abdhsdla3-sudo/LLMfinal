@@ -1,0 +1,24 @@
+{
+  "models": [
+    {
+      "name": "mineassist-qwen3-4b:pick-v4-q4_K_M",
+      "model": "mineassist-qwen3-4b:pick-v4-q4_K_M",
+      "size": 3888056893,
+      "digest": "6180fc070fb652e3ec2ffeb8196883b94cef3296b3bb321fc71786fd6310c22f",
+      "details": {
+        "parent_model": "",
+        "format": "gguf",
+        "family": "qwen3",
+        "families": [
+          "qwen3"
+        ],
+        "parameter_size": "4.0B",
+        "quantization_level": "Q4_K_M"
+      },
+      "expires_at": "2026-12-15T14:22:31.6349026+09:00",
+      "size_vram": 3888056893,
+      "context_length": 8192,
+      "runner": "llamacpp"
+    }
+  ]
+}

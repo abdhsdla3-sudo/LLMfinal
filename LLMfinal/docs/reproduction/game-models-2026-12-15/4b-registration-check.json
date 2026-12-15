@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "ggufSha256": "5e70d895cc24f78760f0cab10c301fb145889e7e866ab54399a5247391b83ec5",
+  "ggufBytes": 2497278912,
+  "method": "Released-GGUF validation and actual ollama create under a temporary new tag",
+  "details": {
+    "parent_model": "pick-v4-4b-q4_K_M.gguf",
+    "format": "gguf",
+    "family": "qwen3",
+    "families": [
+      "qwen3"
+    ],
+    "parameter_size": "4.0B",
+    "quantization_level": "Q4_K_M",
+    "runner": "llamacpp"
+  },
+  "cleanup": "Temporary tag removed; existing model tags preserved"
+}

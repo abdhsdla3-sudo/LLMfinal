@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-15",
+  "baselineCommit": "1307e3da134584a813f4dd392350cfd068f477ae",
+  "freshSource": true,
+  "preExistingBuildOrGameSettingsCopied": false,
+  "existingGlobalGradleDependencyCacheUsed": true,
+  "installedOllamaModelsUsed": true,
+  "freshSourceRootCharacters": 39,
+  "longPathFailureRootCharacters": 65,
+  "sourceHashPolicy": "SHA-256 after CRLF-to-LF normalization of UTF-8 source",
+  "validatedHarnessAndTestSources": {
+    "tools/reproduce_models.py": "9f0120911d218ad3f03339200e99049bba15e15d7347d332fc2d1b470361aa85",
+    "fabric/build.gradle": "625a32cea464c0f1e42c3b254926c2d81f2c65a72e36591aaed4866668b075f3",
+    "fabric/src/gametest/java/com/mineassist/test/SubmissionModelGameTest.java": "2eced611c3bb862d9a7b6b165c397110c591f0926c4d53a064cb4eb4bc93af92",
+    "fabric/src/gametest/java/com/mineassist/test/MineAssistClientGameTest.java": "e013ab4a7c5346ac8824e19b22cbca06658f0ad6855ecfef6b0a724dc4231175"
+  },
+  "gpu": "NVIDIA GeForce RTX 4070 SUPER 12GB",
+  "jdkToolchain": "21",
+  "gradleLauncherJava": "25.0.4",
+  "python": "3.11.0",
+  "ollama": "0.40.22",
+  "logRedactions": "Local project/user paths replaced by placeholders; request/response JSON and PNGs unchanged",
+  "scope": "Actual game-to-model integration; no new accuracy benchmark or retraining; not a clean-OS install test"
+}

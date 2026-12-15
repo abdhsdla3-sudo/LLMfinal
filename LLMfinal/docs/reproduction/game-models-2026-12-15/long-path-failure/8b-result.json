@@ -1,0 +1,19 @@
+{
+  "model": "qwen3:8b-q4_K_M",
+  "startedAt": "2026-12-15T14:10:03.043408+09:00",
+  "passed": false,
+  "command": [
+    "gradlew.bat",
+    "-PclientGameTests",
+    "-PsubmissionModelGameTests",
+    "-PsubmissionModel=qwen3:8b-q4_K_M",
+    "-PsubmissionBackendPort=18765",
+    ":fabric:runClientGameTest",
+    "--no-daemon",
+    "--console=plain"
+  ],
+  "gradleExitCode": 1,
+  "screenshots": [],
+  "error": "Game/actual-generation/evidence checks failed; inspect gradle.log and cases",
+  "finishedAt": "2026-12-15T14:10:14.689777+09:00"
+}

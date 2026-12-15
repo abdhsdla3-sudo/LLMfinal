@@ -1,0 +1,29 @@
+{
+  "status": "ok",
+  "service": "mineassist-backend",
+  "version": "0.19.2",
+  "apiVersion": 1,
+  "llm": {
+    "provider": "ollama",
+    "configured": true,
+    "model": "mineassist-qwen3-4b:pick-v4-q4_K_M",
+    "availability": "model_loaded",
+    "loaded": true
+  },
+  "retrieval": {
+    "configured": false,
+    "indexReady": false,
+    "method": "lexical"
+  },
+  "playLog": true,
+  "capabilities": [
+    "build.catalog.v1"
+  ],
+  "buildSchemaVersions": [
+    1
+  ],
+  "catalog": {
+    "available": 0,
+    "rejected": 18
+  }
+}

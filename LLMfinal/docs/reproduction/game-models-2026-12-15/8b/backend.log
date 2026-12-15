@@ -1,0 +1,10 @@
+MineAssist Backend 0.19.2 listening on http://127.0.0.1:18765
+실제 플레이 기록을 저장합니다: <FRESH_SOURCE_PROJECT>\build\professor-clean-source-run\8b\requests
+127.0.0.1 - - [15/Dec/2026 14:13:38] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [15/Dec/2026 14:13:51] "GET /health?readiness=1 HTTP/1.1" 200 -
+127.0.0.1 - - [15/Dec/2026 14:13:59] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [15/Dec/2026 14:14:00] "GET /health?readiness=1 HTTP/1.1" 200 -
+127.0.0.1 - - [15/Dec/2026 14:14:02] "POST /route HTTP/1.1" 200 -
+127.0.0.1 - - [15/Dec/2026 14:14:03] "POST /assist HTTP/1.1" 200 -
+127.0.0.1 - - [15/Dec/2026 14:14:04] "POST /route HTTP/1.1" 200 -
+127.0.0.1 - - [15/Dec/2026 14:14:07] "POST /assist HTTP/1.1" 200 -

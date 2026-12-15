@@ -49,6 +49,10 @@ public final class MineAssistClientGameTest implements FabricClientGameTest {
 		context.waitFor(client -> reload.isDone(), 600);
 		reload.join();
 		context.waitFor(client -> client.getOverlay() == null, 600);
+		if (Boolean.getBoolean("mineassist.test.submission")) {
+			SubmissionModelGameTest.run(context);
+			return;
+		}
 		if (Boolean.getBoolean("mineassist.test.korean")) {
 			KoreanUiGameTest.run(context);
 			return;

@@ -1,0 +1,19 @@
+{
+  "model": "mineassist-qwen3-4b:pick-v4-q4_K_M",
+  "startedAt": "2026-12-15T14:09:16.723049+09:00",
+  "passed": false,
+  "command": [
+    "gradlew.bat",
+    "-PclientGameTests",
+    "-PsubmissionModelGameTests",
+    "-PsubmissionModel=mineassist-qwen3-4b:pick-v4-q4_K_M",
+    "-PsubmissionBackendPort=18765",
+    ":fabric:runClientGameTest",
+    "--no-daemon",
+    "--console=plain"
+  ],
+  "gradleExitCode": 1,
+  "screenshots": [],
+  "error": "Game/actual-generation/evidence checks failed; inspect gradle.log and cases",
+  "finishedAt": "2026-12-15T14:10:03.042895+09:00"
+}
