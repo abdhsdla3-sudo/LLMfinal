@@ -6,6 +6,10 @@
 
 [4B 변경 사항 보완 발표 PDF](docs/presentation/4B-update/MineAssist-4B-보완발표.pdf) · [발표자료 구성과 배경](docs/presentation/4B-update/README.md)
 
+[기존 13쪽 발표 PPTX](docs/presentation/original/MineAssist-프로젝트발표본.pptx) · [원본 평가·학습 로그](docs/knowledge/evidence/model-size-2026-12-06/README.md) · [학습된 4B 어댑터](artifacts/pick-v4-adapter/README.md)
+
+[제출 소스로 빌드한 실행 파일·검증 결과](artifacts/runtime/README.md)
+
 LLM 과목 프로젝트의 기획, 구현, 시연, 모델 실험과 실행 방법을 정리한 저장소입니다. 마인크래프트·서바이벌을 처음 시작한 사람과, 야생은 해 봤지만 레드스톤은 처음 배우는 사람을 대상으로 개발했습니다.
 
 [최종 보고서 PDF](docs/report/MineAssist-최종보고서.pdf) · [Word 원본](docs/report/MineAssist-최종보고서.docx) · [개발 환경·실행 방법](docs/DEVELOPMENT_ENVIRONMENT.md) · [배포 파일](https://github.com/abdhsdla3-sudo/MineAssist/releases/latest)

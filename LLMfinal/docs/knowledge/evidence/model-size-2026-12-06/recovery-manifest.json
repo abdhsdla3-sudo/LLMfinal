@@ -1,0 +1,323 @@
+{
+  "recoveredOn": "2026-12-15",
+  "purpose": "Restore original experiment outputs and presentation missing from laptop submission.",
+  "files": {
+    "docs/knowledge/evidence/model-size-2026-12-06/community-eval/community-hanmapo-2026-12-05-8b.csv": {
+      "origin": "original-project/build/community-eval/community-hanmapo-2026-12-05-8b.csv",
+      "bytes": 14084,
+      "sha256": "9a1b774a78a1cc4f5f16d3ac3814865bac14ac78637a387cd8097e1acae35b82"
+    },
+    "docs/knowledge/evidence/model-size-2026-12-06/community-eval/community-hanmapo-2026-12-05-8b.json": {
+      "origin": "original-project/build/community-eval/community-hanmapo-2026-12-05-8b.json",
+      "bytes": 34920,
+      "sha256": "dda6f4267d41661b9f82c410b6288cf42f165de13940c634daa6f3cf512f5062"
+    },
+    "docs/knowledge/evidence/model-size-2026-12-06/community-eval/community-heldout-2026-12-05-8b-before-fix.csv": {
+      "origin": "original-project/build/community-eval/community-heldout-2026-12-05-8b-before-fix.csv",
+      "bytes": 25222,
+      "sha256": "47d2064a856dffda2abb6359f4e0c560f8b053a1389bdb4024a4159c9a7fda6f"
+    },
+    "docs/knowledge/evidence/model-size-2026-12-06/community-eval/community-heldout-2026-12-05-8b-before-fix.json": {
+      "origin": "original-project/build/community-eval/community-heldout-2026-12-05-8b-before-fix.json",
+      "bytes": 67684,
+      "sha256": "2d938857275c654b2b217d287886a07e1bcfff4c95ae9a9808515a254b086b18"
+    },
+    "docs/knowledge/evidence/model-size-2026-12-06/community-eval/community-heldout-2026-12-05-8b.csv": {
+      "origin": "original-project/build/community-eval/community-heldout-2026-12-05-8b.csv",
+      "bytes": 27146,
+      "sha256": "97b42663403c005a6790e1a40d241ed8fbb7d02febde9050ee9d5b5a773d720d"
+    },
+    "docs/knowledge/evidence/model-size-2026-12-06/community-eval/community-heldout-2026-12-05-8b.json": {
+      "origin": "original-project/build/community-eval/community-heldout-2026-12-05-8b.json",
+      "bytes": 73953,
+      "sha256": "187db3403926662185e616d39abad5de8c3036310b7d734e0125258b50df17da"
+    },
+    "docs/knowledge/evidence/model-size-2026-12-06/community-eval/community-heldout-2026-12-05-채점용.csv": {
+      "origin": "original-project/build/community-eval/community-heldout-2026-12-05-채점용.csv",
+      "bytes": 24764,
+      "sha256": "edec8926a1553df9f63dbfbf0909e633680ebee8716f27f67df5bd10833950dc"
+    },
+    "docs/knowledge/evidence/model-size-2026-12-06/community-eval/community-heldout-2026-12-06-4b-norule-판정.csv": {
+      "origin": "original-project/build/community-eval/community-heldout-2026-12-06-4b-norule-판정.csv",
+      "bytes": 47720,
+      "sha256": "55d46390ebdfdccc177e81f144b0dc9b28b634be2a0605a1506dd63d8cc120ad"
+    },
+    "docs/knowledge/evidence/model-size-2026-12-06/community-eval/community-heldout-2026-12-06-4b-norule.csv": {
+      "origin": "original-project/build/community-eval/community-heldout-2026-12-06-4b-norule.csv",
+      "bytes": 38439,
+      "sha256": "3ce6817a52857dd74974984fb9c056d8b35cac645ba7e8b7152f074c7162f82c"
+    },
+    "docs/knowledge/evidence/model-size-2026-12-06/community-eval/community-heldout-2026-12-06-4b-norule.json": {
+      "origin": "original-project/build/community-eval/community-heldout-2026-12-06-4b-norule.json",
+      "bytes": 118109,
+      "sha256": "412c8cad92b26d4b3bca8a1d45d623499e3419ed48e8a643d208bc62bbc91265"
+    },
+    "docs/knowledge/evidence/model-size-2026-12-06/community-eval/community-heldout-2026-12-06-4b-판정.csv": {
+      "origin": "original-project/build/community-eval/community-heldout-2026-12-06-4b-판정.csv",
+      "bytes": 41911,
+      "sha256": "f6c2072d65dcf65c897b7aed4af061c62c3e000c34c24e1fefda8bc076082513"
+    },
+    "docs/knowledge/evidence/model-size-2026-12-06/community-eval/community-heldout-2026-12-06-4b.csv": {
+      "origin": "original-project/build/community-eval/community-heldout-2026-12-06-4b.csv",
+      "bytes": 33714,
+      "sha256": "0ac7eac98b33d060efa1c7cfa241f1afd929aedac95c6529b8d34b71cb8bd7b9"
+    },
+    "docs/knowledge/evidence/model-size-2026-12-06/community-eval/community-heldout-2026-12-06-4b.json": {
+      "origin": "original-project/build/community-eval/community-heldout-2026-12-06-4b.json",
+      "bytes": 99049,
+      "sha256": "6408709c0a5c8bd9bdfc491804a4c21f21078c90590153f9b9dfef99c0623ffa"
+    },
+    "docs/knowledge/evidence/model-size-2026-12-06/community-eval/community-heldout-2026-12-06-8b-before-fix-판정.csv": {
+      "origin": "original-project/build/community-eval/community-heldout-2026-12-06-8b-before-fix-판정.csv",
+      "bytes": 46530,
+      "sha256": "75d713cf54695ceb582d867cc750e19905fed552a522508847678689f09d4909"
+    },
+    "docs/knowledge/evidence/model-size-2026-12-06/community-eval/community-heldout-2026-12-06-8b-before-fix.csv": {
+      "origin": "original-project/build/community-eval/community-heldout-2026-12-06-8b-before-fix.csv",
+      "bytes": 37102,
+      "sha256": "93b12271f6d23fbb14ba1888c707abe50541d1d1461052d796c098be27681c82"
+    },
+    "docs/knowledge/evidence/model-size-2026-12-06/community-eval/community-heldout-2026-12-06-8b-before-fix.json": {
+      "origin": "original-project/build/community-eval/community-heldout-2026-12-06-8b-before-fix.json",
+      "bytes": 107635,
+      "sha256": "4651c41230f17e597b74cb18e9d8c4247acb6cda0dbdabf218f1899a951515f0"
+    },
+    "docs/knowledge/evidence/model-size-2026-12-06/community-eval/community-heldout-2026-12-06-8b-docselect-only.csv": {
+      "origin": "original-project/build/community-eval/community-heldout-2026-12-06-8b-docselect-only.csv",
+      "bytes": 37536,
+      "sha256": "1f635e95535f6f85cd35e4a79e41af77e36769245d70c697cd1952830b5a480f"
+    },
+    "docs/knowledge/evidence/model-size-2026-12-06/community-eval/community-heldout-2026-12-06-8b-docselect-only.json": {
+      "origin": "original-project/build/community-eval/community-heldout-2026-12-06-8b-docselect-only.json",
+      "bytes": 108784,
+      "sha256": "dd4c675e36c32bc9f532ec318ceae26cbf385f087c5d426bfc68aeffbbb262b4"
+    },
+    "docs/knowledge/evidence/model-size-2026-12-06/community-eval/community-heldout-2026-12-06-8b-docselect-판정.csv": {
+      "origin": "original-project/build/community-eval/community-heldout-2026-12-06-8b-docselect-판정.csv",
+      "bytes": 48745,
+      "sha256": "853526dce658f2f8458d043d92804c4d7ed03feb68dc7c37d0100166ef61296d"
+    },
+    "docs/knowledge/evidence/model-size-2026-12-06/community-eval/community-heldout-2026-12-06-8b-docselect.csv": {
+      "origin": "original-project/build/community-eval/community-heldout-2026-12-06-8b-docselect.csv",
+      "bytes": 38903,
+      "sha256": "03bea5674433f86d397a2ae362e796c101abdaa9132eff035a3d59829d90a421"
+    },
+    "docs/knowledge/evidence/model-size-2026-12-06/community-eval/community-heldout-2026-12-06-8b-docselect.json": {
+      "origin": "original-project/build/community-eval/community-heldout-2026-12-06-8b-docselect.json",
+      "bytes": 115508,
+      "sha256": "179d5db021d52af3733b62a2d1593e9067d91d9ab8dcdd17acfdf5bb1cdef4ad"
+    },
+    "docs/knowledge/evidence/model-size-2026-12-06/community-eval/community-heldout-2026-12-06-8b-pick-rank-reverted.csv": {
+      "origin": "original-project/build/community-eval/community-heldout-2026-12-06-8b-pick-rank-reverted.csv",
+      "bytes": 36632,
+      "sha256": "45ed7d0f7548d2f5dfdebe61ffb91ace1df5f9b4025a7d0246e3ca9fe775055c"
+    },
+    "docs/knowledge/evidence/model-size-2026-12-06/community-eval/community-heldout-2026-12-06-8b-pick-rank-reverted.json": {
+      "origin": "original-project/build/community-eval/community-heldout-2026-12-06-8b-pick-rank-reverted.json",
+      "bytes": 114456,
+      "sha256": "9f4aaa112331bbce513561ebd37c01354b0f6ea2b661cf5e9dacd96fe7b87989"
+    },
+    "docs/knowledge/evidence/model-size-2026-12-06/community-eval/community-heldout-2026-12-06-8b-rerun.csv": {
+      "origin": "original-project/build/community-eval/community-heldout-2026-12-06-8b-rerun.csv",
+      "bytes": 41250,
+      "sha256": "df60bfbf04e5acc2d92f418ae4b9af2f572a6bbc06e134ed2b4c99d43778ad19"
+    },
+    "docs/knowledge/evidence/model-size-2026-12-06/community-eval/community-heldout-2026-12-06-8b-rerun.json": {
+      "origin": "original-project/build/community-eval/community-heldout-2026-12-06-8b-rerun.json",
+      "bytes": 121415,
+      "sha256": "bc227b90ecbb111964d51d878d7518e4d4e3b77c65aee26f09592c07195b7b1e"
+    },
+    "docs/knowledge/evidence/model-size-2026-12-06/community-eval/community-heldout-2026-12-06-8b-route-fix-판정.csv": {
+      "origin": "original-project/build/community-eval/community-heldout-2026-12-06-8b-route-fix-판정.csv",
+      "bytes": 50450,
+      "sha256": "48ba3e1a191431503c7160230413d39a43aa3661e70ec9356066e88cbc4970d2"
+    },
+    "docs/knowledge/evidence/model-size-2026-12-06/community-eval/community-heldout-2026-12-06-8b-route-fix.csv": {
+      "origin": "original-project/build/community-eval/community-heldout-2026-12-06-8b-route-fix.csv",
+      "bytes": 40542,
+      "sha256": "1a8047cefa3c5d67800fb34887e9e0858be30ce2864a4517a4a465e32d228d53"
+    },
+    "docs/knowledge/evidence/model-size-2026-12-06/community-eval/community-heldout-2026-12-06-8b-route-fix.json": {
+      "origin": "original-project/build/community-eval/community-heldout-2026-12-06-8b-route-fix.json",
+      "bytes": 119379,
+      "sha256": "2c1b24bf12fb2997a63b2f3d1a23a7ee0c8722df419faafca01f58d967cd8bcc"
+    },
+    "docs/knowledge/evidence/model-size-2026-12-06/community-eval/community-heldout-2026-12-06-8b-version-label-판정.csv": {
+      "origin": "original-project/build/community-eval/community-heldout-2026-12-06-8b-version-label-판정.csv",
+      "bytes": 51275,
+      "sha256": "da4650984e7d0baeca3594c9ea3aad30c953942991a5493087cc81f8c9296c4f"
+    },
+    "docs/knowledge/evidence/model-size-2026-12-06/community-eval/community-heldout-2026-12-06-8b-version-label.csv": {
+      "origin": "original-project/build/community-eval/community-heldout-2026-12-06-8b-version-label.csv",
+      "bytes": 41250,
+      "sha256": "ef7009246725771158314ffc3c7f59d07f3597bb79c0c38fb7f5e0146b146626"
+    },
+    "docs/knowledge/evidence/model-size-2026-12-06/community-eval/community-heldout-2026-12-06-8b-version-label.json": {
+      "origin": "original-project/build/community-eval/community-heldout-2026-12-06-8b-version-label.json",
+      "bytes": 121393,
+      "sha256": "8de74dce4b9858bad683d0a35d372aab1d68161e1f157f27ba919fb1dd37e890"
+    },
+    "docs/knowledge/evidence/model-size-2026-12-06/community-eval/community-heldout-2026-12-06-8b-판정.csv": {
+      "origin": "original-project/build/community-eval/community-heldout-2026-12-06-8b-판정.csv",
+      "bytes": 51275,
+      "sha256": "da4650984e7d0baeca3594c9ea3aad30c953942991a5493087cc81f8c9296c4f"
+    },
+    "docs/knowledge/evidence/model-size-2026-12-06/community-eval/community-heldout-2026-12-06-8b.csv": {
+      "origin": "original-project/build/community-eval/community-heldout-2026-12-06-8b.csv",
+      "bytes": 41250,
+      "sha256": "ef7009246725771158314ffc3c7f59d07f3597bb79c0c38fb7f5e0146b146626"
+    },
+    "docs/knowledge/evidence/model-size-2026-12-06/community-eval/community-heldout-2026-12-06-8b.json": {
+      "origin": "original-project/build/community-eval/community-heldout-2026-12-06-8b.json",
+      "bytes": 121393,
+      "sha256": "8de74dce4b9858bad683d0a35d372aab1d68161e1f157f27ba919fb1dd37e890"
+    },
+    "docs/knowledge/evidence/model-size-2026-12-06/community-eval/community-heldout-2026-12-06-ft4b-판정.csv": {
+      "origin": "original-project/build/community-eval/community-heldout-2026-12-06-ft4b-판정.csv",
+      "bytes": 43550,
+      "sha256": "be1b08c7ebfbfbf2e46a9649e0ebe4fbf638e705c0a8828b740042a52f1fa017"
+    },
+    "docs/knowledge/evidence/model-size-2026-12-06/community-eval/community-heldout-2026-12-06-ft4b.csv": {
+      "origin": "original-project/build/community-eval/community-heldout-2026-12-06-ft4b.csv",
+      "bytes": 34564,
+      "sha256": "957877c4f4755d8839944287b9400c7a0257c763fa84c98ff741f642cda844d4"
+    },
+    "docs/knowledge/evidence/model-size-2026-12-06/community-eval/community-heldout-2026-12-06-ft4b.json": {
+      "origin": "original-project/build/community-eval/community-heldout-2026-12-06-ft4b.json",
+      "bytes": 103058,
+      "sha256": "9e1e86249261d7dfb7d4155d5f4dc204ab17469ef9f6d1f9da4dee500bb1f8b5"
+    },
+    "docs/knowledge/evidence/model-size-2026-12-06/community-eval/community-heldout-2026-12-06-ft4bv4-판정.csv": {
+      "origin": "original-project/build/community-eval/community-heldout-2026-12-06-ft4bv4-판정.csv",
+      "bytes": 47203,
+      "sha256": "5533367a1d46069108746a81cca4ef42d4f2cc28555a9aade8c3c8a04b472b7e"
+    },
+    "docs/knowledge/evidence/model-size-2026-12-06/community-eval/community-heldout-2026-12-06-ft4bv4.csv": {
+      "origin": "original-project/build/community-eval/community-heldout-2026-12-06-ft4bv4.csv",
+      "bytes": 38118,
+      "sha256": "bb254f86963c45db0de4617c2d7322b0e67510e02695380b8279c49a38b7d285"
+    },
+    "docs/knowledge/evidence/model-size-2026-12-06/community-eval/community-heldout-2026-12-06-ft4bv4.json": {
+      "origin": "original-project/build/community-eval/community-heldout-2026-12-06-ft4bv4.json",
+      "bytes": 113795,
+      "sha256": "ac53f43063ca2b5064a847ac5798e204e1ee851255c9792ac66bb7cb49e11069"
+    },
+    "docs/knowledge/evidence/model-size-2026-12-06/community-eval/community-heldout-2026-12-06-Q3_K_M-rerun.csv": {
+      "origin": "original-project/build/community-eval/community-heldout-2026-12-06-Q3_K_M-rerun.csv",
+      "bytes": 39216,
+      "sha256": "c983b146f83de27b4cddb81259e0f2a71ef4bdc19e73b168ed838d4a729d9180"
+    },
+    "docs/knowledge/evidence/model-size-2026-12-06/community-eval/community-heldout-2026-12-06-Q3_K_M-rerun.json": {
+      "origin": "original-project/build/community-eval/community-heldout-2026-12-06-Q3_K_M-rerun.json",
+      "bytes": 117791,
+      "sha256": "4873a0f7476d61fac41f36b04a7715024eefe1d64777d692bf1ed0862a0b04bf"
+    },
+    "docs/knowledge/evidence/model-size-2026-12-06/community-eval/community-heldout-2026-12-06-Q3_K_M-판정.csv": {
+      "origin": "original-project/build/community-eval/community-heldout-2026-12-06-Q3_K_M-판정.csv",
+      "bytes": 48671,
+      "sha256": "dc7de71f144b5114aa6c51208c17fd376dfafd9d89ebb73b9dc5760a53ed7e75"
+    },
+    "docs/knowledge/evidence/model-size-2026-12-06/community-eval/community-heldout-2026-12-06-Q3_K_M.csv": {
+      "origin": "original-project/build/community-eval/community-heldout-2026-12-06-Q3_K_M.csv",
+      "bytes": 39217,
+      "sha256": "8cdac1111950298980783f28b643b3a087166214c50c487f3655ae9ece3a9552"
+    },
+    "docs/knowledge/evidence/model-size-2026-12-06/community-eval/community-heldout-2026-12-06-Q3_K_M.json": {
+      "origin": "original-project/build/community-eval/community-heldout-2026-12-06-Q3_K_M.json",
+      "bytes": 117813,
+      "sha256": "d3911ff07f88f62860d577a7cdf008ee1f7ab340f5b6740004ad51eacc55280d"
+    },
+    "docs/knowledge/evidence/model-size-2026-12-06/model-size/live-4b-norule.json": {
+      "origin": "original-project/build/model-size/live-4b-norule.json",
+      "bytes": 284454,
+      "sha256": "41f2f4451ecb2b77dd14b9cbaa96e1ddc64be1b15b9f0390c28f9c0099b03487"
+    },
+    "docs/knowledge/evidence/model-size-2026-12-06/model-size/live-4b.json": {
+      "origin": "original-project/build/model-size/live-4b.json",
+      "bytes": 234688,
+      "sha256": "06b91d7bbcf4303097d92a133410e70fc5a7a7ef51ac897df4ee4d43c842f7f2"
+    },
+    "docs/knowledge/evidence/model-size-2026-12-06/model-size/live-8b-q3.json": {
+      "origin": "original-project/build/model-size/live-8b-q3.json",
+      "bytes": 295628,
+      "sha256": "1ddf252cb3f2aabd5b917cecfb0da234fc99af9c00628f607f1c22f8df7d5fb9"
+    },
+    "docs/knowledge/evidence/model-size-2026-12-06/model-size/live-8b.json": {
+      "origin": "original-project/build/model-size/live-8b.json",
+      "bytes": 286165,
+      "sha256": "74daba81cdad93e41bd65aa01e96977430b82b1fa224737d118898516d4b7c92"
+    },
+    "docs/knowledge/evidence/model-size-2026-12-06/model-size/live-ft4b.json": {
+      "origin": "original-project/build/model-size/live-ft4b.json",
+      "bytes": 260316,
+      "sha256": "4390ad65a7218e39411e21db1fc9679622c39e387e591b62153492f7b098bef8"
+    },
+    "docs/knowledge/evidence/model-size-2026-12-06/model-size/live-ft4bv4.json": {
+      "origin": "original-project/build/model-size/live-ft4bv4.json",
+      "bytes": 281231,
+      "sha256": "1a3031d7f4636b3416ab4343acb9056a9d134862c4a93e9ae3ae801c3ce94ba9"
+    },
+    "docs/knowledge/evidence/model-size-2026-12-06/training/pick-v3-4b/config.json": {
+      "origin": "original-training-workspace/runs/pick-v3-4b/config.json",
+      "bytes": 1093,
+      "sha256": "a35e2089c07d7e687eb2ef12bcb60f72cb0d0eee6465b11692d0c4495d23702e"
+    },
+    "docs/knowledge/evidence/model-size-2026-12-06/training/pick-v3-4b/history.json": {
+      "origin": "original-training-workspace/runs/pick-v3-4b/history.json",
+      "bytes": 29352,
+      "sha256": "e8879b254c1a0e73e682cbec0068f425cdd0b241cda9951580440439e3095409"
+    },
+    "docs/knowledge/evidence/model-size-2026-12-06/training/pick-v3-4b/training-summary.json": {
+      "origin": "original-training-workspace/runs/pick-v3-4b/training-summary.json",
+      "bytes": 267,
+      "sha256": "222eee1155ab56f9ccddb2cc952e7d44de6bb4a1aa71c2cd8ede64cabe70ad0c"
+    },
+    "docs/knowledge/evidence/model-size-2026-12-06/training/pick-v3-4b/adapter/adapter_config.json": {
+      "origin": "original-training-workspace/runs/pick-v3-4b/adapter/adapter_config.json",
+      "bytes": 1089,
+      "sha256": "78e9e71d3e3db653aa928bace21e950d13873e16ff189852ac4b6aafab089ab4"
+    },
+    "docs/knowledge/evidence/model-size-2026-12-06/training/pick-v4-4b/config.json": {
+      "origin": "original-training-workspace/runs/pick-v4-4b/config.json",
+      "bytes": 1145,
+      "sha256": "34b5cc476fed6d7935b5d51e68ff38b15b8a3625e3a57a8e3654cc9fab59beef"
+    },
+    "docs/knowledge/evidence/model-size-2026-12-06/training/pick-v4-4b/history.json": {
+      "origin": "original-training-workspace/runs/pick-v4-4b/history.json",
+      "bytes": 27448,
+      "sha256": "9b8389b1511d458978eaed2c33172a74641dab8d87d3cbfd3c40c3ba39cbc7c4"
+    },
+    "docs/knowledge/evidence/model-size-2026-12-06/training/pick-v4-4b/training-summary.json": {
+      "origin": "original-training-workspace/runs/pick-v4-4b/training-summary.json",
+      "bytes": 269,
+      "sha256": "31cab3707f6bde0ef7586f4b3c103c7bce4a5c858a4b1500902debe5585011e5"
+    },
+    "docs/knowledge/evidence/model-size-2026-12-06/training/pick-v4-4b/adapter/adapter_config.json": {
+      "origin": "original-training-workspace/runs/pick-v4-4b/adapter/adapter_config.json",
+      "bytes": 1089,
+      "sha256": "aa19aa8ed69be2cb74734f2ef31cbed0abc4ab641441e92fa1b20c3ed4958654"
+    },
+    "artifacts/pick-v4-adapter/adapter_model.safetensors": {
+      "origin": "original-training-workspace/runs/pick-v4-4b/adapter/adapter_model.safetensors",
+      "bytes": 66126768,
+      "sha256": "c85f3cfb8b7f05edc40f424d3e8e855341dffda78f6fc1cd6590da586f1042af"
+    },
+    "artifacts/pick-v4-adapter/adapter_config.json": {
+      "origin": "original-training-workspace/runs/pick-v4-4b/adapter/adapter_config.json",
+      "sourceSha256": "aa19aa8ed69be2cb74734f2ef31cbed0abc4ab641441e92fa1b20c3ed4958654",
+      "sha256": "1b2fb98117e0302f8bbff43313ba2752b9b4e91004fcc36da7f91601d3135eba",
+      "bytes": 1019,
+      "change": "Local base-model cache path replaced by official model ID and pinned revision; adapter weights unchanged."
+    },
+    "artifacts/pick-v4-adapter/LICENSE.txt": {
+      "origin": "original-project/distribution/qwen3-4b-pick-LICENSE.txt",
+      "bytes": 12045,
+      "sha256": "60a6fd230a208838a5d2ef0429be9ef675d64dcfd8799c381e9abc4a364787bc"
+    },
+    "docs/presentation/original/MineAssist-프로젝트발표본.pptx": {
+      "origin": "original-presentation/MineAssist-프로젝트발표본.pptx",
+      "bytes": 34909787,
+      "sha256": "df1cd945a46c2bddea421bb911d4adafe54af50b040f79b0df38c46fb4b246a3"
+    }
+  }
+}

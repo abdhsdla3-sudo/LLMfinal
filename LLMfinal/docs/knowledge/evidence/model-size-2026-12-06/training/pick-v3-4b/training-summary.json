@@ -1,0 +1,10 @@
+{
+  "optimizerSteps": 186,
+  "bestEpoch": 1,
+  "bestDevLoss": 0.060478460255479954,
+  "initialDevLoss": 0.7237987901308063,
+  "torch": "2.6.0+cu118",
+  "gpu": "NVIDIA GeForce RTX 4070 SUPER",
+  "peakAllocatedMiB": 4594.19140625,
+  "trainingSeconds": 1902.5
+}

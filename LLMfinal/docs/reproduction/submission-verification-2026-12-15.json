@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-15",
+  "scope": "Desktop submission restoration and no-inference verification",
+  "python": "3.11.0",
+  "backendTests": 365,
+  "gradleCheckBuild": "passed",
+  "datasets": {
+    "pilot-v1": {
+      "train": 96,
+      "dev": 16,
+      "test": 32
+    },
+    "pick-v3": {
+      "train": 495,
+      "dev": 45
+    },
+    "pick-v4": {
+      "train": 457,
+      "dev": 43
+    }
+  },
+  "recoveredArtifactsVerified": 63,
+  "runtimeBundleFileHashesVerified": 128,
+  "runtimeArtifactsSHA256": {
+    "artifacts/runtime/mineassist-0.28.3.jar": "817fa07a50d180e6376d12a45615203b9ffe65a711e2328fa2145c51c293f5b8",
+    "artifacts/runtime/mineassist-backend-0.19.2.zip": "ece78be702b871ab399bf98b6bb4a253f0525977dabd28eef2f3e2fed9fd9f49"
+  },
+  "newModelTrainingPerformed": false,
+  "newModelInferencePerformed": false,
+  "newMinecraftGameplayTestPerformed": false
+}

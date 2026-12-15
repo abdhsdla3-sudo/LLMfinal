@@ -1,0 +1,46 @@
+{
+  "epochs": 3,
+  "learningRate": 0.0001,
+  "r": 8,
+  "alpha": 16,
+  "dropout": 0.05,
+  "maxLength": 4096,
+  "gradientAccumulation": 8,
+  "seed": 1206,
+  "targetModules": [
+    "q_proj",
+    "k_proj",
+    "v_proj",
+    "o_proj",
+    "gate_proj",
+    "up_proj",
+    "down_proj"
+  ],
+  "quantization": "NF4 double quantization",
+  "computeDtype": "bfloat16",
+  "optimizer": "torch AdamW",
+  "checkpointSelection": "lowest dev assistant-token loss",
+  "data": {
+    "train": {
+      "rows": 495,
+      "answer": 297,
+      "empty": 169,
+      "emptyHard": 29,
+      "sha256": "c32af42f216a7ae8c8b13d6e033f55c8f5182adc3441ada676dddcdb0f4147e4"
+    },
+    "dev": {
+      "rows": 45,
+      "answer": 27,
+      "empty": 13,
+      "emptyHard": 5,
+      "sha256": "4a7038aad720274716d69a63047f5fec37f2ffe6ae49b56e120e4bab9f38350a"
+    }
+  },
+  "dataset": "training\\pick-v3",
+  "base": {
+    "model": "Qwen/Qwen3-4B-Instruct-2507",
+    "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+    "license": "apache-2.0",
+    "weightBytes": 8044982000
+  }
+}

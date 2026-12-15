@@ -1,0 +1,2960 @@
+{
+ "questions": "sources\\community-questions-heldout-2026-12-06.json",
+ "model": "qwen3:8b-q4_K_M",
+ "results": [
+  {
+   "id": "hmp-3451489",
+   "url": "https://www.koreaminecraft.net/qna/3451489",
+   "posted": "2023-03-13",
+   "topic": "인챈트·낚시",
+   "stateNote": "제목과 본문을 합쳤다.",
+   "postVersion": "1.19.3",
+   "case": "hmp-3451489",
+   "area": "인챈트·낚시",
+   "question": "낚시로 낚는 마법책에서 행운3도 나오나요? 행운2까지만 나오는거 같은데제가 운이 없는건지..ㅋㅋㅋ아님 원래 행운3은 바로 안나오는지.... 궁금합니다",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 4.8,
+   "answer": "낚시에서는 직접 아이템 항목 없음이 나올 수 있어요. 항상 나오는 건 아니에요.",
+   "sources": [
+    "game_enchantment_fortune",
+    "game_loot_candidates_gameplay_fishing_0",
+    "game_loot_candidates_gameplay_fishing_fish_0"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "낚시에서는 직접 아이템 항목 없음이 나올 수 있어요. 항상 나오는 건 아니에요.",
+      "source": "game_loot_candidates_gameplay_fishing_0",
+      "pick": "k2-1"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00039999576983973384,
+    "rulesMs": 0.004800000169780105,
+    "retrievalMs": 235.37909999868134,
+    "llmMs": 4412.974300001224,
+    "backendTotalMs": 4649.139299996023
+   }
+  },
+  {
+   "id": "hmp-3434393",
+   "url": "https://www.koreaminecraft.net/qna/3434393",
+   "posted": "2023-02-20",
+   "topic": "벌",
+   "stateNote": "",
+   "postVersion": "",
+   "case": "hmp-3434393",
+   "area": "벌",
+   "question": "이번에 벌통을 만들어서 야생에 돌아다니는 벌들을 여기에 넣고 집으로 데려가고 싶은데 들어갔을때 캐니까 벌통이랑 벌이 분리가 되더라구요. 혹시 야생 벌집처럼 섬세한 손길이 있어야 벌통도 벌을 든채로 캘수있는건가요?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 1.0,
+   "answer": "벌이 든 벌집을 옮길 때는 섬세한 손길과 벌이 안에 있는지 확인해요. 꿀이 찬 벌통이나 벌집에 병을 사용하면 꿀병, 가위를 사용하면 벌집 조각을 얻어요. 수확 과정에서 벌이 적대할 수 있어 아래 모닥불 연기 등 안전 조건을 확인해요.",
+   "sources": [
+    "wiki_bee_harvest",
+    "wiki_silk_touch_limits",
+    "game_loot_condition_blocks_bee_nest_0_0"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "벌이 든 벌집을 옮길 때는 섬세한 손길과 벌이 안에 있는지 확인한다.",
+      "source": "wiki_bee_harvest",
+      "pick": "k1-3"
+     },
+     {
+      "sentence": "꿀이 찬 벌통이나 벌집에 병을 사용하면 꿀병, 가위를 사용하면 벌집 조각을 얻는다.",
+      "source": "wiki_bee_harvest",
+      "pick": "k1-1"
+     },
+     {
+      "sentence": "수확 과정에서 벌이 적대할 수 있어 아래 모닥불 연기 등 안전 조건을 확인한다.",
+      "source": "wiki_bee_harvest",
+      "pick": "k1-2"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.0005999972927384079,
+    "rulesMs": 0.005100002454128116,
+    "retrievalMs": 334.1820999994525,
+    "llmMs": 512.938200001372,
+    "backendTotalMs": 847.8844999990542
+   }
+  },
+  {
+   "id": "hmp-3421538",
+   "url": "https://www.koreaminecraft.net/qna/3421538",
+   "posted": "2023-02-08",
+   "topic": "인챈트",
+   "stateNote": "",
+   "postVersion": "1.19.3",
+   "case": "hmp-3421538",
+   "area": "인챈트",
+   "question": "내구성이나 가시 같은 경우에 1레벨, 2레벨 이런식으로 있는데 혹시 1레벨 짜리를 부여하면 2,3의 레벨로는 못 가는것인지아니면 중첩을 통해 레벨업이 가능한지 궁금합니다!!",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 0.8,
+   "answer": "모루는 이름 바꾸기, 수리, 마법 부여 합치기에 써요. 같은 도구·갑옷을 모루에서 작업할 때마다 다음 작업의 기본 경험치 비용(이전 작업 비용)이 두 배 가까이 늘어나요(1, 3, 7, 15레벨처럼 늘어남). 비용이 40레벨 이상이 되면 '너무 비쌉니다'가 뜨고 서바이벌에서는 더 할 수 없어요.",
+   "sources": [
+    "wiki_anvil_use",
+    "wiki_experience_points",
+    "wiki_unbreaking_chance"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "모루는 이름 바꾸기, 수리, 마법 부여 합치기에 쓴다.",
+      "source": "wiki_anvil_use",
+      "pick": "k1-1"
+     },
+     {
+      "sentence": "같은 도구·갑옷을 모루에서 작업할 때마다 다음 작업의 기본 경험치 비용(이전 작업 비용)이 두 배 가까이 늘어난다(1, 3, 7, 15레벨처럼 늘어남).",
+      "source": "wiki_anvil_use",
+      "pick": "k1-2"
+     },
+     {
+      "sentence": "비용이 40레벨 이상이 되면 '너무 비쌉니다'가 뜨고 서바이벌에서는 더 할 수 없다.",
+      "source": "wiki_anvil_use",
+      "pick": "k1-3"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000400003045797348,
+    "rulesMs": 0.0034999975468963385,
+    "retrievalMs": 101.28019999683602,
+    "llmMs": 628.8308000002871,
+    "backendTotalMs": 730.9576000043307
+   }
+  },
+  {
+   "id": "hmp-3411713",
+   "url": "https://www.koreaminecraft.net/qna/3411713",
+   "posted": "2023-01-31",
+   "topic": "농사",
+   "stateNote": "",
+   "postVersion": "1.19.2",
+   "case": "hmp-3411713",
+   "area": "농사",
+   "question": "싱글로 힐링 마크 중 이상감지(?)벼 및 감자 당근 등등 농작물들이 멀리 이동해있으면 자라지 않던데 이거 싱글만 그런건가여 아니면 따로 설정 세팅을 해야되는건가요집근처에 농장 및 낚시터가 있어서내구회복이나 잠깐 비와서 낚시할때는 농작물이 잘자라는데지옥이나 배타고 조금이라도 멀리나갔다가 오면 농작물이...그대롭니다 이거 해결이 되려나여?ㅠㅠ",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 0.8,
+   "answer": "무작위 틱은 플레이어 시뮬레이션 거리 안의 처리 중인 청크에서만 일어나므로 멀리 떠나 있으면 농장이 자라지 않아요. 작물·묘목·사탕수수 같은 식물의 성장, 잎 부패, 얼음과 눈의 녹음, 구리 산화 등은 무작위 틱으로 진행돼요. 실제 보유품과 현재 차원은 게임에서 수집한 값으로 확인하며 준비됐다는 이유만으로 안전을 보장하지 않아요.",
+   "sources": [
+    "wiki_random_tick",
+    "wiki_fishing_treasure",
+    "wiki_nether_preparation"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "무작위 틱은 플레이어 시뮬레이션 거리 안의 처리 중인 청크에서만 일어나므로 멀리 떠나 있으면 농장이 자라지 않는다.",
+      "source": "wiki_random_tick",
+      "pick": "k1-2"
+     },
+     {
+      "sentence": "작물·묘목·사탕수수 같은 식물의 성장, 잎 부패, 얼음과 눈의 녹음, 구리 산화 등은 무작위 틱으로 진행된다.",
+      "source": "wiki_random_tick",
+      "pick": "k1-1"
+     },
+     {
+      "sentence": "실제 보유품과 현재 차원은 게임에서 수집한 값으로 확인하며 준비됐다는 이유만으로 안전을 보장하지 않는다.",
+      "source": "wiki_nether_preparation",
+      "pick": "k3-3"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000400003045797348,
+    "rulesMs": 0.0033999967854470015,
+    "retrievalMs": 115.09790000127396,
+    "llmMs": 616.7275000043446,
+    "backendTotalMs": 733.5013000047184
+   }
+  },
+  {
+   "id": "hmp-3392486",
+   "url": "https://www.koreaminecraft.net/qna/3392486",
+   "posted": "2023-01-13",
+   "topic": "인챈트",
+   "stateNote": "",
+   "postVersion": "1.19.2",
+   "case": "hmp-3392486",
+   "area": "인챈트",
+   "question": "야생에서 갑옷 인첸트를 하는데 갑옷 4개 다 보호 4를 붙이면 보호가 중첩이 되나요?찾아봤는데 옛날 자료밖에 없어 질문해봅니다",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 0.6,
+   "answer": "보호는 최대 4레벨까지 붙는 마법 부여예요. 가죽 장화, 구리 부츠, 사슬 부츠, 금 부츠 등에 붙일 수 있어요.",
+   "sources": [
+    "game_enchantment_protection",
+    "wiki_anvil_use",
+    "wiki_armor_points"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "보호는 최대 4레벨까지 붙는 마법 부여예요. 가죽 장화, 구리 부츠, 사슬 부츠, 금 부츠 등에 붙일 수 있어요.",
+      "source": "game_enchantment_protection",
+      "pick": "k1-1"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00039999576983973384,
+    "rulesMs": 0.0035000048228539526,
+    "retrievalMs": 61.663799999223556,
+    "llmMs": 399.2198999985703,
+    "backendTotalMs": 461.4990999980364
+   }
+  },
+  {
+   "id": "hmp-3381128",
+   "url": "https://www.koreaminecraft.net/qna/3381128",
+   "posted": "2023-01-01",
+   "topic": "몹 스폰",
+   "stateNote": "제목과 본문을 합쳤다.",
+   "postVersion": "1.18.2",
+   "case": "hmp-3381128",
+   "area": "몹 스폰",
+   "question": "아래와 같은 몹들은 자연스폰 되나요 아님 안되나요 1.삼지창을 든 아기 드라운드2.풀갑옷 피글린3.갈색 새끼 판다알려주세요",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 0.8,
+   "answer": "자연 생성된 드라운드의 6.25%만 삼지창을 들고 나오며 좀비가 물에 빠져 변한 드라운드는 삼지창을 들지 않아요. 피글린은 금 갑옷을 한 부위 이상 입은 플레이어에게는 먼저 공격하지 않아요. 하지만 근처에서 상자·통·셜커 상자 등을 열거나 부수거나, 금 블록·금 광석·네더 금 광석·심층암 금 광석·금 원석 블록·금이 박힌 흑암을 부수면 금 갑옷을 입었어도 화를 내고 공격해요. 급류는 물속이나 비를 맞는 상황 같은 사용 조건이 필요해요.",
+   "sources": [
+    "wiki_drowned_trident",
+    "wiki_nether_piglin",
+    "wiki_trident_weather"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "자연 생성된 드라운드의 6.25%만 삼지창을 들고 나오며 좀비가 물에 빠져 변한 드라운드는 삼지창을 들지 않는다.",
+      "source": "wiki_drowned_trident",
+      "pick": "k1-2"
+     },
+     {
+      "sentence": "피글린은 금 갑옷을 한 부위 이상 입은 플레이어에게는 먼저 공격하지 않는다. 하지만 근처에서 상자·통·셜커 상자 등을 열거나 부수거나, 금 블록·금 광석·네더 금 광석·심층암 금 광석·금 원석 블록·금이 박힌 흑암을 부수면 금 갑옷을 입었어도 화를 내고 공격한다.",
+      "source": "wiki_nether_piglin",
+      "pick": "k2-1"
+     },
+     {
+      "sentence": "급류는 물속이나 비를 맞는 상황 같은 사용 조건이 필요하다.",
+      "source": "wiki_trident_weather",
+      "pick": "k3-1"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.004399997123982757,
+    "retrievalMs": 45.56260000390466,
+    "llmMs": 563.2423000060953,
+    "backendTotalMs": 609.3967999986489
+   }
+  },
+  {
+   "id": "hmp-3364186",
+   "url": "https://www.koreaminecraft.net/qna/3364186",
+   "posted": "2022-12-11",
+   "topic": "길들이기",
+   "stateNote": "",
+   "postVersion": "1.19.2",
+   "case": "hmp-3364186",
+   "area": "길들이기",
+   "question": "앵무새를 데려오던중 크리퍼에 사망했는데 다시 돌아가면 리젠될까요?? 리젠되면 거리라던지 조건이 좀 궁금합니다.앵무새 길들이고 바다건너면 따라오지 못하던데 따로 방법이 없을까요?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 0.8,
+   "answer": "회복 나침반은 마지막 사망 위치를 가리켜요. 떨어진 아이템은 그 청크가 로드되어 처리되는 동안 6,000틱(약 5분)이 지나면 사라지므로 리스폰 후 빨리 돌아가야 하며, 청크가 로드되지 않으면 시간이 흐르지 않아요. 조명은 일부 일반 몹의 생성 위험을 줄이는 데 쓰이지만 이미 있는 몹을 없애거나 안전을 보장하지 않아요.",
+   "sources": [
+    "wiki_cave_creeper",
+    "wiki_death_despawn"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "회복 나침반은 마지막 사망 위치를 가리킨다.",
+      "source": "wiki_death_despawn",
+      "pick": "k2-2"
+     },
+     {
+      "sentence": "떨어진 아이템은 그 청크가 로드되어 처리되는 동안 6,000틱(약 5분)이 지나면 사라지므로 리스폰 후 빨리 돌아가야 하며, 청크가 로드되지 않으면 시간이 흐르지 않는다.",
+      "source": "wiki_death_despawn",
+      "pick": "k2-1"
+     },
+     {
+      "sentence": "조명은 일부 일반 몹의 생성 위험을 줄이는 데 쓰이지만 이미 있는 몹을 없애거나 안전을 보장하지 않는다.",
+      "source": "wiki_cave_creeper",
+      "pick": "k1-5"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00029999500839039683,
+    "rulesMs": 0.0031000017770566046,
+    "retrievalMs": 68.71059999684803,
+    "llmMs": 532.5012999965111,
+    "backendTotalMs": 601.92499999539
+   }
+  },
+  {
+   "id": "hmp-3359925",
+   "url": "https://www.koreaminecraft.net/qna/3359925",
+   "posted": "2022-12-05",
+   "topic": "수중 몹",
+   "stateNote": "제목: 아홀로틀이랑 돌고래 합사요.",
+   "postVersion": "",
+   "case": "hmp-3359925",
+   "area": "수중 몹",
+   "question": "아쿠아리움 만드는데 둘이 합사해도 ㄱㅊ??돌고래 집까지 데려오는 꿀팁 있나용??거북이도 같이 키워도 될까요??",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 0.6,
+   "answer": "돌고래 근처에서 헤엄치면 돌고래의 은총 효과로 수영이 빨라져요. 거북은 해변에 살고 해초로 번식해요. 알은 태어난 해변에 낳고 밤에 더 빨리 부화해요.",
+   "sources": [
+    "wiki_dolphin_grace",
+    "wiki_turtle_scute"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "돌고래 근처에서 헤엄치면 돌고래의 은총 효과로 수영이 빨라진다.",
+      "source": "wiki_dolphin_grace",
+      "pick": "k1-1"
+     },
+     {
+      "sentence": "거북은 해변에 살고 해초로 번식한다.",
+      "source": "wiki_turtle_scute",
+      "pick": "k2-1"
+     },
+     {
+      "sentence": "알은 태어난 해변에 낳고 밤에 더 빨리 부화한다.",
+      "source": "wiki_turtle_scute",
+      "pick": "k2-2"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000200001522898674,
+    "rulesMs": 0.0033999967854470015,
+    "retrievalMs": 47.71630000323057,
+    "llmMs": 495.01759999839123,
+    "backendTotalMs": 543.2817000037176
+   }
+  },
+  {
+   "id": "hmp-3273693",
+   "url": "https://www.koreaminecraft.net/qna/3273693",
+   "posted": "2022-07-27",
+   "topic": "주민·마을",
+   "stateNote": "",
+   "postVersion": "1.19",
+   "case": "hmp-3273693",
+   "area": "주민·마을",
+   "question": "주민좀비 치료해서 거래하려고 하는데 거래가 안되요 어케ㅜ해야되나요",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 0.6,
+   "answer": "좀비 주민을 치료하면 큰 할인을 받아요. 주민은 직업 블록에 따라 직업을 얻고 에메랄드로 거래해요. 한 번도 거래하지 않은 주민은 직업 블록을 바꿔 거래 목록을 다시 정할 수 있어요.",
+   "sources": [
+    "wiki_trading_basics",
+    "wiki_zombie_basic"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "좀비 주민을 치료하면 큰 할인을 받는다.",
+      "source": "wiki_trading_basics",
+      "pick": "k1-4"
+     },
+     {
+      "sentence": "주민은 직업 블록에 따라 직업을 얻고 에메랄드로 거래한다.",
+      "source": "wiki_trading_basics",
+      "pick": "k1-1"
+     },
+     {
+      "sentence": "한 번도 거래하지 않은 주민은 직업 블록을 바꿔 거래 목록을 다시 정할 수 있다.",
+      "source": "wiki_trading_basics",
+      "pick": "k1-3"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00039999576983973384,
+    "rulesMs": 0.0031000017770566046,
+    "retrievalMs": 32.79320000001462,
+    "llmMs": 525.0583000015467,
+    "backendTotalMs": 558.2744999992428
+   }
+  },
+  {
+   "id": "hmp-3254104",
+   "url": "https://www.koreaminecraft.net/qna/3254104",
+   "posted": "2022-06-27",
+   "topic": "탐험·위험",
+   "stateNote": "",
+   "postVersion": "1.19",
+   "case": "hmp-3254104",
+   "area": "탐험·위험",
+   "question": "어떤 눈 덮인 언덕? 산?을 지나는데 갑자기 아래로 물질을 통과해서 빠지더니 아파하면서 피통이 얼음하트로 바뀌고 계속해서 데미지가 들어오면서 밖으로 못 나가더라구요...위에 사진처럼요. 평화로움 모드라 다행이었지 진짜ㅠ저건 도대체 뭐고, 어떻게 해야 안 빠지나요??혹시나 설피같은 아이템이 있을까싶어 찾아봤는데 없는거 같구요..저때 경험때문에 아직도 저 산을 못 가고 있습니다ㅠ어떻게 안 빠지고 다닐수있는지 궁금해요.",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 0.8,
+   "answer": "가죽 장화는 가루눈 위를 걷는 데 도움이 되고 가죽 방어구는 동결을 막는 데 쓰여요. 그러나 1.21.10에서는 높은 곳에서 떨어질 때 장화만 믿고 가루눈 위에 착지해도 된다고 보장하면 안 돼요. 웅크리기와 낙하 상황을 구분하고 안전한 블록으로 빠져나올 길을 마련해요.",
+   "sources": [
+    "wiki_powder_snow",
+    "wiki_endermite_peaceful",
+    "wiki_health_regen"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "가죽 장화는 가루눈 위를 걷는 데 도움이 되고 가죽 방어구는 동결을 막는 데 쓰인다. 그러나 1.21.10에서는 높은 곳에서 떨어질 때 장화만 믿고 가루눈 위에 착지해도 된다고 보장하면 안 된다.",
+      "source": "wiki_powder_snow",
+      "pick": "k1-1"
+     },
+     {
+      "sentence": "웅크리기와 낙하 상황을 구분하고 안전한 블록으로 빠져나올 길을 마련한다.",
+      "source": "wiki_powder_snow",
+      "pick": "k1-2"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000200001522898674,
+    "rulesMs": 0.0033999967854470015,
+    "retrievalMs": 56.25590000272496,
+    "llmMs": 566.0424000016064,
+    "backendTotalMs": 624.0569000001415
+   }
+  },
+  {
+   "id": "hmp-3248735",
+   "url": "https://www.koreaminecraft.net/qna/3248735",
+   "posted": "2022-06-20",
+   "topic": "보관",
+   "stateNote": "",
+   "postVersion": "1.19",
+   "case": "hmp-3248735",
+   "area": "보관",
+   "question": "상자를 만들어서 땅 위에 올려놓고 이것저것 넣었는데요. 이제 인벤토리에 그거 째로 넣으려고하는데 어떻게 하나요?? 곡괭이로 긁으면 안에 있는 물품들이 공중에서 터져요....인벤이 작아서 상자를 만든건데 이동을 못 시키네요ㅠ",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 0.4,
+   "answer": "그 질문에 딱 맞는 내용은 아직 제가 잘 몰라요. 아이템·몹·블록 이름을 넣어서 조금 더 구체적으로 물어봐 주세요.",
+   "sources": [
+    "wiki_hoe_use"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00039999576983973384,
+    "rulesMs": 0.002800006768666208,
+    "retrievalMs": 45.10859999572858,
+    "llmMs": 268.8290000005509,
+    "backendTotalMs": 314.64109999797074
+   }
+  },
+  {
+   "id": "hmp-3008811",
+   "url": "https://www.koreaminecraft.net/qna/3008811",
+   "posted": "2021-12-27",
+   "topic": "몹 드롭",
+   "stateNote": "",
+   "postVersion": "1.18.1",
+   "case": "hmp-3008811",
+   "area": "몹 드롭",
+   "question": "삼지창 얻을려고 하는데 몹타워 떨어지는 부분을 물로 채워서 좀비들을 드라운드로 변하게 할려 합니다드라운드로 변한 좀비도 삼지창을 드랍하나요?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 0.6,
+   "answer": "자연 생성된 드라운드의 6.25%만 삼지창을 들고 나오며 좀비가 물에 빠져 변한 드라운드는 삼지창을 들지 않아요.",
+   "sources": [
+    "wiki_drowned_trident",
+    "game_loot_candidates_entities_drowned_0",
+    "game_loot_condition_entities_drowned_0_0"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "자연 생성된 드라운드의 6.25%만 삼지창을 들고 나오며 좀비가 물에 빠져 변한 드라운드는 삼지창을 들지 않는다.",
+      "source": "wiki_drowned_trident",
+      "pick": "k1-2"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00039999576983973384,
+    "rulesMs": 0.0036000055843032897,
+    "retrievalMs": 242.5230999942869,
+    "llmMs": 311.6641000015079,
+    "backendTotalMs": 554.90060000011
+   }
+  },
+  {
+   "id": "hmp-2811158",
+   "url": "https://www.koreaminecraft.net/qna/2811158",
+   "posted": "2021-09-18",
+   "topic": "주민·거래",
+   "stateNote": "",
+   "postVersion": "1.17.1",
+   "case": "hmp-2811158",
+   "area": "주민·거래",
+   "question": "1단계 주민 거래때 확정을 짓지 않으면 주민 거래 품목이 계속 바뀌는 건 알고 있었는데2단계 3단계 넘어가서도 계속 바뀌는지 궁금하네요.",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 0.6,
+   "answer": "한 번이라도 거래한 주민은 직업이 고정돼요.",
+   "sources": [
+    "wiki_trading_basics",
+    "wiki_villager_restock",
+    "wiki_villager_use"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "한 번이라도 거래한 주민은 직업이 고정된다.",
+      "source": "wiki_villager_use",
+      "pick": "k3-3"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0023999964469112456,
+    "retrievalMs": 87.91660000133561,
+    "llmMs": 402.20140000019455,
+    "backendTotalMs": 490.6721000006655
+   }
+  },
+  {
+   "id": "hmp-2793737",
+   "url": "https://www.koreaminecraft.net/qna/2793737",
+   "posted": "2021-09-10",
+   "topic": "네더 구조물",
+   "stateNote": "'네더 유적'은 네더 요새를 뜻한다.",
+   "postVersion": "1.17.1",
+   "case": "hmp-2793737",
+   "area": "네더 구조물",
+   "question": "스포너 찾으려고 네더 유적에서 한참 돌아다녔는데 못 찾았네요...혹시 스포너가 없는 네더 유적도 있나요?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 0.8,
+   "answer": "실제 보유품과 현재 차원은 게임에서 수집한 값으로 확인하며 준비됐다는 이유만으로 안전을 보장하지 않아요. 포털 위치를 기록하고 낙하·용암·적대적 몹 위험을 고려해요. 네더에 들어가기 전 음식, 조명, 이동용 블록, 장비와 귀환 방법을 준비해요.",
+   "sources": [
+    "wiki_monster_spawner",
+    "wiki_nether_preparation"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "실제 보유품과 현재 차원은 게임에서 수집한 값으로 확인하며 준비됐다는 이유만으로 안전을 보장하지 않는다.",
+      "source": "wiki_nether_preparation",
+      "pick": "k2-3"
+     },
+     {
+      "sentence": "포털 위치를 기록하고 낙하·용암·적대적 몹 위험을 고려한다.",
+      "source": "wiki_nether_preparation",
+      "pick": "k2-2"
+     },
+     {
+      "sentence": "네더에 들어가기 전 음식, 조명, 이동용 블록, 장비와 귀환 방법을 준비한다.",
+      "source": "wiki_nether_preparation",
+      "pick": "k2-1"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0031000017770566046,
+    "retrievalMs": 51.34679999900982,
+    "llmMs": 556.6769999932148,
+    "backendTotalMs": 608.7767999997595
+   }
+  },
+  {
+   "id": "hmp-2774716",
+   "url": "https://www.koreaminecraft.net/qna/2774716",
+   "posted": "2021-09-01",
+   "topic": "인챈트·경험치",
+   "stateNote": "",
+   "postVersion": "1.17.1",
+   "case": "hmp-2774716",
+   "area": "인챈트·경험치",
+   "question": "경험치 작을 하려는데 수선 도구가 자꾸 경험치를 뺏어먹네요...수선 도구로는 경험치 작을 할 수 없나요?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 0.8,
+   "answer": "철·구리·금 광석은 캘 때 경험치를 주지 않고, 원석을 화로에서 제련해 꺼낼 때 경험치를 얻어요. 섬세한 손길로 캔 광석은 경험치를 주지 않으며, 곡괭이 재질에 따라 경험치 양이 달라지지 않아요. 수선은 경험치 구슬을 얻을 때 수선이 부여된 손 또는 장비 슬롯의 손상된 아이템을 수리하는 마법이에요.",
+   "sources": [
+    "wiki_experience_points",
+    "wiki_mending_equipped",
+    "game_enchantment_mending"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "철·구리·금 광석은 캘 때 경험치를 주지 않고, 원석을 화로에서 제련해 꺼낼 때 경험치를 얻는다.",
+      "source": "wiki_experience_points",
+      "pick": "k1-3"
+     },
+     {
+      "sentence": "섬세한 손길로 캔 광석은 경험치를 주지 않으며, 곡괭이 재질에 따라 경험치 양이 달라지지 않는다.",
+      "source": "wiki_experience_points",
+      "pick": "k1-4"
+     },
+     {
+      "sentence": "수선은 경험치 구슬을 얻을 때 수선이 부여된 손 또는 장비 슬롯의 손상된 아이템을 수리하는 마법이다.",
+      "source": "wiki_mending_equipped",
+      "pick": "k2-1"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000400003045797348,
+    "rulesMs": 0.0036999990697950125,
+    "retrievalMs": 73.51400000334252,
+    "llmMs": 641.1691999965115,
+    "backendTotalMs": 715.2514000044903
+   }
+  },
+  {
+   "id": "hmp-2771676",
+   "url": "https://www.koreaminecraft.net/qna/2771676",
+   "posted": "2021-09-04",
+   "topic": "주민·마을",
+   "stateNote": "",
+   "postVersion": "",
+   "case": "hmp-2771676",
+   "area": "주민·마을",
+   "question": "주민마을에 있다가 4~5번 습격받고 주민들은 다죽고 저도 파괴수한테 죽고 아이템도 잃다보니 멘탈이 너덜너덜해졌네요..이런일이 재발생되지 않게 하려고 철골렘을 소환하려고하는데철골렘은 소환하고 끈으로 묶어두지 않으면 다른곳으로 이동을 한다고 하네요근데 주민마을에 있는 철골렘은 끈으로 묶여있지도 않은데 이동하지 않고 주민마을을 지키던데요 ( 자연적으로 스폰이 되서 그런건지.. )제가 만든 철골렘도 자연적으로 스폰된 철골렘처럼 마을을 지킬까요???",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 0.8,
+   "answer": "마을에서 자연적으로 생기기도 하며, 주민이 좀비 등에 겁을 먹으면 철 골렘이 생기는 원리로 철 농장을 만들어요. 철 골렘은 적대 몹을 공격하고, 주민을 때린 플레이어도 공격해요.",
+   "sources": [
+    "wiki_iron_golem",
+    "wiki_ravager",
+    "basic_torch"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "마을에서 자연적으로 생기기도 하며, 주민이 좀비 등에 겁을 먹으면 철 골렘이 생기는 원리로 철 농장을 만든다.",
+      "source": "wiki_iron_golem",
+      "pick": "k1-4"
+     },
+     {
+      "sentence": "철 골렘은 적대 몹을 공격하고, 주민을 때린 플레이어도 공격한다.",
+      "source": "wiki_iron_golem",
+      "pick": "k1-5"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000400003045797348,
+    "rulesMs": 0.0030000010156072676,
+    "retrievalMs": 39.70949999347795,
+    "llmMs": 576.5299999984563,
+    "backendTotalMs": 617.168099997798
+   }
+  },
+  {
+   "id": "hmp-2761398",
+   "url": "https://www.koreaminecraft.net/qna/2761398",
+   "posted": "2021-08-26",
+   "topic": "주민·번식",
+   "stateNote": "",
+   "postVersion": "",
+   "case": "hmp-2761398",
+   "area": "주민·번식",
+   "question": "주민은 자신의 인벤토리에 식량이 12개 이상 있지 않으면 번식을 하지 않는다 들었는데요,혹시 주민이 자체적으로 음식을 소모하기도 하나요?농사꾼 주민이 다른 주민에게 음식 나눠주는 것 빼고요.",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 0.8,
+   "answer": "주민 인벤토리에 있는 음식의 영양 점수가 12 이상이면 의지가 생기며, 빵 3개 또는 당근·감자·비트 12개면 돼요. 플레이어가 손으로 먹일 수는 없고, 음식을 주민 근처(4블록 안)에 던져 주민이 줍게 하거나 농부 주민이 나눠 준 음식으로 의지가 생겨요.",
+   "sources": [
+    "wiki_villager_breeding",
+    "basic_survival",
+    "wiki_breeding"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "주민 인벤토리에 있는 음식의 영양 점수가 12 이상이면 의지가 생기며, 빵 3개 또는 당근·감자·비트 12개면 된다.",
+      "source": "wiki_villager_breeding",
+      "pick": "k1-1"
+     },
+     {
+      "sentence": "플레이어가 손으로 먹일 수는 없고, 음식을 주민 근처(4블록 안)에 던져 주민이 줍게 하거나 농부 주민이 나눠 준 음식으로 의지가 생긴다.",
+      "source": "wiki_villager_breeding",
+      "pick": "k1-2"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0034999975468963385,
+    "retrievalMs": 52.34500000369735,
+    "llmMs": 583.9592999982415,
+    "backendTotalMs": 637.2765000051004
+   }
+  },
+  {
+   "id": "hmp-2709353",
+   "url": "https://www.koreaminecraft.net/qna/2709353",
+   "posted": "2021-08-05",
+   "topic": "주민·마을",
+   "stateNote": "질문자가 첫 답글에 덧붙인 질문을 본문 뒤에 붙였다.",
+   "postVersion": "",
+   "case": "hmp-2709353",
+   "area": "주민·마을",
+   "question": "초록색 옷을 입은 주민은 직업을 가질 수 없나요??? 아 추가로 번식도 불가능 한가요?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 0.8,
+   "answer": "아기 주민과 멍청이(초록 옷)는 직업을 얻지 않아요. 직업 블록: 퇴비통=농부, 독서대=사서, 용광로=갑옷 대장장이, 훈연기=도살업자, 지도 제작대=지도 제작자, 양조기=성직자, 통=어부, 화살 제작대=화살 제작자, 가마솥=가죽 세공인, 석재 절단기=석공, 베틀=양치기, 대장장이 작업대=도구 대장장이, 숫돌=무기 대장장이.",
+   "sources": [
+    "wiki_villager_use",
+    "wiki_villager_breeding",
+    "wiki_breeding"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "아기 주민과 멍청이(초록 옷)는 직업을 얻지 않는다.",
+      "source": "wiki_villager_use",
+      "pick": "k1-2"
+     },
+     {
+      "sentence": "직업 블록: 퇴비통=농부, 독서대=사서, 용광로=갑옷 대장장이, 훈연기=도살업자, 지도 제작대=지도 제작자, 양조기=성직자, 통=어부, 화살 제작대=화살 제작자, 가마솥=가죽 세공인, 석재 절단기=석공, 베틀=양치기, 대장장이 작업대=도구 대장장이, 숫돌=무기 대장장이.",
+      "source": "wiki_villager_use",
+      "pick": "k1-1"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00029999500839039683,
+    "rulesMs": 0.0034000040614046156,
+    "retrievalMs": 42.78469999553636,
+    "llmMs": 579.5402000003378,
+    "backendTotalMs": 622.8134999983013
+   }
+  },
+  {
+   "id": "hmp-2681887",
+   "url": "https://www.koreaminecraft.net/qna/2681887",
+   "posted": "2021-07-27",
+   "topic": "주민·마을",
+   "stateNote": "사진 없이 본문만 사용.",
+   "postVersion": "",
+   "case": "hmp-2681887",
+   "area": "주민·마을",
+   "question": "사진처럼 주민이 직업을 안가지는데 어떻게 해야하나여?퇴비통도 부숴보고 해봤는데안되요 ㅠㅠ",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 1.0,
+   "answer": "직업 블록: 퇴비통=농부, 독서대=사서, 용광로=갑옷 대장장이, 훈연기=도살업자, 지도 제작대=지도 제작자, 양조기=성직자, 통=어부, 화살 제작대=화살 제작자, 가마솥=가죽 세공인, 석재 절단기=석공, 베틀=양치기, 대장장이 작업대=도구 대장장이, 숫돌=무기 대장장이. 아기 주민과 멍청이(초록 옷)는 직업을 얻지 않아요. 한 번이라도 거래한 주민은 직업이 고정돼요. 직업 블록까지 길이 막혀 있거나 다른 주민이 이미 차지했으면 직업을 얻지 못해요.",
+   "sources": [
+    "wiki_villager_use",
+    "game_loot_candidates_blocks_composter_0",
+    "game_loot_condition_blocks_composter_0_0"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "직업 블록: 퇴비통=농부, 독서대=사서, 용광로=갑옷 대장장이, 훈연기=도살업자, 지도 제작대=지도 제작자, 양조기=성직자, 통=어부, 화살 제작대=화살 제작자, 가마솥=가죽 세공인, 석재 절단기=석공, 베틀=양치기, 대장장이 작업대=도구 대장장이, 숫돌=무기 대장장이.",
+      "source": "wiki_villager_use",
+      "pick": "k1-1"
+     },
+     {
+      "sentence": "아기 주민과 멍청이(초록 옷)는 직업을 얻지 않는다.",
+      "source": "wiki_villager_use",
+      "pick": "k1-2"
+     },
+     {
+      "sentence": "한 번이라도 거래한 주민은 직업이 고정된다.",
+      "source": "wiki_villager_use",
+      "pick": "k1-3"
+     },
+     {
+      "sentence": "직업 블록까지 길이 막혀 있거나 다른 주민이 이미 차지했으면 직업을 얻지 못한다.",
+      "source": "wiki_villager_use",
+      "pick": "k1-4"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000600004568696022,
+    "rulesMs": 0.0027999994927085936,
+    "retrievalMs": 310.93020000116667,
+    "llmMs": 686.9873000032385,
+    "backendTotalMs": 998.6236000040662
+   }
+  },
+  {
+   "id": "hmp-2558200",
+   "url": "https://www.koreaminecraft.net/qna/2558200",
+   "posted": "2021-05-30",
+   "topic": "엔드",
+   "stateNote": "",
+   "postVersion": "",
+   "case": "hmp-2558200",
+   "area": "엔드",
+   "question": "겉날개는 한개밖에 못구하나요??친구랑 같이 겉날개를 찾았는데나머지 한개는 어디서 더 구할수있나요??",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 0.8,
+   "answer": "겉날개는 가슴 장비 칸에 착용하고 공중에서 점프 동작으로 펼쳐 활공해요. 엔드 시티 옆에 생기는 엔드 함선 안의 아이템 액자에 걸려 있으며, 액자를 쳐서 얻어요. 엔드 시티는 엔드 바깥 섬에 있으므로 드래곤 처치 후 생기는 엔드 관문에 엔더 진주를 던져 바깥 섬으로 이동한 뒤 찾아요.",
+   "sources": [
+    "wiki_elytra_use"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "겉날개는 가슴 장비 칸에 착용하고 공중에서 점프 동작으로 펼쳐 활공한다.",
+      "source": "wiki_elytra_use",
+      "pick": "k1-1"
+     },
+     {
+      "sentence": "엔드 시티 옆에 생기는 엔드 함선 안의 아이템 액자에 걸려 있으며, 액자를 쳐서 얻는다.",
+      "source": "wiki_elytra_use",
+      "pick": "k1-2"
+     },
+     {
+      "sentence": "엔드 시티는 엔드 바깥 섬에 있으므로 드래곤 처치 후 생기는 엔드 관문에 엔더 진주를 던져 바깥 섬으로 이동한 뒤 찾는다.",
+      "source": "wiki_elytra_use",
+      "pick": "k1-3"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000200001522898674,
+    "rulesMs": 0.0033000032999552786,
+    "retrievalMs": 100.23630000068806,
+    "llmMs": 535.4750999977114,
+    "backendTotalMs": 636.2127000029432
+   }
+  },
+  {
+   "id": "hmp-2535514",
+   "url": "https://www.koreaminecraft.net/qna/2535514",
+   "posted": "2021-05-17",
+   "topic": "블록 설치",
+   "stateNote": "",
+   "postVersion": "",
+   "case": "hmp-2535514",
+   "area": "블록 설치",
+   "question": "문 블럭 바로 위에 똑같은 모양으로 문을 겹쳐서 설치할 순 없나요? 겹쳐서 설치한 걸 본 적 있는거 같은데 지금 옵티파인도 없이 순정으로 사용해서 그런지 모드 같은 게 필요한 지 궁금합니다.",
+   "mode": "basic",
+   "outcome": "failed(unavailable)",
+   "client_timeout_65s": false,
+   "seconds": 1.0,
+   "answer": "그 부분은 아직 제가 잘 몰라요. 아이템·몹·블록 이름을 넣어서 다시 물어봐 주세요.",
+   "sources": [],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "이 질문에 맞는 내용은 아직 배우지 못했어요. 인터넷 연결 문제는 아니에요.",
+    "아직 배운 내용이 없는 질문이라, 추측으로 답하지 않도록 AI 설명은 생략했어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": {
+    "keywords": [],
+    "proposed": [
+     "문 블럭",
+     "문 블럭 겹치기",
+     "문 블럭 중첩",
+     "문 블럭 중복 설치"
+    ]
+   },
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0034999975468963385,
+    "retrievalMs": 863.584600003378,
+    "llmMs": 0.16119999781949446,
+    "backendTotalMs": 864.4042000014451
+   }
+  },
+  {
+   "id": "hmp-3426885",
+   "url": "https://www.koreaminecraft.net/qna/3426885",
+   "posted": "2023-02-13",
+   "topic": "자동화",
+   "stateNote": "본문 끝 배치 메모 한 줄은 뺐다.",
+   "postVersion": "1.19.3",
+   "case": "hmp-3426885",
+   "area": "자동화",
+   "question": "이제막 철 캐내기 시작해서 제가 재료를 넣으면 감자와 닭고기 같은걸 구워주는 장치를 만드려고 하는데상자>후퍼>모닥불>후퍼>상자 순으로 배치를 했는데상자에서 후퍼로는 넘어가는데 모닥불로는 안넘어가서 해당기능이 동작을 안하는건지 궁금하네요..훈연기의 경우 위쪽에 후퍼와 재료가 들어간 상자옆쪽이나 뒤쪽에 후퍼를 연결해서 연료를 넣으면 되는걸까요?",
+   "mode": "engineering",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 0.6,
+   "answer": "화로의 측면에 연결한 호퍼는 연료 공급에 사용할 수 있어요. 실제 경로 진단은 스캔된 좌표와 호퍼 방향을 근거로 해요. 호퍼는 위쪽 컨테이너에서 아이템을 당기고 연결된 컨테이너로 운반해요. 입력이 있어도 해당 제작법이 유효한지는 별도로 확인해야 해요.",
+   "sources": [
+    "engineering_smoker_input",
+    "engineering_furnace_fuel",
+    "engineering_hopper_transfer"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "주변에서 장치를 찾지 못해 일반 원리만 설명했어요. 실제 회로나 장치 상태는 진단하지 않았어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "화로의 측면에 연결한 호퍼는 연료 공급에 사용할 수 있다.",
+      "source": "engineering_hopper_transfer",
+      "pick": "k3-3"
+     },
+     {
+      "sentence": "실제 경로 진단은 스캔된 좌표와 호퍼 방향을 근거로 한다.",
+      "source": "engineering_hopper_transfer",
+      "pick": "k3-4"
+     },
+     {
+      "sentence": "호퍼는 위쪽 컨테이너에서 아이템을 당기고 연결된 컨테이너로 운반한다.",
+      "source": "engineering_hopper_transfer",
+      "pick": "k3-1"
+     },
+     {
+      "sentence": "입력이 있어도 해당 제작법이 유효한지는 별도로 확인해야 한다.",
+      "source": "engineering_furnace_fuel",
+      "pick": "k2-3"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.012999997125007212,
+    "rulesMs": 0.009400006092619151,
+    "retrievalMs": 4.901599997538142,
+    "llmMs": 594.349200000579,
+    "backendTotalMs": 599.3793000016012
+   }
+  },
+  {
+   "id": "hmp-3272182",
+   "url": "https://www.koreaminecraft.net/qna/3272182",
+   "posted": "2022-07-25",
+   "topic": "조작",
+   "stateNote": "설치 환경을 말한 첫 문장은 뺐다.",
+   "postVersion": "1.19",
+   "case": "hmp-3272182",
+   "area": "조작",
+   "question": "궁금한 건 유튜브보면 서바이벌모드처럼 체력도 다 보이는데 건물 지을때 공중에 떠서 하더라고여..크리에이티브 모드에서는 모든게 한방에 부셔져서 싫은데.. 다른 모드에서 공중에 뜰 수 있나요?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 0.4,
+   "answer": "그 질문에 딱 맞는 내용은 아직 제가 잘 몰라요. 아이템·몹·블록 이름을 넣어서 조금 더 구체적으로 물어봐 주세요.",
+   "sources": [
+    "basic_survival"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00029999500839039683,
+    "rulesMs": 0.0036999990697950125,
+    "retrievalMs": 90.9998000061023,
+    "llmMs": 249.37430000136374,
+    "backendTotalMs": 341.4327999998932
+   }
+  },
+  {
+   "id": "hmp-3269267",
+   "url": "https://www.koreaminecraft.net/qna/3269267",
+   "posted": "2022-07-22",
+   "topic": "무기",
+   "stateNote": "제목과 본문을 합쳤다.",
+   "postVersion": "",
+   "case": "hmp-3269267",
+   "area": "무기",
+   "question": "활이랑 석궁 그리고 삼지창 중에서 누가제일 사거리가 긴가요? 저는 활을 많이 사용해요~!",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 0.6,
+   "answer": "활은 당기는 시간이 길수록 화살이 멀리, 세게 날아가고 최대로 당기면 치명타가 돼요.",
+   "sources": [
+    "wiki_bow_crossbow",
+    "wiki_trident_weather"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "활은 당기는 시간이 길수록 화살이 멀리, 세게 날아가고 최대로 당기면 치명타가 된다.",
+      "source": "wiki_bow_crossbow",
+      "pick": "k1-1"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00039999576983973384,
+    "rulesMs": 0.0036000055843032897,
+    "retrievalMs": 68.90329999441747,
+    "llmMs": 349.84480000275653,
+    "backendTotalMs": 419.81849999865517
+   }
+  },
+  {
+   "id": "hmp-3344527",
+   "url": "https://www.koreaminecraft.net/qna/3344527",
+   "posted": "2022-11-15",
+   "topic": "주민·번식",
+   "stateNote": "",
+   "postVersion": "1.19",
+   "case": "hmp-3344527",
+   "area": "주민·번식",
+   "question": "주민이 교배를 하다가 마지막에 느낌표가 나오더니 실패를 합니다.현재 주민2마리를 농부로 해놓은 상태이며 당근을 2세트이상 가지고있는걸로 알고있습니다 근데 왜 안되는지 궁금합니다.빵도 줘서 해봤는데 결과는 똑같았습니다.",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 1.0,
+   "answer": "주민 인벤토리에 있는 음식의 영양 점수가 12 이상이면 의지가 생기며, 빵 3개 또는 당근·감자·비트 12개면 돼요. 플레이어가 손으로 먹일 수는 없고, 음식을 주민 근처(4블록 안)에 던져 주민이 줍게 하거나 농부 주민이 나눠 준 음식으로 의지가 생겨요. 주민에게는 숨은 인벤토리 8칸이 있고 4블록 안의 음식·씨앗 같은 아이템을 주워요. 음식이 넉넉한 농부(영양 점수 24 이상)는 다른 주민에게 음식을 던져 나눠 주고, 다른 주민은 그 음식으로 번식해요.",
+   "sources": [
+    "wiki_villager_breeding",
+    "wiki_breeding",
+    "wiki_farmer_villager"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "주민 인벤토리에 있는 음식의 영양 점수가 12 이상이면 의지가 생기며, 빵 3개 또는 당근·감자·비트 12개면 된다.",
+      "source": "wiki_villager_breeding",
+      "pick": "k1-1"
+     },
+     {
+      "sentence": "플레이어가 손으로 먹일 수는 없고, 음식을 주민 근처(4블록 안)에 던져 주민이 줍게 하거나 농부 주민이 나눠 준 음식으로 의지가 생긴다.",
+      "source": "wiki_villager_breeding",
+      "pick": "k1-2"
+     },
+     {
+      "sentence": "주민에게는 숨은 인벤토리 8칸이 있고 4블록 안의 음식·씨앗 같은 아이템을 줍는다.",
+      "source": "wiki_farmer_villager",
+      "pick": "k3-1"
+     },
+     {
+      "sentence": "음식이 넉넉한 농부(영양 점수 24 이상)는 다른 주민에게 음식을 던져 나눠 주고, 다른 주민은 그 음식으로 번식한다.",
+      "source": "wiki_farmer_villager",
+      "pick": "k3-3"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0037999998312443495,
+    "retrievalMs": 122.00889999803621,
+    "llmMs": 744.2586999968626,
+    "backendTotalMs": 867.1886000011
+   }
+  },
+  {
+   "id": "hmp-3439713",
+   "url": "https://www.koreaminecraft.net/qna/3439713",
+   "posted": "2023-02-27",
+   "topic": "장비",
+   "stateNote": "",
+   "postVersion": "",
+   "case": "hmp-3439713",
+   "area": "장비",
+   "question": "마인크래프트 철 장비와 다이아 장비들의 내구도가 몇인지 궁금합니다 ㅠㅠ 알려주세용",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 0.4,
+   "answer": "그 질문에 딱 맞는 내용은 아직 제가 잘 몰라요. 아이템·몹·블록 이름을 넣어서 조금 더 구체적으로 물어봐 주세요.",
+   "sources": [
+    "wiki_netherite_upgrade",
+    "wiki_durability_rule"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00029999500839039683,
+    "rulesMs": 0.0032000025385059416,
+    "retrievalMs": 36.631800001487136,
+    "llmMs": 345.1619999977993,
+    "backendTotalMs": 382.3439999978291
+   }
+  },
+  {
+   "id": "dc-219295",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=219295",
+   "posted": "2026-08-30",
+   "topic": "아홀로틀",
+   "stateNote": "",
+   "postVersion": "",
+   "case": "dc-219295",
+   "area": "아홀로틀",
+   "question": "친구랑 야생하다가 파란 아홀로트가 물 웅덩이에 담겨져있는거 구했는데 이거 야생에서 교배 안하고 얻기 힘듦?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 0.8,
+   "answer": "아홀로틀은 무성한 동굴의 물에 산다. 물 양동이로 담아 옮길 수 있고, 열대어 양동이로 번식시켜요. 같은 종류의 동물 두 마리에게 좋아하는 먹이를 주면 사랑 모드가 되어 새끼를 낳아요.",
+   "sources": [
+    "wiki_axolotl",
+    "wiki_breeding"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "아홀로틀은 무성한 동굴의 물에 산다.",
+      "source": "wiki_axolotl",
+      "pick": "k1-1"
+     },
+     {
+      "sentence": "물 양동이로 담아 옮길 수 있고, 열대어 양동이로 번식시킨다.",
+      "source": "wiki_axolotl",
+      "pick": "k1-2"
+     },
+     {
+      "sentence": "같은 종류의 동물 두 마리에게 좋아하는 먹이를 주면 사랑 모드가 되어 새끼를 낳는다.",
+      "source": "wiki_breeding",
+      "pick": "k2-1"
+     }
+    ],
+    "tone": {
+     "converted": 0,
+     "plainLeft": 1
+    }
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.00429999636253342,
+    "retrievalMs": 97.01109999878099,
+    "llmMs": 576.7498999994132,
+    "backendTotalMs": 674.4937999974354
+   }
+  },
+  {
+   "id": "dc-218982",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=218982",
+   "posted": "2026-08-28",
+   "topic": "수중",
+   "stateNote": "제목과 본문을 합쳤다.",
+   "postVersion": "",
+   "case": "dc-218982",
+   "area": "수중",
+   "question": "물 속에서 마그마 블록에 닿으면 왜 공기방울 늘어남? 마크 과학적인 게임 아님?어째서 왜 숨 오래 쉴 수 있는거지?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 0.6,
+   "answer": "물 기둥 바닥에 영혼 모래를 두면 위로 밀어 올리는 거품 기둥, 마그마 블록을 두면 아래로 끌어내리는 거품 기둥이 생겨요. 호흡은 투구에 붙는 마법 부여로 최대 III레벨이며 물속에서 숨을 더 오래 참게 해 줘요.",
+   "sources": [
+    "wiki_bubble_column",
+    "wiki_respiration_ench"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "물 기둥 바닥에 영혼 모래를 두면 위로 밀어 올리는 거품 기둥, 마그마 블록을 두면 아래로 끌어내리는 거품 기둥이 생긴다.",
+      "source": "wiki_bubble_column",
+      "pick": "k1-1"
+     },
+     {
+      "sentence": "호흡은 투구에 붙는 마법 부여로 최대 III레벨이며 물속에서 숨을 더 오래 참게 해 준다.",
+      "source": "wiki_respiration_ench",
+      "pick": "k2-1"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00029999500839039683,
+    "rulesMs": 0.0027999994927085936,
+    "retrievalMs": 104.11700000258861,
+    "llmMs": 468.6340999978711,
+    "backendTotalMs": 573.3765999975731
+   }
+  },
+  {
+   "id": "dc-218944",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=218944",
+   "posted": "2026-08-27",
+   "topic": "진행",
+   "stateNote": "제목과 본문을 합쳤다.",
+   "postVersion": "",
+   "case": "dc-218944",
+   "area": "진행",
+   "question": "야생하면 뭐뭐부터 순서대로 해야됨? 오랜만에 하니까 뭘 할지 몰라서 못하겠어",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 0.8,
+   "answer": "실제 인벤토리를 기준으로 부족한 것부터 준비해요. 첫날에는 나무를 베어 작업대·나무 곡괭이를 만들고, 돌을 캐서 돌 도구와 화로를 만들어요. 밤이 되기 전에 쉼터를 만들거나 양털 3개로 침대를 만들어요. 밤에는 동굴이나 어두운 곳을 피하고, 첫 철을 얻으면 철 곡괭이와 방패를 만들어요.",
+   "sources": [
+    "wiki_first_day"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "실제 인벤토리를 기준으로 부족한 것부터 준비한다.",
+      "source": "wiki_first_day",
+      "pick": "k1-7"
+     },
+     {
+      "sentence": "첫날에는 나무를 베어 작업대·나무 곡괭이를 만들고, 돌을 캐서 돌 도구와 화로를 만든다.",
+      "source": "wiki_first_day",
+      "pick": "k1-1"
+     },
+     {
+      "sentence": "밤이 되기 전에 쉼터를 만들거나 양털 3개로 침대를 만든다.",
+      "source": "wiki_first_day",
+      "pick": "k1-4"
+     },
+     {
+      "sentence": "밤에는 동굴이나 어두운 곳을 피하고, 첫 철을 얻으면 철 곡괭이와 방패를 만든다.",
+      "source": "wiki_first_day",
+      "pick": "k1-6"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000400003045797348,
+    "rulesMs": 0.0032999960239976645,
+    "retrievalMs": 35.049500002060086,
+    "llmMs": 661.2649000016972,
+    "backendTotalMs": 696.757500001695
+   }
+  },
+  {
+   "id": "dc-218739",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=218739",
+   "posted": "2026-08-25",
+   "topic": "네더",
+   "stateNote": "제목과 본문을 합쳤다. 네더 요새 안으로 가정.",
+   "postVersion": "",
+   "case": "dc-218739",
+   "area": "네더",
+   "question": "마크 지옥에도 닭 스폰됨? 여기 블래이즈 유적인데 닭이 왜 있냐",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 0.4,
+   "answer": "그 질문에 딱 맞는 내용은 아직 제가 잘 몰라요. 아이템·몹·블록 이름을 넣어서 조금 더 구체적으로 물어봐 주세요.",
+   "sources": [
+    "wiki_nether_blaze"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000400003045797348,
+    "rulesMs": 0.0034999975468963385,
+    "retrievalMs": 1.554200003738515,
+    "llmMs": 272.03000000008615,
+    "backendTotalMs": 273.950100003276
+   }
+  },
+  {
+   "id": "dc-218704",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=218704",
+   "posted": "2026-08-25",
+   "topic": "주민·마을",
+   "stateNote": "",
+   "postVersion": "",
+   "case": "dc-218704",
+   "area": "주민·마을",
+   "question": "철공장 옆에 주민 교배소 지어도되나요?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 1.0,
+   "answer": "주민 인벤토리에 있는 음식의 영양 점수가 12 이상이면 의지가 생기며, 빵 3개 또는 당근·감자·비트 12개면 돼요. 플레이어가 손으로 먹일 수는 없고, 음식을 주민 근처(4블록 안)에 던져 주민이 줍게 하거나 농부 주민이 나눠 준 음식으로 의지가 생겨요. 아기 주민이 생기려면 아무도 차지하지 않은 침대가 있어야 하고, 침대 위로 2칸이 비어 있어야 하며, 주민이 48블록 안에서 그 침대까지 걸어갈 수 있어야 해요. 침대 위에 반 블록이나 다락문 같은 블록이 있으면 그 침대는 쓸 수 없어요.",
+   "sources": [
+    "wiki_villager_breeding",
+    "wiki_iron_farm",
+    "wiki_iron_golem"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "주민 인벤토리에 있는 음식의 영양 점수가 12 이상이면 의지가 생기며, 빵 3개 또는 당근·감자·비트 12개면 된다.",
+      "source": "wiki_villager_breeding",
+      "pick": "k1-1"
+     },
+     {
+      "sentence": "플레이어가 손으로 먹일 수는 없고, 음식을 주민 근처(4블록 안)에 던져 주민이 줍게 하거나 농부 주민이 나눠 준 음식으로 의지가 생긴다.",
+      "source": "wiki_villager_breeding",
+      "pick": "k1-2"
+     },
+     {
+      "sentence": "아기 주민이 생기려면 아무도 차지하지 않은 침대가 있어야 하고, 침대 위로 2칸이 비어 있어야 하며, 주민이 48블록 안에서 그 침대까지 걸어갈 수 있어야 한다.",
+      "source": "wiki_villager_breeding",
+      "pick": "k1-3"
+     },
+     {
+      "sentence": "침대 위에 반 블록이나 다락문 같은 블록이 있으면 그 침대는 쓸 수 없다.",
+      "source": "wiki_villager_breeding",
+      "pick": "k1-4"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000400003045797348,
+    "rulesMs": 0.0034999975468963385,
+    "retrievalMs": 31.822999997530133,
+    "llmMs": 872.5524999972549,
+    "backendTotalMs": 904.7317000004114
+   }
+  },
+  {
+   "id": "dc-218538",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=218538",
+   "posted": "2026-08-23",
+   "topic": "주민·마을",
+   "stateNote": "제목과 본문을 합쳤다. 앱 서명만 뺌.",
+   "postVersion": "",
+   "case": "dc-218538",
+   "area": "주민·마을",
+   "question": "마크고수들아 주민거래소는 공중에다 지어놓는게 낫냐? 땅에다 지어놓으니 afk할때마다 존나 신경쓰임몹스폰해서 주민죽일까봐",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 0.6,
+   "answer": "그 질문에 딱 맞는 내용은 아직 제가 잘 몰라요. 아이템·몹·블록 이름을 넣어서 조금 더 구체적으로 물어봐 주세요.",
+   "sources": [
+    "wiki_trading_hall",
+    "wiki_trading_basics"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0029000002541579306,
+    "retrievalMs": 33.07399999903282,
+    "llmMs": 410.3224999998929,
+    "backendTotalMs": 443.81219999922905
+   }
+  },
+  {
+   "id": "dc-218013",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=218013",
+   "posted": "2026-08-19",
+   "topic": "주민·번식",
+   "stateNote": "제목과 본문을 합쳤다.",
+   "postVersion": "",
+   "case": "dc-218013",
+   "area": "주민·번식",
+   "question": "브리더 옆에 주민타워만들면 안됨? 아기가 생성이 안되는데",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 0.8,
+   "answer": "주민 인벤토리에 있는 음식의 영양 점수가 12 이상이면 의지가 생기며, 빵 3개 또는 당근·감자·비트 12개면 돼요. 플레이어가 손으로 먹일 수는 없고, 음식을 주민 근처(4블록 안)에 던져 주민이 줍게 하거나 농부 주민이 나눠 준 음식으로 의지가 생겨요. 아기 주민이 생기려면 아무도 차지하지 않은 침대가 있어야 하고, 침대 위로 2칸이 비어 있어야 하며, 주민이 48블록 안에서 그 침대까지 걸어갈 수 있어야 해요.",
+   "sources": [
+    "wiki_villager_breeding"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "주민 인벤토리에 있는 음식의 영양 점수가 12 이상이면 의지가 생기며, 빵 3개 또는 당근·감자·비트 12개면 된다.",
+      "source": "wiki_villager_breeding",
+      "pick": "k1-1"
+     },
+     {
+      "sentence": "플레이어가 손으로 먹일 수는 없고, 음식을 주민 근처(4블록 안)에 던져 주민이 줍게 하거나 농부 주민이 나눠 준 음식으로 의지가 생긴다.",
+      "source": "wiki_villager_breeding",
+      "pick": "k1-2"
+     },
+     {
+      "sentence": "아기 주민이 생기려면 아무도 차지하지 않은 침대가 있어야 하고, 침대 위로 2칸이 비어 있어야 하며, 주민이 48블록 안에서 그 침대까지 걸어갈 수 있어야 한다.",
+      "source": "wiki_villager_breeding",
+      "pick": "k1-3"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00039999576983973384,
+    "rulesMs": 0.0032000025385059416,
+    "retrievalMs": 41.14319999644067,
+    "llmMs": 576.3956999944639,
+    "backendTotalMs": 617.9323999967892
+   }
+  },
+  {
+   "id": "dc-217960",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=217960",
+   "posted": "2026-08-19",
+   "topic": "인챈트·경험치",
+   "stateNote": "제목과 본문을 합쳤다.",
+   "postVersion": "",
+   "case": "dc-217960",
+   "area": "인챈트·경험치",
+   "question": "수선곡괭이는 들고있어야 내구도 회복댐? 교배나 화로아이템으로 경험치수령할때 수선장비로 바꿔줘야대?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 1.0,
+   "answer": "수선은 경험치 구슬을 얻을 때 수선이 부여된 손 또는 장비 슬롯의 손상된 아이템을 수리하는 마법이에요. 내구성 마법 부여는 내구도 감소 확률을 줄이고 수선은 경험치로 고쳐요. 경험치는 몹 처치, 광석 채굴, 화로에서 제련 결과물 꺼내기, 번식, 거래, 낚시로 얻어요. 철·구리·금 광석은 캘 때 경험치를 주지 않고, 원석을 화로에서 제련해 꺼낼 때 경험치를 얻어요.",
+   "sources": [
+    "wiki_mending_equipped",
+    "wiki_durability_rule",
+    "wiki_experience_points"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "수선은 경험치 구슬을 얻을 때 수선이 부여된 손 또는 장비 슬롯의 손상된 아이템을 수리하는 마법이다.",
+      "source": "wiki_mending_equipped",
+      "pick": "k1-1"
+     },
+     {
+      "sentence": "내구성 마법 부여는 내구도 감소 확률을 줄이고 수선은 경험치로 고친다.",
+      "source": "wiki_durability_rule",
+      "pick": "k2-3"
+     },
+     {
+      "sentence": "경험치는 몹 처치, 광석 채굴, 화로에서 제련 결과물 꺼내기, 번식, 거래, 낚시로 얻는다.",
+      "source": "wiki_experience_points",
+      "pick": "k3-1"
+     },
+     {
+      "sentence": "철·구리·금 광석은 캘 때 경험치를 주지 않고, 원석을 화로에서 제련해 꺼낼 때 경험치를 얻는다.",
+      "source": "wiki_experience_points",
+      "pick": "k3-3"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000200001522898674,
+    "rulesMs": 0.0033999967854470015,
+    "retrievalMs": 40.30190000048606,
+    "llmMs": 769.3731999970623,
+    "backendTotalMs": 810.1451999973506
+   }
+  },
+  {
+   "id": "dc-217437",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=217437",
+   "posted": "2026-08-15",
+   "topic": "주민·거래",
+   "stateNote": "제목과 본문을 합쳤다. 개발셋(dc-222704 막대기 가격)과 같은 주제.",
+   "postVersion": "",
+   "case": "dc-217437",
+   "area": "주민·거래",
+   "question": "이거 대장장이들 철주괴 요구갯수 왜 자꾸 늘어나는거임? 4 였는데 22까지 오른건 대체 뭐야??왜자꾸 올라가는거임..저것만 계속사서 그런가???다시 원상태로 못돌려??",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 0.8,
+   "answer": "같은 거래를 재고가 떨어질 만큼 많이 하면 그 품목의 수요가 올라 다음 재입고 때 가격이 오르고, 한동안 거래하지 않으면 다시 내려가요. 주민 거래 가격은 수요에 따라 오르내려요. 습격을 막아 얻는 마을의 영웅 효과도 거래 가격을 낮춰요.",
+   "sources": [
+    "wiki_trade_demand"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "같은 거래를 재고가 떨어질 만큼 많이 하면 그 품목의 수요가 올라 다음 재입고 때 가격이 오르고, 한동안 거래하지 않으면 다시 내려간다.",
+      "source": "wiki_trade_demand",
+      "pick": "k1-2"
+     },
+     {
+      "sentence": "주민 거래 가격은 수요에 따라 오르내린다.",
+      "source": "wiki_trade_demand",
+      "pick": "k1-1"
+     },
+     {
+      "sentence": "습격을 막아 얻는 마을의 영웅 효과도 거래 가격을 낮춘다.",
+      "source": "wiki_trade_demand",
+      "pick": "k1-5"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0031999952625483274,
+    "retrievalMs": 62.602800004242454,
+    "llmMs": 621.4617000005092,
+    "backendTotalMs": 684.7399999969639
+   }
+  },
+  {
+   "id": "dc-217367",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=217367",
+   "posted": "2026-08-15",
+   "topic": "몹",
+   "stateNote": "본문 없음, 제목만.",
+   "postVersion": "",
+   "case": "dc-217367",
+   "area": "몹",
+   "question": "몹들이 익사를 할까요?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 0.4,
+   "answer": "그 질문에 딱 맞는 내용은 아직 제가 잘 몰라요. 아이템·몹·블록 이름을 넣어서 조금 더 구체적으로 물어봐 주세요.",
+   "sources": [
+    "wiki_drowning_rule"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0027999994927085936,
+    "retrievalMs": 24.109599995426834,
+    "llmMs": 243.63499999890337,
+    "backendTotalMs": 268.0277000035858
+   }
+  },
+  {
+   "id": "dc-217358",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=217358",
+   "posted": "2026-08-15",
+   "topic": "자동화",
+   "stateNote": "제목과 본문을 합쳤다.",
+   "postVersion": "",
+   "case": "dc-217358",
+   "area": "자동화",
+   "question": "호퍼카트 어떻게 쓰는 건가요 화로에 넣은 걸 안빨아먹고카트에 넣은것도 배출을 안하는데ㅠ",
+   "mode": "engineering",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 0.6,
+   "answer": "화로의 측면에 연결한 호퍼는 연료 공급에 사용할 수 있어요. 호퍼는 위쪽 컨테이너에서 아이템을 당기고 연결된 컨테이너로 운반해요. 레드스톤 신호를 받는 호퍼는 자체 수집, 당기기, 밀어넣기 동작을 멈춰요. 입력이 있어도 해당 제작법이 유효한지는 별도로 확인해야 해요.",
+   "sources": [
+    "engineering_furnace_fuel",
+    "engineering_hopper_lock",
+    "engineering_hopper_transfer"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "주변에서 장치를 찾지 못해 일반 원리만 설명했어요. 실제 회로나 장치 상태는 진단하지 않았어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "화로의 측면에 연결한 호퍼는 연료 공급에 사용할 수 있다.",
+      "source": "engineering_hopper_transfer",
+      "pick": "k3-3"
+     },
+     {
+      "sentence": "호퍼는 위쪽 컨테이너에서 아이템을 당기고 연결된 컨테이너로 운반한다.",
+      "source": "engineering_hopper_transfer",
+      "pick": "k3-1"
+     },
+     {
+      "sentence": "레드스톤 신호를 받는 호퍼는 자체 수집, 당기기, 밀어넣기 동작을 멈춘다.",
+      "source": "engineering_hopper_lock",
+      "pick": "k2-1"
+     },
+     {
+      "sentence": "입력이 있어도 해당 제작법이 유효한지는 별도로 확인해야 한다.",
+      "source": "engineering_furnace_fuel",
+      "pick": "k1-3"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.011900003300979733,
+    "rulesMs": 0.00839999847812578,
+    "retrievalMs": 4.07410000480013,
+    "llmMs": 585.709200000565,
+    "backendTotalMs": 589.8821000009775
+   }
+  },
+  {
+   "id": "dc-216369",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=216369",
+   "posted": "2026-08-09",
+   "topic": "철 농장",
+   "stateNote": "제목과 본문을 합쳤다. 앱 서명만 뺌.",
+   "postVersion": "",
+   "case": "dc-216369",
+   "area": "철 농장",
+   "question": "철공장 좀비 없이도 가능한거아님? 왜 좀비 씀",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 1.0,
+   "answer": "겁을 주는 방법은 좀비를 주민 근처(약 6블록 안)에 가둬 두는 것이 가장 흔해요. 주민 주변 16블록 안에서 최근 30초 동안 철 골렘이 감지되면 새 골렘이 생기지 않으므로 골렘은 생기자마자 용암 등으로 처치하거나 멀리 떨어뜨려요. 좀비는 밤과 어두운 곳에서 생기고 햇빛을 받으면 불타요(투구를 쓰면 타지 않음). 좀비는 주민을 공격해 좀비 주민으로 만들 수 있어요.",
+   "sources": [
+    "wiki_iron_farm",
+    "wiki_iron_golem",
+    "wiki_zombie_basic"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "겁을 주는 방법은 좀비를 주민 근처(약 6블록 안)에 가둬 두는 것이 가장 흔하다.",
+      "source": "wiki_iron_farm",
+      "pick": "k1-3"
+     },
+     {
+      "sentence": "주민 주변 16블록 안에서 최근 30초 동안 철 골렘이 감지되면 새 골렘이 생기지 않으므로 골렘은 생기자마자 용암 등으로 처치하거나 멀리 떨어뜨린다.",
+      "source": "wiki_iron_farm",
+      "pick": "k1-4"
+     },
+     {
+      "sentence": "좀비는 밤과 어두운 곳에서 생기고 햇빛을 받으면 불탄다(투구를 쓰면 타지 않음).",
+      "source": "wiki_zombie_basic",
+      "pick": "k3-1"
+     },
+     {
+      "sentence": "좀비는 주민을 공격해 좀비 주민으로 만들 수 있다.",
+      "source": "wiki_zombie_basic",
+      "pick": "k3-3"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0033000032999552786,
+    "retrievalMs": 95.15819999796804,
+    "llmMs": 736.6982999956235,
+    "backendTotalMs": 832.3273999994854
+   }
+  },
+  {
+   "id": "dc-216363",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=216363",
+   "posted": "2026-08-09",
+   "topic": "인챈트",
+   "stateNote": "제목과 본문을 합쳤다.",
+   "postVersion": "",
+   "case": "dc-216363",
+   "area": "인챈트",
+   "question": "마크인챈트 어캄? 인챈트했는데 효과가 중첩될수잇음?내꺼는 하나만 뜨던데",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 0.4,
+   "answer": "그 질문에 딱 맞는 내용은 아직 제가 잘 몰라요. 아이템·몹·블록 이름을 넣어서 조금 더 구체적으로 물어봐 주세요.",
+   "sources": [
+    "wiki_anvil_use"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0032999960239976645,
+    "retrievalMs": 43.90589999820804,
+    "llmMs": 328.6030999952345,
+    "backendTotalMs": 372.94719999772497
+   }
+  },
+  {
+   "id": "dc-216322",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=216322",
+   "posted": "2026-08-09",
+   "topic": "동물",
+   "stateNote": "제목과 본문을 합쳤다. 기준 답의 황금 민들레는 26.1 기능이라 1.21.10에는 없다.",
+   "postVersion": "",
+   "case": "dc-216322",
+   "area": "동물",
+   "question": "동물들 평생 애기로 못해? 그런건 없어 ㅜㅜ?",
+   "mode": "basic",
+   "outcome": "failed(unavailable)",
+   "client_timeout_65s": false,
+   "seconds": 0.6,
+   "answer": "그 부분은 아직 제가 잘 몰라요. 아이템·몹·블록 이름을 넣어서 다시 물어봐 주세요.",
+   "sources": [],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "이 질문에 맞는 내용은 아직 배우지 못했어요. 인터넷 연결 문제는 아니에요.",
+    "아직 배운 내용이 없는 질문이라, 추측으로 답하지 않도록 AI 설명은 생략했어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": {
+    "keywords": [],
+    "proposed": [
+     "애기 상태",
+     "동물",
+     "애기 상태 지속",
+     "애기 상태 효과"
+    ]
+   },
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0033999967854470015,
+    "retrievalMs": 498.4293000015896,
+    "llmMs": 0.07429999823216349,
+    "backendTotalMs": 498.8615000038408
+   }
+  },
+  {
+   "id": "dc-215922",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=215922",
+   "posted": "2026-08-07",
+   "topic": "광물",
+   "stateNote": "",
+   "postVersion": "",
+   "case": "dc-215922",
+   "area": "광물",
+   "question": "구리 많이 나오는 y좌표 있음? 있으면 알려주셈",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 0.8,
+   "answer": "구리 광석, 심층암 구리 광석은 악지, 대나무 정글, 해변, 자작나무 숲 같은 곳에서 생성돼요. 구리 광석, 심층암 구리 광석은 점적석 동굴 같은 곳에서 생성돼요.",
+   "sources": [
+    "game_ore_generation_ore_copper",
+    "game_ore_generation_ore_copper_large",
+    "game_copper_ingot_uses"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "구리 광석, 심층암 구리 광석은 악지, 대나무 정글, 해변, 자작나무 숲 같은 곳에서 생성돼요.",
+      "source": "game_ore_generation_ore_copper",
+      "pick": "k1-1"
+     },
+     {
+      "sentence": "구리 광석, 심층암 구리 광석은 점적석 동굴 같은 곳에서 생성돼요.",
+      "source": "game_ore_generation_ore_copper_large",
+      "pick": "k2-1"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000400003045797348,
+    "rulesMs": 0.0035999983083456755,
+    "retrievalMs": 243.4655999968527,
+    "llmMs": 397.4588999990374,
+    "backendTotalMs": 641.4494999989984
+   }
+  },
+  {
+   "id": "dc-215523",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=215523",
+   "posted": "2026-08-04",
+   "topic": "주민·거래",
+   "stateNote": "'막혔우'는 서버 규칙으로 막혔다는 뜻으로 보임.",
+   "postVersion": "",
+   "case": "dc-215523",
+   "area": "주민·거래",
+   "question": "마인크래프트 에메랄드 어케 벌음?? 실농장이랑 갈고리농장 다 막혔우...",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 1.8,
+   "answer": "습격 농장은 침대 1개와 주민 1명으로 마을을 만들고, 습격 징조 효과를 가진 채 마을에 들어가 습격을 반복시켜요. 1.21.10에서는 불길한 병을 마셔 흉조를 얻고, 흉조를 가진 채 마을에 들어가면 습격 징조로 바뀐 뒤 습격이 시작돼요. 습격 밖에서 약탈자 대장을 처치하면 불길한 병이 떨어져요. 습격자가 원하는 곳에만 생기도록 주변을 나뭇잎, 비계, 유리, 아래 반 블록, 물 같은 생성 불가 블록으로 덮어요.",
+   "sources": [
+    "wiki_raid_farm"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "습격 농장은 침대 1개와 주민 1명으로 마을을 만들고, 습격 징조 효과를 가진 채 마을에 들어가 습격을 반복시킨다.",
+      "source": "wiki_raid_farm",
+      "pick": "k1-1"
+     },
+     {
+      "sentence": "1.21.10에서는 불길한 병을 마셔 흉조를 얻고, 흉조를 가진 채 마을에 들어가면 습격 징조로 바뀐 뒤 습격이 시작된다.",
+      "source": "wiki_raid_farm",
+      "pick": "k1-2"
+     },
+     {
+      "sentence": "습격 밖에서 약탈자 대장을 처치하면 불길한 병이 떨어진다.",
+      "source": "wiki_raid_farm",
+      "pick": "k1-3"
+     },
+     {
+      "sentence": "습격자가 원하는 곳에만 생기도록 주변을 나뭇잎, 비계, 유리, 아래 반 블록, 물 같은 생성 불가 블록으로 덮는다.",
+      "source": "wiki_raid_farm",
+      "pick": "k1-4"
+     }
+    ]
+   },
+   "queryRewrite": {
+    "keywords": [
+     "에메랄드 농장"
+    ],
+    "proposed": [
+     "에메랄드",
+     "에메랄드 채굴",
+     "에메랄드 농장",
+     "에메랄드 생성",
+     "에메랄드 채굴 위치",
+     "에메랄드 마인크래프트"
+    ]
+   },
+   "timings": {
+    "graphMs": 0.00029999500839039683,
+    "rulesMs": 0.0030000010156072676,
+    "retrievalMs": 1063.2173000049079,
+    "llmMs": 630.1994000023114,
+    "backendTotalMs": 1693.8019000008353
+   }
+  },
+  {
+   "id": "dc-215172",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=215172",
+   "posted": "2026-08-02",
+   "topic": "거래",
+   "stateNote": "",
+   "postVersion": "",
+   "case": "dc-215172",
+   "area": "거래",
+   "question": "떠돌이 상인한테 우유 담긴 양동이 팔면 양동이도 같이 없어짐??",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 0.4,
+   "answer": "그 질문에 딱 맞는 내용은 아직 제가 잘 몰라요. 아이템·몹·블록 이름을 넣어서 조금 더 구체적으로 물어봐 주세요.",
+   "sources": [
+    "wiki_milk_effects"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000200001522898674,
+    "rulesMs": 0.0032000025385059416,
+    "retrievalMs": 34.319200000027195,
+    "llmMs": 240.10439999983646,
+    "backendTotalMs": 274.8012000010931
+   }
+  },
+  {
+   "id": "dc-215155",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=215155",
+   "posted": "2026-08-02",
+   "topic": "몹 드롭",
+   "stateNote": "앱 서명만 뺌.",
+   "postVersion": "",
+   "case": "dc-215155",
+   "area": "몹 드롭",
+   "question": "마크 고수들아 화약 얻는거 몹타워가 제일 낫냐? 직접구하려니까 존나 힘드네",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 0.6,
+   "answer": "크리퍼 농장은 화약을 모으는 가장 확실한 방법이에요. 생성된 크리퍼를 모닥불로 태우거나 약탈 III 검으로 처치해요. 고양이를 두면 크리퍼가 피하므로 생성 바닥에서 몰아낼 때 써요. 번개 맞은 충전된 크리퍼의 폭발로 몹 머리를 얻을 수 있지만 번개가 필요해 만들기 어려워요.",
+   "sources": [
+    "wiki_creeper_farm"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "크리퍼 농장은 화약을 모으는 가장 확실한 방법이다.",
+      "source": "wiki_creeper_farm",
+      "pick": "k1-1"
+     },
+     {
+      "sentence": "생성된 크리퍼를 모닥불로 태우거나 약탈 III 검으로 처치한다.",
+      "source": "wiki_creeper_farm",
+      "pick": "k1-2"
+     },
+     {
+      "sentence": "고양이를 두면 크리퍼가 피하므로 생성 바닥에서 몰아낼 때 쓴다.",
+      "source": "wiki_creeper_farm",
+      "pick": "k1-3"
+     },
+     {
+      "sentence": "번개 맞은 충전된 크리퍼의 폭발로 몹 머리를 얻을 수 있지만 번개가 필요해 만들기 어렵다.",
+      "source": "wiki_creeper_farm",
+      "pick": "k1-4"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0040000013541430235,
+    "retrievalMs": 35.514299997885246,
+    "llmMs": 563.9112999997451,
+    "backendTotalMs": 599.8214999999618
+   }
+  },
+  {
+   "id": "dc-214604",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=214604",
+   "posted": "2026-07-30",
+   "topic": "진행",
+   "stateNote": "",
+   "postVersion": "",
+   "case": "dc-214604",
+   "area": "진행",
+   "question": "엔더드래곤잡고 겉날개얻고나면 머함?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 0.6,
+   "answer": "겉날개는 가슴 장비 칸에 착용하고 공중에서 점프 동작으로 펼쳐 활공해요. 엔드 시티는 엔드 바깥 섬에 있으므로 드래곤 처치 후 생기는 엔드 관문에 엔더 진주를 던져 바깥 섬으로 이동한 뒤 찾아요. 고도·방향·장애물과 내구도를 확인하고 추락과 충돌에 대비해요.",
+   "sources": [
+    "wiki_elytra_use"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "겉날개는 가슴 장비 칸에 착용하고 공중에서 점프 동작으로 펼쳐 활공한다.",
+      "source": "wiki_elytra_use",
+      "pick": "k1-1"
+     },
+     {
+      "sentence": "엔드 시티는 엔드 바깥 섬에 있으므로 드래곤 처치 후 생기는 엔드 관문에 엔더 진주를 던져 바깥 섬으로 이동한 뒤 찾는다.",
+      "source": "wiki_elytra_use",
+      "pick": "k1-3"
+     },
+     {
+      "sentence": "고도·방향·장애물과 내구도를 확인하고 추락과 충돌에 대비한다.",
+      "source": "wiki_elytra_use",
+      "pick": "k1-5"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000400003045797348,
+    "rulesMs": 0.0032999960239976645,
+    "retrievalMs": 26.437100001203362,
+    "llmMs": 504.38089999806834,
+    "backendTotalMs": 531.1304999995627
+   }
+  },
+  {
+   "id": "dc-214329",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=214329",
+   "posted": "2026-07-28",
+   "topic": "주민·거래",
+   "stateNote": "앱 서명만 뺌.",
+   "postVersion": "",
+   "case": "dc-214329",
+   "area": "주민·거래",
+   "question": "주민거래로 수선 뜨는거 맞음? 그냥 내가 운홀쭉이인가 한시간동안 행운이랑 수선 둘다 구경도 못해봄;;",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 0.8,
+   "answer": "행운은 지원되는 블록의 드롭 수량이나 확률에 영향을 줘요. 모든 블록에서 아이템이 무조건 증가하는 것은 아니며 철이나 다이아몬드 블록 자체를 증식시키는 효과가 아니에요. 해당 광석의 도구 등급 조건과 섬세한 손길의 배타 조건도 확인해요.",
+   "sources": [
+    "wiki_fortune_limits",
+    "wiki_mending_equipped",
+    "wiki_trading_basics"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "행운은 지원되는 블록의 드롭 수량이나 확률에 영향을 준다.",
+      "source": "wiki_fortune_limits",
+      "pick": "k1-1"
+     },
+     {
+      "sentence": "모든 블록에서 아이템이 무조건 증가하는 것은 아니며 철이나 다이아몬드 블록 자체를 증식시키는 효과가 아니다.",
+      "source": "wiki_fortune_limits",
+      "pick": "k1-2"
+     },
+     {
+      "sentence": "해당 광석의 도구 등급 조건과 섬세한 손길의 배타 조건도 확인한다.",
+      "source": "wiki_fortune_limits",
+      "pick": "k1-3"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000400003045797348,
+    "rulesMs": 0.0030999945010989904,
+    "retrievalMs": 61.66540000413079,
+    "llmMs": 573.7841999944067,
+    "backendTotalMs": 636.1924000011641
+   }
+  },
+  {
+   "id": "dc-214018",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=214018",
+   "posted": "2026-07-26",
+   "topic": "몹 스폰",
+   "stateNote": "",
+   "postVersion": "",
+   "case": "dc-214018",
+   "area": "몹 스폰",
+   "question": "서바이벌하는데 크리퍼가 집 부수는게 짜증나서 집 근처 반디불이 덤불로 도배하려는데 그럼 집근처에 좀비 생성 안되나요??",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 0.6,
+   "answer": "그 질문에 딱 맞는 내용은 아직 제가 잘 몰라요. 아이템·몹·블록 이름을 넣어서 조금 더 구체적으로 물어봐 주세요.",
+   "sources": [
+    "game_loot_candidates_entities_creeper_0",
+    "game_loot_condition_entities_creeper_0_0",
+    "game_loot_condition_entities_creeper_1_0"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00039999576983973384,
+    "rulesMs": 0.0037999998312443495,
+    "retrievalMs": 272.2922000029939,
+    "llmMs": 272.15029999933904,
+    "backendTotalMs": 545.3906999973697
+   }
+  },
+  {
+   "id": "dc-213151",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=213151",
+   "posted": "2026-07-21",
+   "topic": "주민·번식",
+   "stateNote": "제목과 본문을 합쳤다. 사진 없이 본문만.",
+   "postVersion": "",
+   "case": "dc-213151",
+   "area": "주민·번식",
+   "question": "주민이 번식을 안함 왜이러는지 알려주실분 유튜브 보고 똑같이 만들었음 침대 위 천장은 높게 해놨고. 근데 3일전에 지은 공장인데 아직도 한마리도 번식을 안함 음식은 충분히 줌",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 1.0,
+   "answer": "주민 인벤토리에 있는 음식의 영양 점수가 12 이상이면 의지가 생기며, 빵 3개 또는 당근·감자·비트 12개면 돼요. 플레이어가 손으로 먹일 수는 없고, 음식을 주민 근처(4블록 안)에 던져 주민이 줍게 하거나 농부 주민이 나눠 준 음식으로 의지가 생겨요. 아기 주민이 생기려면 아무도 차지하지 않은 침대가 있어야 하고, 침대 위로 2칸이 비어 있어야 하며, 주민이 48블록 안에서 그 침대까지 걸어갈 수 있어야 해요. 침대 위에 반 블록이나 다락문 같은 블록이 있으면 그 침대는 쓸 수 없어요.",
+   "sources": [
+    "wiki_villager_breeding",
+    "basic_survival",
+    "wiki_breeding"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "주민 인벤토리에 있는 음식의 영양 점수가 12 이상이면 의지가 생기며, 빵 3개 또는 당근·감자·비트 12개면 된다.",
+      "source": "wiki_villager_breeding",
+      "pick": "k1-1"
+     },
+     {
+      "sentence": "플레이어가 손으로 먹일 수는 없고, 음식을 주민 근처(4블록 안)에 던져 주민이 줍게 하거나 농부 주민이 나눠 준 음식으로 의지가 생긴다.",
+      "source": "wiki_villager_breeding",
+      "pick": "k1-2"
+     },
+     {
+      "sentence": "아기 주민이 생기려면 아무도 차지하지 않은 침대가 있어야 하고, 침대 위로 2칸이 비어 있어야 하며, 주민이 48블록 안에서 그 침대까지 걸어갈 수 있어야 한다.",
+      "source": "wiki_villager_breeding",
+      "pick": "k1-3"
+     },
+     {
+      "sentence": "침대 위에 반 블록이나 다락문 같은 블록이 있으면 그 침대는 쓸 수 없다.",
+      "source": "wiki_villager_breeding",
+      "pick": "k1-4"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000400003045797348,
+    "rulesMs": 0.0035999983083456755,
+    "retrievalMs": 66.44180000148481,
+    "llmMs": 767.1410999973887,
+    "backendTotalMs": 834.1257000065525
+   }
+  },
+  {
+   "id": "dc-213077",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=213077",
+   "posted": "2026-07-20",
+   "topic": "인챈트",
+   "stateNote": "제목과 본문을 합쳤다.",
+   "postVersion": "",
+   "case": "dc-213077",
+   "area": "인챈트",
+   "question": "인챈트 최대 몇 개까지 붙일 수 있음? 모루 박으면 ㅇㅇ",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 0.6,
+   "answer": "비용이 40레벨 이상이 되면 '너무 비쌉니다'가 뜨고 서바이벌에서는 더 할 수 없어요.",
+   "sources": [
+    "wiki_anvil_use"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "비용이 40레벨 이상이 되면 '너무 비쌉니다'가 뜨고 서바이벌에서는 더 할 수 없다.",
+      "source": "wiki_anvil_use",
+      "pick": "k1-3"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0032999960239976645,
+    "retrievalMs": 36.656000003858935,
+    "llmMs": 369.1631000037887,
+    "backendTotalMs": 406.217600000673
+   }
+  },
+  {
+   "id": "dc-212487",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=212487",
+   "posted": "2026-07-16",
+   "topic": "주민·거래",
+   "stateNote": "제목과 본문을 합쳤다.",
+   "postVersion": "",
+   "case": "dc-212487",
+   "area": "주민·거래",
+   "question": "수선 주민작 어케 하나요? 늪주민 한테 거래해야 한다고 듣긴 했는데이거에요 아니면그냥 아무 바이옴에서나 수선 뜰때 까지 해야해요?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 0.8,
+   "answer": "수선은 경험치 구슬을 얻을 때 수선이 부여된 손 또는 장비 슬롯의 손상된 아이템을 수리하는 마법이에요. 마법 부여대에서는 나오지 않는 보물 마법이며, 사서 주민 거래, 낚시 보물, 구조물 상자에서 마법이 부여된 책으로 얻은 뒤 모루로 장비에 합쳐요. 가방 속 모든 아이템이 자동 수리되는 것은 아니에요.",
+   "sources": [
+    "wiki_mending_equipped",
+    "wiki_trading_basics",
+    "game_enchantment_mending"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "수선은 경험치 구슬을 얻을 때 수선이 부여된 손 또는 장비 슬롯의 손상된 아이템을 수리하는 마법이다.",
+      "source": "wiki_mending_equipped",
+      "pick": "k1-1"
+     },
+     {
+      "sentence": "마법 부여대에서는 나오지 않는 보물 마법이며, 사서 주민 거래, 낚시 보물, 구조물 상자에서 마법이 부여된 책으로 얻은 뒤 모루로 장비에 합친다.",
+      "source": "wiki_mending_equipped",
+      "pick": "k1-2"
+     },
+     {
+      "sentence": "가방 속 모든 아이템이 자동 수리되는 것은 아니다.",
+      "source": "wiki_mending_equipped",
+      "pick": "k1-3"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00039999576983973384,
+    "rulesMs": 0.0030000010156072676,
+    "retrievalMs": 77.3713000016869,
+    "llmMs": 564.7113000013633,
+    "backendTotalMs": 642.7598999944166
+   }
+  },
+  {
+   "id": "dc-210778",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=210778",
+   "posted": "2026-07-03",
+   "topic": "구리 골렘",
+   "stateNote": "제목: 구리골렘 질문. 사진 속 배치는 알 수 없음.",
+   "postVersion": "",
+   "case": "dc-210778",
+   "area": "구리 골렘",
+   "question": "이런식으로 배치 해놨는데빨간 선 방향으로 템 정리를 하게끔 뒀는데흙을 둔 초록 원 상자 놔두고 노란 원 상자에 흙을 넣어요어케 해결 할 수 있는 방법이 없나요?",
+   "mode": "basic",
+   "outcome": "failed(unavailable)",
+   "client_timeout_65s": false,
+   "seconds": 0.6,
+   "answer": "그 부분은 아직 제가 잘 몰라요. 아이템·몹·블록 이름을 넣어서 다시 물어봐 주세요.",
+   "sources": [],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "이 질문에 맞는 내용은 아직 배우지 못했어요. 인터넷 연결 문제는 아니에요.",
+    "아직 배운 내용이 없는 질문이라, 추측으로 답하지 않도록 AI 설명은 생략했어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": {
+    "keywords": [],
+    "proposed": [
+     "토양",
+     "토양 상자",
+     "토양 저장 상자",
+     "토양 템플릿"
+    ]
+   },
+   "timings": {
+    "graphMs": 0.00039999576983973384,
+    "rulesMs": 0.0033000032999552786,
+    "retrievalMs": 566.9148000015412,
+    "llmMs": 0.1953999963006936,
+    "backendTotalMs": 567.9429000010714
+   }
+  },
+  {
+   "id": "dc-210381",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=210381",
+   "posted": "2026-06-30",
+   "topic": "소리",
+   "stateNote": "제목과 본문을 합쳤다.",
+   "postVersion": "",
+   "case": "dc-210381",
+   "area": "소리",
+   "question": "광질하는 데 근처에서 흙파는? 소리 들리는데 이건 뭔 소리임? 혼자서 야생 중인데 갑자기 어디서 흙블록 부수는 소리가 들리길려서 주변 둘러봤는데 아무것도 없던데 뭐임? 내 소린가 해서 가만히 있었는데 계속 나네 무슨 몹이 내는 소리임?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 0.8,
+   "answer": "그 질문에 딱 맞는 내용은 아직 제가 잘 몰라요. 아이템·몹·블록 이름을 넣어서 조금 더 구체적으로 물어봐 주세요.",
+   "sources": [
+    "basic_survival",
+    "wiki_mining_strategy"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000400003045797348,
+    "rulesMs": 0.0033999967854470015,
+    "retrievalMs": 294.76570000406355,
+    "llmMs": 339.79480000562035,
+    "backendTotalMs": 635.332700003346
+   }
+  },
+  {
+   "id": "dc-210244",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=210244",
+   "posted": "2026-06-28",
+   "topic": "주민·마을",
+   "stateNote": "제목과 본문을 합쳤다. 사진 속 구조는 알 수 없음.",
+   "postVersion": "",
+   "case": "dc-210244",
+   "area": "주민·마을",
+   "question": "마크 뉴비인데 주민 이렇게 가둬나도 되는거임? 이렇게 해놓고 횃불만 잘 켜놓으면 주민들 안죽는거 맞냐",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 0.4,
+   "answer": "그 질문에 딱 맞는 내용은 아직 제가 잘 몰라요. 아이템·몹·블록 이름을 넣어서 조금 더 구체적으로 물어봐 주세요.",
+   "sources": [
+    "basic_torch"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00039999576983973384,
+    "rulesMs": 0.0032000025385059416,
+    "retrievalMs": 91.24120000342373,
+    "llmMs": 257.5980999972671,
+    "backendTotalMs": 349.4952999972156
+   }
+  },
+  {
+   "id": "dc-210185",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=210185",
+   "posted": "2026-06-28",
+   "topic": "광물",
+   "stateNote": "인사 한 줄만 뺌. y -55로 가정.",
+   "postVersion": "",
+   "case": "dc-210185",
+   "area": "광물",
+   "question": "처음 마크 할 때는 다이아 은근 잘 나오길래 익숙해지면 금방 파밍하겠구나 했는데요그 후로 2번째, 3번째, 4번째 새 월드를 만들어봐도 다이아를 한개도 구경을 못해봤어요.다이아 캐는건 주로 Y축 -50~ 60에서 시도하고 있습니다.다이아 위치는 오로지 운인가요? 아니면 혹시 땅 속이라도 어떤 지형에서는 다이아가 안나온다거나 하는 조건이 있나요?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 0.6,
+   "answer": "다이아몬드 광석이라면 철·다이아몬드·네더라이트 곡괭이로 캐야 다이아몬드가 나와요. 지금 손에 든 철 곡괭이는 이 조건에 맞아요. 바라보는 블록이나 주변 용암은 제가 볼 수 없으니 직접 확인해 주세요.\n다이아몬드 광석과 심층암 다이아몬드 광석에서 다이아몬드를 얻으려면 철·다이아몬드·네더라이트 곡괭이를 사용해요. 나무·돌·구리·금 곡괭이로는 수확 도구 조건을 충족하지 못해요.",
+   "sources": [
+    "game_diamond_harvest",
+    "wiki_diamond_mining"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "다이아몬드 광석과 심층암 다이아몬드 광석에서 다이아몬드를 얻으려면 철·다이아몬드·네더라이트 곡괭이를 사용한다.",
+      "source": "wiki_diamond_mining",
+      "pick": "k2-1"
+     },
+     {
+      "sentence": "나무·돌·구리·금 곡괭이로는 수확 도구 조건을 충족하지 못한다.",
+      "source": "wiki_diamond_mining",
+      "pick": "k2-2"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0033000032999552786,
+    "retrievalMs": 2.4858999968273565,
+    "llmMs": 485.19600000145147,
+    "backendTotalMs": 488.5969000024488
+   }
+  },
+  {
+   "id": "dc-210082",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=210082",
+   "posted": "2026-06-27",
+   "topic": "화재",
+   "stateNote": "제목: 나무집이 자연발화도 함?",
+   "postVersion": "",
+   "case": "dc-210082",
+   "area": "화재",
+   "question": "한 11?12?년전에 내가 좆고딩이던 시절인데마크 나무집을 지어놓고 내가 어디 나갔다 돌아왔는데집이 막 불타고있었음죄다 타버려서 탬만 겨우 건졋던기억이있는데아직도 왜집이 타버렷는지 모르겟음..",
+   "mode": "basic",
+   "outcome": "failed(unavailable)",
+   "client_timeout_65s": false,
+   "seconds": 0.6,
+   "answer": "그 부분은 아직 제가 잘 몰라요. 아이템·몹·블록 이름을 넣어서 다시 물어봐 주세요.",
+   "sources": [],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "이 질문에 맞는 내용은 아직 배우지 못했어요. 인터넷 연결 문제는 아니에요.",
+    "아직 배운 내용이 없는 질문이라, 추측으로 답하지 않도록 AI 설명은 생략했어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": {
+    "keywords": [],
+    "proposed": [
+     "불꽃",
+     "불타는 집",
+     "불이 나다",
+     "집이 타는 현상"
+    ]
+   },
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0032999960239976645,
+    "retrievalMs": 592.7318000030937,
+    "llmMs": 0.1460999992559664,
+    "backendTotalMs": 593.5233999989578
+   }
+  },
+  {
+   "id": "dc-209880",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=209880",
+   "posted": "2026-06-27",
+   "topic": "경험치",
+   "stateNote": "",
+   "postVersion": "",
+   "case": "dc-209880",
+   "area": "경험치",
+   "question": "마크 경험치 팜 뭐가 제일 좋아요? 엔더맨팜, 좀피팜, 좀벌레팜이 젤 유명하던데",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 0.8,
+   "answer": "경험치 농장은 몹을 높이 떨어뜨려 체력을 반 칸 정도로 만든 뒤 플레이어가 한 번 쳐서 마무리하는 방식(낙사 마무리)을 써요. 엔더맨 농장은 엔더 진주와 많은 경험치를 줘요. 엔더맨은 오버월드의 어두운 곳에도 생기지만 드물게 생겨 농장 효율이 낮아요. 엔드 다음으로는 네더의 뒤틀린 숲에서 많이 생겨요.",
+   "sources": [
+    "wiki_farm_xp_rule",
+    "wiki_enderman_farm",
+    "wiki_enderman"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "경험치 농장은 몹을 높이 떨어뜨려 체력을 반 칸 정도로 만든 뒤 플레이어가 한 번 쳐서 마무리하는 방식(낙사 마무리)을 쓴다.",
+      "source": "wiki_farm_xp_rule",
+      "pick": "k1-2"
+     },
+     {
+      "sentence": "엔더맨 농장은 엔더 진주와 많은 경험치를 준다.",
+      "source": "wiki_enderman_farm",
+      "pick": "k2-7"
+     },
+     {
+      "sentence": "엔더맨은 오버월드의 어두운 곳에도 생기지만 드물게 생겨 농장 효율이 낮다.",
+      "source": "wiki_enderman_farm",
+      "pick": "k2-5"
+     },
+     {
+      "sentence": "엔드 다음으로는 네더의 뒤틀린 숲에서 많이 생긴다.",
+      "source": "wiki_enderman_farm",
+      "pick": "k2-6"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000200001522898674,
+    "rulesMs": 0.0036999990697950125,
+    "retrievalMs": 37.740100000519305,
+    "llmMs": 762.242700002389,
+    "backendTotalMs": 800.4494999986491
+   }
+  },
+  {
+   "id": "dc-209432",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=209432",
+   "posted": "2026-06-22",
+   "topic": "인챈트",
+   "stateNote": "'창'이 삼지창인지 1.21.11의 창(spear)인지 불분명.",
+   "postVersion": "",
+   "case": "dc-209432",
+   "area": "인챈트",
+   "question": "폭죽 없이 창으로 날아다니는거 어캐하는거? 창에 뭔 인챈트 해야하냐",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 0.4,
+   "answer": "그 질문에 딱 맞는 내용은 아직 제가 잘 몰라요. 아이템·몹·블록 이름을 넣어서 조금 더 구체적으로 물어봐 주세요.",
+   "sources": [
+    "wiki_firework_use"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00029999500839039683,
+    "rulesMs": 0.0037000063457526267,
+    "retrievalMs": 36.2708999964525,
+    "llmMs": 267.61619999888353,
+    "backendTotalMs": 304.2795000001206
+   }
+  },
+  {
+   "id": "dc-209371",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=209371",
+   "posted": "2026-06-22",
+   "topic": "무기",
+   "stateNote": "제목과 본문을 합쳤다.",
+   "postVersion": "",
+   "case": "dc-209371",
+   "area": "무기",
+   "question": "마크 뉴비인데 도끼랑 검 뭐가 더 강력함? 혹시 도끼가 좀더 쎄고 1인타겟이고검은 휩쓸기? 그걸로 범위타격 할수있어서 조금더 약하고 그런건가 ?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 0.8,
+   "answer": "검은 공격 쿨다운이 짧아 근접 전투에 좋아요. 게이지가 가득 찬 상태에서 걷거나 서서 공격하면 주변 적에게도 휩쓸기 피해를 줘요. 검에는 날카로움·약탈·화염·밀치기·휩쓸기 마법 부여가 붙어요. 공격력이 높지만 공격 속도가 느리고, 방패를 든 상대를 도끼로 치면 방패를 잠시 쓸 수 없게 만들어요.",
+   "sources": [
+    "wiki_sword_sweep",
+    "wiki_axe_shield",
+    "game_enchantment_sweeping_edge"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "검은 공격 쿨다운이 짧아 근접 전투에 좋다.",
+      "source": "wiki_sword_sweep",
+      "pick": "k1-1"
+     },
+     {
+      "sentence": "게이지가 가득 찬 상태에서 걷거나 서서 공격하면 주변 적에게도 휩쓸기 피해를 준다.",
+      "source": "wiki_sword_sweep",
+      "pick": "k1-2"
+     },
+     {
+      "sentence": "검에는 날카로움·약탈·화염·밀치기·휩쓸기 마법 부여가 붙는다.",
+      "source": "wiki_sword_sweep",
+      "pick": "k1-4"
+     },
+     {
+      "sentence": "공격력이 높지만 공격 속도가 느리고, 방패를 든 상대를 도끼로 치면 방패를 잠시 쓸 수 없게 만든다.",
+      "source": "wiki_axe_shield",
+      "pick": "k2-3"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00039999576983973384,
+    "rulesMs": 0.0035000048228539526,
+    "retrievalMs": 63.68579999980284,
+    "llmMs": 696.4025999986916,
+    "backendTotalMs": 760.6565000023693
+   }
+  },
+  {
+   "id": "dc-208828",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=208828",
+   "posted": "2026-06-17",
+   "topic": "진행",
+   "stateNote": "제목: 엔더드래곤까지 과정이 어땋게 되나요?",
+   "postVersion": "",
+   "case": "dc-208828",
+   "area": "진행",
+   "question": "첫 시작에서 엔더까지 절차가 어떻게 되는지 궁금합니다.그리고 뉴비가 엔더까지 가려면 얼마나 걸릴까요",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 1.6,
+   "answer": "엔더 드래곤은 엔드 중앙 섬에서 싸워요. 섬의 흑요석 기둥 꼭대기에 엔드 수정이 있고, 수정은 가까이 있는 드래곤의 체력을 회복시키므로 먼저 부숴요. 수정은 활·화살·눈덩이 같은 투사체로 맞히거나 기둥을 올라가 직접 쳐서 부수며, 일부 수정은 철창으로 둘러싸여 있어요. 수정은 부서질 때 폭발하므로 가까이에서 부술 때 피해를 주의해요.",
+   "sources": [
+    "wiki_end_dragon"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "엔더 드래곤은 엔드 중앙 섬에서 싸운다.",
+      "source": "wiki_end_dragon",
+      "pick": "k1-1"
+     },
+     {
+      "sentence": "섬의 흑요석 기둥 꼭대기에 엔드 수정이 있고, 수정은 가까이 있는 드래곤의 체력을 회복시키므로 먼저 부순다.",
+      "source": "wiki_end_dragon",
+      "pick": "k1-2"
+     },
+     {
+      "sentence": "수정은 활·화살·눈덩이 같은 투사체로 맞히거나 기둥을 올라가 직접 쳐서 부수며, 일부 수정은 철창으로 둘러싸여 있다.",
+      "source": "wiki_end_dragon",
+      "pick": "k1-3"
+     },
+     {
+      "sentence": "수정은 부서질 때 폭발하므로 가까이에서 부술 때 피해를 주의한다.",
+      "source": "wiki_end_dragon",
+      "pick": "k1-4"
+     }
+    ]
+   },
+   "queryRewrite": {
+    "keywords": [
+     "엔더 드래곤"
+    ],
+    "proposed": [
+     "엔더 다크세이더",
+     "엔더 드래곤",
+     "엔더 도시",
+     "엔더 포스",
+     "엔더 엔트리",
+     "엔더 전투"
+    ]
+   },
+   "timings": {
+    "graphMs": 0.000400003045797348,
+    "rulesMs": 0.0025999979698099196,
+    "retrievalMs": 889.5219999976689,
+    "llmMs": 710.1368000003276,
+    "backendTotalMs": 1600.25499999756
+   }
+  },
+  {
+   "id": "dc-208579",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=208579",
+   "posted": "2026-06-15",
+   "topic": "구조물",
+   "stateNote": "'구리던전'은 시련의 회당.",
+   "postVersion": "",
+   "case": "dc-208579",
+   "area": "구조물",
+   "question": "구리던전에 통이랑 호퍼는 왜 있는거임? 대체 무슨 용도임?",
+   "mode": "engineering",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 0.6,
+   "answer": "호퍼는 위쪽 컨테이너에서 아이템을 당기고 연결된 컨테이너로 운반해요. 호퍼끼리 연결하면 운반 경로를 만들 수 있어요. 화로의 측면에 연결한 호퍼는 연료 공급에 사용할 수 있어요. 레드스톤 신호를 받는 호퍼는 자체 수집, 당기기, 밀어넣기 동작을 멈춰요.",
+   "sources": [
+    "engineering_hopper_lock",
+    "engineering_hopper_transfer"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "주변에서 장치를 찾지 못해 일반 원리만 설명했어요. 실제 회로나 장치 상태는 진단하지 않았어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "호퍼는 위쪽 컨테이너에서 아이템을 당기고 연결된 컨테이너로 운반한다.",
+      "source": "engineering_hopper_transfer",
+      "pick": "k2-1"
+     },
+     {
+      "sentence": "호퍼끼리 연결하면 운반 경로를 만들 수 있다.",
+      "source": "engineering_hopper_transfer",
+      "pick": "k2-2"
+     },
+     {
+      "sentence": "화로의 측면에 연결한 호퍼는 연료 공급에 사용할 수 있다.",
+      "source": "engineering_hopper_transfer",
+      "pick": "k2-3"
+     },
+     {
+      "sentence": "레드스톤 신호를 받는 호퍼는 자체 수집, 당기기, 밀어넣기 동작을 멈춘다.",
+      "source": "engineering_hopper_lock",
+      "pick": "k1-1"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.007700000423938036,
+    "rulesMs": 0.006399997801054269,
+    "retrievalMs": 5.005700004403479,
+    "llmMs": 562.1771000005538,
+    "backendTotalMs": 567.2657999966759
+   }
+  },
+  {
+   "id": "dc-206650",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=206650",
+   "posted": "2026-05-30",
+   "topic": "차원",
+   "stateNote": "본문 없음, 제목만.",
+   "postVersion": "",
+   "case": "dc-206650",
+   "area": "차원",
+   "question": "스컬크 포탈 여는 방법?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 0.4,
+   "answer": "그 질문에 딱 맞는 내용은 아직 제가 잘 몰라요. 아이템·몹·블록 이름을 넣어서 조금 더 구체적으로 물어봐 주세요.",
+   "sources": [
+    "wiki_cave_warden"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00039999576983973384,
+    "rulesMs": 0.0032000025385059416,
+    "retrievalMs": 70.14879999769619,
+    "llmMs": 221.60769999754848,
+    "backendTotalMs": 292.14739999588346
+   }
+  }
+ ]
+}

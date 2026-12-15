@@ -171,12 +171,12 @@ py -3 -X utf8 tools\live_answer_eval.py . build\model-size\live-reproduced-8b.js
 py -3 -X utf8 tools\score_live_answers.py build\model-size\live-reproduced-8b.json --json build\model-size\score-reproduced-8b.json
 ```
 
-이 명령은 실제 Ollama 모델을 실행한다. 재측정 결과는 원래 실험 결과와 구분해 보관한다. 원래 최신 4B 비교의 원본 답변·판정 CSV는 현재 Git 저장소에 포함되어 있지 않다. 가용 자료와 미확보 자료는 [제출 자료 안내](../SUBMISSION.md)에 명시했다.
+이 명령은 실제 Ollama 모델을 실행한다. 재측정 결과는 원래 실험 결과와 구분해 보관한다. 기존 4B 비교의 원본 답변·판정 CSV와 학습 로그는 [복원한 실험 기록](knowledge/evidence/model-size-2026-12-06/README.md)에 포함했다. 모델을 실행하지 않고 원본 해시와 집계만 검사하려면 `python -X utf8 tools\verify_submission.py`를 실행한다. 자세한 포함 범위는 [제출 자료 안내](../SUBMISSION.md)에 있다.
 
 판정 중 사람 대신 Claude가 한 것은 모두 "Claude 예비 판정 (AI 평가)"로 표시했다.
 
 ## 9. 저장소에 넣지 않는 것
 
-- 모델 가중치(GGUF, safetensors): 용량 때문에 GitHub 저장소에 넣지 않는다. 공유 ZIP과 GitHub Release(분할 파일)로 배포한다.
+- 전체 기반·병합 모델 가중치와 GGUF: 용량 때문에 Git 소스에는 넣지 않는다. 실행용 GGUF는 공유 ZIP과 GitHub Release(분할 파일)로 배포한다. 선택된 4B LoRA 어댑터만 [artifacts](../artifacts/pick-v4-adapter/README.md)에 포함했다.
 - `play-log/`(실제 플레이 기록), 개인 월드, 개인 경로, 토큰.
 - `build/` 산출물.

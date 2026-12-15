@@ -1,3 +1,7 @@
 *.cmd text eol=crlf
 training/**/*.jsonl text eol=lf
 training/**/*.json text eol=lf
+# Preserve original experiment bytes, including CSV CRLF/BOM and existing spacing.
+docs/knowledge/evidence/model-size-2026-12-06/** -text whitespace=-blank-at-eol,-blank-at-eof
+artifacts/pick-v4-adapter/** -text whitespace=-blank-at-eol,-blank-at-eof
+docs/presentation/original/*.pptx -text

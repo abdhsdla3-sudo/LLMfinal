@@ -1,6 +1,6 @@
 # LLMfinal 제출 자료 안내
 
-2026-12-12 정리. 프로젝트 이름은 MineAssist다. 제출 경로는 공개 과제 저장소 `abdhsdla3-sudo/LLMfinal`의 기본 브랜치에 있는 `LLMfinal/`이다. 빌드와 학습 데이터 검사 명령은 해당 폴더 안에서 실행한다.
+2026-12-15 보완. 프로젝트 이름은 MineAssist다. 제출 경로는 공개 과제 저장소 `abdhsdla3-sudo/LLMfinal`의 기본 브랜치에 있는 **`LLMfinal/` 폴더**다. 빌드와 학습 데이터 검사 명령은 해당 폴더 안에서 실행한다. 제출 링크는 https://github.com/abdhsdla3-sudo/LLMfinal/tree/main/LLMfinal 이다.
 
 ## 코드와 데이터 위치
 
@@ -16,19 +16,27 @@
 | `docs/knowledge/evidence/qlora-pilot-2026-11-24/` | 초기 실험 설정·환경·학습 기록·원본 평가 답변 |
 | `docs/report/` | 기존 최종 보고서 PDF·Word와 시연·발표 이미지 |
 | `docs/presentation/4B-update/` | 4B 변경 사항 보완 발표 PDF 5장, 슬라이드 이미지·생성 배경·작성 코드 |
+| `docs/presentation/original/` | 데스크탑에서 복원한 기존 13쪽 발표 PPTX |
+| `docs/knowledge/evidence/model-size-2026-12-06/` | 기존 커뮤니티·모델 비교 원본 답변, AI 판정 CSV, 4B 학습 로그와 해시 목록 |
+| `artifacts/pick-v4-adapter/` | 선택된 4B v4 LoRA 가중치와 이식 가능한 기반 모델 설정 |
+| `artifacts/runtime/` | 12-15 제출 소스로 빌드한 모드 JAR와 같은 빌드의 백엔드 ZIP |
 | `distribution/` | 설치·AI 설정 도우미 코드와 외부 자료 출처·권리 안내 |
 
 [학습 데이터 안내](training/README.md) · [개발 환경·재현 명령](docs/DEVELOPMENT_ENVIRONMENT.md) · [설치 안내](GETTING_STARTED.md)
 
-## 현재 확보한 것과 미확보 자료
+## 현재 확보한 것과 포함하지 않는 자료
 
 - 초기 8B 실험의 고정 학습·평가 데이터와 원본 실험 기록은 포함되어 있다.
 - 4B v3/v4의 고정 학습·검증 데이터, 평가 질문, 학습·평가 코드와 결과 요약 문서는 포함되어 있다.
-- 최신 4B 비교 문서가 참조하는 `build/community-eval/community-heldout-2026-12-06-ft4bv4.*`, `build/model-size/live-ft4bv4.json` 등의 원본 답변·판정 파일은 현재 Git 소스에 포함되어 있지 않다. 다른 개발 PC에서 확보하거나 새 평가로 생성해야 한다. 요약표를 이용해 원본 결과를 재구성하지 않았다.
-- 학습된 LoRA 어댑터·병합 가중치는 Git 소스에 포함되어 있지 않다. 실행용 4B GGUF는 [기존 GitHub Release](https://github.com/abdhsdla3-sudo/MineAssist/releases/tag/v0.28.3-20261207)의 전체 분할 ZIP에 제공된다. 이번 검증에서 분할 파일 두 개와 추출한 4B GGUF의 SHA-256이 각각 공개 Release와 배포 설정의 값과 일치했다.
-- 기존 보고서는 발표 후 변경 사항을 포함한다. 기존 발표 그림은 일부 슬라이드만 있다. [4B 보완 발표 PDF](docs/presentation/4B-update/MineAssist-4B-보완발표.pdf) 5장을 추가했고, 기존 13쪽 뒤에 붙일 수 있도록 14~18쪽으로 번호를 매겼다. 기존 발표 PPTX 전체를 확보하거나 합친 파일은 아니다.
+- 최신 4B 비교의 원본 답변·판정 CSV와 학습 로그를 데스크탑에서 확보해 [원본 기록 폴더](docs/knowledge/evidence/model-size-2026-12-06/README.md)에 추가했다. 원래 `build/community-eval/`, `build/model-size/`의 파일을 바이트 그대로 보존했다. 새 추론 결과나 요약표로 재구성한 자료가 아니다.
+- 선택된 4B v4 LoRA 어댑터도 [artifacts](artifacts/pick-v4-adapter/README.md)에 포함했다. 가중치는 원본과 같으며, 로컬 캐시 경로가 든 설정만 공식 모델 ID·고정 리비전으로 바꿨다. 전체 기반 모델·병합 가중치는 포함하지 않는다. 실행용 4B GGUF는 [기존 GitHub Release](https://github.com/abdhsdla3-sudo/MineAssist/releases/tag/v0.28.3-20261207)의 전체 분할 ZIP에 제공된다. 12-12 노트북 검증에서 분할 파일과 추출한 GGUF 해시를 확인했다.
+- [기존 발표 PPTX 13쪽](docs/presentation/original/MineAssist-프로젝트발표본.pptx)을 데스크탑에서 추가했다. [4B 보완 발표 PDF](docs/presentation/4B-update/MineAssist-4B-보완발표.pdf)는 변경 내용을 설명하는 별도 5쪽이며 14~18쪽 번호를 사용한다. 기존 최종 보고서도 함께 포함했다.
+
+원본 자동 평가 JSON은 각각 158개 사례이며, 채점 규칙이 있는 사례와 목표 해석을 고정해 비교하면 128개다. 기존 문서의 '74문항' 표기와 집계 분모 차이는 [집계 정정 설명](docs/knowledge/evidence/model-size-2026-12-06/README.md#집계-표기의-정정)에 구분했다. 커뮤니티 61개 판정 표는 원본 CSV와 일치한다.
 
 ## 검증 범위
+
+### 2026-12-12 노트북에서 수행한 검증
 
 원본 MineAssist 저장소의 기준 소스 커밋은 `35f34503bca39cf16973571d840a59c9ef163c72`이다. 제출본에는 이후 학습 재현 수정과 발표 보완 자료를 포함했다.
 
@@ -36,7 +44,15 @@
 - 제출 폴더에서 `gradlew.bat -PclientGameTests -PofflineGameTests :fabric:runClientGameTest --no-daemon --console=plain` 성공. Minecraft 1.21.10 싱글플레이를 실행해 백엔드에 연결되지 않아도 플레이를 계속할 수 있는 경로를 확인했다.
 - `pilot-v1`, `pick-v3`, `pick-v4`의 고정 해시·행 수·분리 검사를 통과했다.
 - Ollama에 Release의 미세 조정 4B를 등록했다. 원본 4B와 미세 조정 4B 각각으로 `cave-lava` 시나리오의 실제 답변 생성을 확인했다. 자세한 결과는 [원본 4B](docs/reproduction/base-4b-smoke.json)와 [미세 조정 4B](docs/reproduction/tuned-4b-smoke.json)에 있다. 동일한 한 문항의 실행 검사 결과이며, Minecraft 클라이언트에서의 모델 연결은 이번 검사에 포함되지 않았다.
-- QLoRA 재학습에는 CUDA와 BF16을 지원하는 GPU가 필요하다. 이 PC에는 해당 GPU가 없어 재학습·GGUF 재변환을 실행하지 못했다. 최신 61문항 성능 비교와 다른 PC의 최초 설치는 이번 실행 검증 범위에 포함되지 않았다.
+- QLoRA 재학습에는 CUDA와 BF16을 지원하는 GPU가 필요하다. 당시 노트북에는 해당 GPU가 없어 재학습·GGUF 재변환을 실행하지 못했다. 최신 61문항 성능 비교와 다른 PC의 최초 설치는 당시 실행 검증 범위에 포함되지 않았다.
+
+### 2026-12-15 데스크탑에서 보완한 확인
+
+- 원본 프로젝트의 추적 파일과 제출본을 비교해 빠진 소스·고정 데이터가 없음을 확인했다. 노트북에서 수정한 학습 재현 코드와 안내를 유지했다.
+- 복원한 평가·학습 기록, 어댑터, 발표 PPTX 63개 파일의 SHA-256·크기를 [목록](docs/knowledge/evidence/model-size-2026-12-06/recovery-manifest.json)으로 기록했다.
+- `python -X utf8 tools\verify_submission.py`로 해시와 기존 평가 집계를 다시 확인할 수 있다. GPU·Ollama·추가 라이브러리가 필요하지 않다. 학습 데이터는 기존 검사 도구로 별도 확인한다.
+- 제출 폴더에서 `gradlew.bat check build --no-daemon --console=plain`이 통과했다. 백엔드 365개·Java·배포 JAR 검사와 빌드를 확인했고, [같은 빌드 실행 파일](artifacts/runtime/README.md)을 포함했다. [검증 결과](docs/reproduction/submission-verification-2026-12-15.json), [원본 집계 재검사 결과](docs/reproduction/recovered-artifacts-2026-12-15.json)를 보관한다.
+- 이번 보완은 원본 자료 복원과 기존 결과 재집계다. 새 모델 학습·답변 생성·독립 성능 평가를 수행한 것으로 표시하지 않는다.
 
 ## 외부 자료와 기여 범위
 

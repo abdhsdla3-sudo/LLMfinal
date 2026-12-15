@@ -1,0 +1,1626 @@
+{
+ "questions": "sources\\community-questions-heldout-2026-12-05.json",
+ "model": "qwen3:8b-q4_K_M",
+ "results": [
+  {
+   "id": "hmp-4165808",
+   "url": "https://www.koreaminecraft.net/qna/4165808",
+   "posted": "2026-02-18",
+   "topic": "주민·마을",
+   "stateNote": "",
+   "postVersion": "",
+   "case": "hmp-4165808",
+   "area": "주민·마을",
+   "question": "마크 주민마을에서 3~5일정도 머무른것같은데, 갑자기 주민들끼리 상의하더니, 집 하나에서 노래소리가 들려서 가봤는데, 철골렘이 아파하면서 곧 죽었어요...!! 이게 뭔가요?? 무슨일인건가요..?? 알려주세요!!",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 1.1,
+   "answer": "마을에서 자연적으로 생기기도 하며, 주민이 좀비 등에 겁을 먹으면 철 골렘이 생기는 원리로 철 농장을 만들어요. 적대 몹을 공격하고, 주민을 때린 플레이어도 공격해요. 철 주괴와 양귀비를 떨어뜨려요.",
+   "sources": [
+    "wiki_iron_golem",
+    "wiki_death_despawn"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "마을에서 자연적으로 생기기도 하며, 주민이 좀비 등에 겁을 먹으면 철 골렘이 생기는 원리로 철 농장을 만든다.",
+      "source": "wiki_iron_golem",
+      "pick": "k1-4"
+     },
+     {
+      "sentence": "적대 몹을 공격하고, 주민을 때린 플레이어도 공격한다.",
+      "source": "wiki_iron_golem",
+      "pick": "k1-5"
+     },
+     {
+      "sentence": "철 주괴와 양귀비를 떨어뜨린다.",
+      "source": "wiki_iron_golem",
+      "pick": "k1-6"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.0005000001692678779,
+    "rulesMs": 0.004699999408330768,
+    "retrievalMs": 65.0671000003058,
+    "llmMs": 802.2309000007226,
+    "backendTotalMs": 867.803000001004
+   }
+  },
+  {
+   "id": "hmp-4161705",
+   "url": "https://www.koreaminecraft.net/qna/4161705",
+   "posted": "2026-02-08",
+   "topic": "농장·장치",
+   "stateNote": "",
+   "postVersion": "",
+   "case": "hmp-4161705",
+   "area": "농장·장치",
+   "question": "영상들 찾아보니까 전부 우민들 죽일 때 삼지창 하나 던져놓고 피스톤으로 밀던데그렇게 하면 삼지창의 내구도 소모는 없나요? (한번 만들어두면 영구적으로 사용이 가능한가요?)",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 0.6,
+   "answer": "그 질문에 딱 맞는 내용은 아직 제가 잘 몰라요. 아이템·몹·블록 이름을 넣어서 조금 더 구체적으로 물어봐 주세요.",
+   "sources": [
+    "game_recipe_piston"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.0005000001692678779,
+    "rulesMs": 0.0040000013541430235,
+    "retrievalMs": 169.81780000060098,
+    "llmMs": 360.46669999996084,
+    "backendTotalMs": 531.3793999994232
+   }
+  },
+  {
+   "id": "hmp-4119035",
+   "url": "https://www.koreaminecraft.net/qna/4119035",
+   "posted": "2025-10-11",
+   "topic": "엔드 진입",
+   "stateNote": "본문의 '엔더진주'는 엔더의 눈을 뜻하는 것으로 보이나 원문 그대로 둔다. 손에는 엔더의 눈을 들었다고 가정.",
+   "postVersion": "",
+   "case": "hmp-4119035",
+   "area": "엔드 진입",
+   "question": "엔더진주 던지면 저렇게 둥둥 뜨기만 하고 주변에 좀 파봐도 엔드 유적이 안보입니다.",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 0.7,
+   "answer": "1.21.2부터 날아가는 엔더 진주는 주변 청크를 불러와요. 엔드는 오버월드와 다른 차원이며 공허 낙하 위험이 있어요. 차원에 들어갔다는 사실만으로 엔더 드래곤의 생존 여부나 귀환 차원문의 현재 활성 상태를 알 수 없어요.",
+   "sources": [
+    "wiki_ender_pearl_use",
+    "wiki_end_preparation"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "1.21.2부터 날아가는 엔더 진주는 주변 청크를 불러온다.",
+      "source": "wiki_ender_pearl_use",
+      "pick": "k1-4"
+     },
+     {
+      "sentence": "엔드는 오버월드와 다른 차원이며 공허 낙하 위험이 있다.",
+      "source": "wiki_end_preparation",
+      "pick": "k2-1"
+     },
+     {
+      "sentence": "차원에 들어갔다는 사실만으로 엔더 드래곤의 생존 여부나 귀환 차원문의 현재 활성 상태를 알 수 없다.",
+      "source": "wiki_end_preparation",
+      "pick": "k2-3"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00039999940781854093,
+    "rulesMs": 0.0027999994927085936,
+    "retrievalMs": 75.10520000141696,
+    "llmMs": 557.753799999773,
+    "backendTotalMs": 633.2247999998799
+   }
+  },
+  {
+   "id": "hmp-4077753",
+   "url": "https://www.koreaminecraft.net/qna/4077753",
+   "posted": "2025-07-19",
+   "topic": "블록·파티클",
+   "stateNote": "본문('알려주실분...')만으로는 대상이 없어 제목을 앞에 붙임.",
+   "postVersion": "",
+   "case": "hmp-4077753",
+   "area": "블록·파티클",
+   "question": "돌풍구 파티클이 뭘까요... 알려주실분...",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 0.9,
+   "answer": "돌풍구는 브리즈가 떨어뜨리는 투사체로 맞은 곳에 바람을 터뜨려 개체를 밀어내요. 발밑에 던지면 높이 뛰어오를 수 있어요. 버튼·레버·문·다락문·종을 멀리서 작동시킬 수 있어요. 메이스의 바람 폭발 마법 부여와 함께 쓰이기도 해요.",
+   "sources": [
+    "wiki_wind_charge"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "돌풍구는 브리즈가 떨어뜨리는 투사체로 맞은 곳에 바람을 터뜨려 개체를 밀어낸다.",
+      "source": "wiki_wind_charge",
+      "pick": "k1-1"
+     },
+     {
+      "sentence": "발밑에 던지면 높이 뛰어오를 수 있다.",
+      "source": "wiki_wind_charge",
+      "pick": "k1-2"
+     },
+     {
+      "sentence": "버튼·레버·문·다락문·종을 멀리서 작동시킬 수 있다.",
+      "source": "wiki_wind_charge",
+      "pick": "k1-3"
+     },
+     {
+      "sentence": "메이스의 바람 폭발 마법 부여와 함께 쓰이기도 한다.",
+      "source": "wiki_wind_charge",
+      "pick": "k1-4"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.0005000001692678779,
+    "rulesMs": 0.0027999994927085936,
+    "retrievalMs": 25.657400001364294,
+    "llmMs": 618.5902999968675,
+    "backendTotalMs": 644.526300002326
+   }
+  },
+  {
+   "id": "hmp-4070271",
+   "url": "https://www.koreaminecraft.net/qna/4070271",
+   "posted": "2025-07-03",
+   "topic": "몹 스폰",
+   "stateNote": "",
+   "postVersion": "",
+   "case": "hmp-4070271",
+   "area": "몹 스폰",
+   "question": "이름표 붙인 좀비나 손에 물건을 들도록 한 좀비는 안사라지잖아요 . 그리고 거래를 한번이라도 한 주민도 사라지지 않잖아요. 그러면 멀리있는(128블록보다 먼) 몬스터 경험치 팜 등으로 이동할 경우에 이름표 붙인 좀비나 거래한 주민들 처럼 안사라지는 애들이 최대 마릿수를 채우고 있어서 경험치 팜 효율을 떨어뜨리나요?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 0.7,
+   "answer": "그 질문에 딱 맞는 내용은 아직 제가 잘 몰라요. 아이템·몹·블록 이름을 넣어서 조금 더 구체적으로 물어봐 주세요.",
+   "sources": [
+    "wiki_farm_xp_rule",
+    "game_loot_candidates_entities_villager_0",
+    "game_loot_candidates_entities_zombie_0"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.0002999986463692039,
+    "rulesMs": 0.0036999990697950125,
+    "retrievalMs": 275.6284000024607,
+    "llmMs": 209.82310000181315,
+    "backendTotalMs": 486.2470000007306
+   }
+  },
+  {
+   "id": "hmp-4027223",
+   "url": "https://www.koreaminecraft.net/qna/4027223",
+   "posted": "2025-04-13",
+   "topic": "동물",
+   "stateNote": "",
+   "postVersion": "",
+   "case": "hmp-4027223",
+   "area": "동물",
+   "question": "캠핑장 만들어서 그 강에다 열대어 넣어놓고 있는데 계속 죽어요.... 뭐 때문인진 모르겠어요",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 1.5,
+   "answer": "그 질문에 딱 맞는 내용은 아직 제가 잘 몰라요. 아이템·몹·블록 이름을 넣어서 조금 더 구체적으로 물어봐 주세요.",
+   "sources": [
+    "wiki_brewing_use",
+    "wiki_potion_basics"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": {
+    "keywords": [
+     "물약"
+    ],
+    "proposed": [
+     "열대어",
+     "물약",
+     "생명 회복 물약",
+     "마법 부여",
+     "생명력 증가",
+     "물 생태계"
+    ]
+   },
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0029999973776284605,
+    "retrievalMs": 1217.7412000019103,
+    "llmMs": 177.9102000000421,
+    "backendTotalMs": 1396.1649000011676
+   }
+  },
+  {
+   "id": "hmp-4023116",
+   "url": "https://www.koreaminecraft.net/qna/4023116",
+   "posted": "2025-04-05",
+   "topic": "주민·마을",
+   "stateNote": "",
+   "postVersion": "",
+   "case": "hmp-4023116",
+   "area": "주민·마을",
+   "question": "좀비들이 주민들을 다 죽여서 명령어로 주민을 두마리 소환하고 농부로 만들었는데 얘네들이 농작물 캐기만 하고 먹지를 안하네요.제가 해봤던 것들 입니다.1. 크리퍼 폭발방지 true2. 침대 개수 늘려봄3. 빵 뿌려줘봄제가 안해본게 있으면 제발 알려주세요(혹시 명령어로 소환된 주민은 번식이 안돼나요?)",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 0.7,
+   "answer": "같은 종류의 동물 두 마리에게 좋아하는 먹이를 주면 사랑 모드가 되어 새끼를 낳아요. 먹이는 동물마다 다르며(소·양은 밀, 돼지는 당근·감자·비트, 닭은 씨앗 등) 번식 중에도 경험치를 줘요. 주민을 공격해 좀비 주민으로 만들 수 있어요.",
+   "sources": [
+    "wiki_breeding",
+    "wiki_cave_creeper",
+    "wiki_zombie_basic"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "같은 종류의 동물 두 마리에게 좋아하는 먹이를 주면 사랑 모드가 되어 새끼를 낳는다.",
+      "source": "wiki_breeding",
+      "pick": "k1-1"
+     },
+     {
+      "sentence": "먹이는 동물마다 다르며(소·양은 밀, 돼지는 당근·감자·비트, 닭은 씨앗 등) 번식 중에도 경험치를 준다.",
+      "source": "wiki_breeding",
+      "pick": "k1-5"
+     },
+     {
+      "sentence": "주민을 공격해 좀비 주민으로 만들 수 있다.",
+      "source": "wiki_zombie_basic",
+      "pick": "k3-3"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.0005000001692678779,
+    "rulesMs": 0.004499997885432094,
+    "retrievalMs": 55.36779999965802,
+    "llmMs": 566.7103999985557,
+    "backendTotalMs": 623.204600000463
+   }
+  },
+  {
+   "id": "hmp-4007398",
+   "url": "https://www.koreaminecraft.net/qna/4007398",
+   "posted": "2025-03-09",
+   "topic": "아이템 운반",
+   "stateNote": "제목: 수직으로 상자에 아이템 어떻게 넣나요?",
+   "postVersion": "",
+   "case": "hmp-4007398",
+   "area": "아이템 운반",
+   "question": "유튜브 보면 꽁꽁 언 얼음이랑 물 사용해서 아래 상자부터 차곡차곡 아이템이 쌓이던데, 어떻게 하는지 모르겠어요.",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 0.5,
+   "answer": "오버월드에서는 일반적으로 물 양동이로 물 원천을 놓을 수 있어요. 흐르는 물, 물 원천, 물을 담는 블록과 설치 가능한 면을 구분해요.",
+   "sources": [
+    "wiki_overworld_water"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "오버월드에서는 일반적으로 물 양동이로 물 원천을 놓을 수 있다.",
+      "source": "wiki_overworld_water",
+      "pick": "k1-1"
+     },
+     {
+      "sentence": "흐르는 물, 물 원천, 물을 담는 블록과 설치 가능한 면을 구분한다.",
+      "source": "wiki_overworld_water",
+      "pick": "k1-2"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00039999940781854093,
+    "rulesMs": 0.0030999981390777975,
+    "retrievalMs": 45.39960000329302,
+    "llmMs": 334.9113000003854,
+    "backendTotalMs": 380.7323000000906
+   }
+  },
+  {
+   "id": "hmp-4004401",
+   "url": "https://www.koreaminecraft.net/qna/4004401",
+   "posted": "2025-03-04",
+   "topic": "전투·네더",
+   "stateNote": "",
+   "postVersion": "",
+   "case": "hmp-4004401",
+   "area": "전투·네더",
+   "question": "바스티온 보물방 발견해서 터는데 보물방쪽에 계단으로 올라가서 터는 곳에서 피글린들을 어떻게 잡아야하나요 계단쪽은 앞뒤 다 막혀서 튀기도 어렵네요.. 잡긴했는데 토템도 하나 터졌습니다",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 0.6,
+   "answer": "하지만 근처에서 상자·통·셜커 상자 등을 열거나 부수거나, 금 블록·금 광석·네더 금 광석·심층암 금 광석·금 원석 블록·금이 박힌 흑암을 부수면 금 갑옷을 입었어도 화를 내고 공격해요. 피글린은 금 갑옷을 한 부위 이상 입은 플레이어에게는 먼저 공격하지 않아요. 피글린에게 금 주괴를 주면 물물교환으로 무작위 아이템을 줘요. 금 장비를 착용해도 피글린 야수가 중립화되는 것은 아니며 상자 열기나 공격 행동도 주의해요.",
+   "sources": [
+    "wiki_bastion_use",
+    "wiki_nether_piglin"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "하지만 근처에서 상자·통·셜커 상자 등을 열거나 부수거나, 금 블록·금 광석·네더 금 광석·심층암 금 광석·금 원석 블록·금이 박힌 흑암을 부수면 금 갑옷을 입었어도 화를 내고 공격한다.",
+      "source": "wiki_nether_piglin",
+      "pick": "k2-2"
+     },
+     {
+      "sentence": "피글린은 금 갑옷을 한 부위 이상 입은 플레이어에게는 먼저 공격하지 않는다.",
+      "source": "wiki_nether_piglin",
+      "pick": "k2-1"
+     },
+     {
+      "sentence": "피글린에게 금 주괴를 주면 물물교환으로 무작위 아이템을 준다.",
+      "source": "wiki_nether_piglin",
+      "pick": "k2-3"
+     },
+     {
+      "sentence": "금 장비를 착용해도 피글린 야수가 중립화되는 것은 아니며 상자 열기나 공격 행동도 주의한다.",
+      "source": "wiki_bastion_use",
+      "pick": "k1-3"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.0002999986463692039,
+    "rulesMs": 0.0037999998312443495,
+    "retrievalMs": 27.036499999667285,
+    "llmMs": 524.2610000022978,
+    "backendTotalMs": 552.039700000023
+   }
+  },
+  {
+   "id": "hmp-3999588",
+   "url": "https://www.koreaminecraft.net/qna/3999588",
+   "posted": "2025-02-27",
+   "topic": "농장·장치",
+   "stateNote": "제목: 철공장 쿼드코어 변경 후 고장. 참고 영상 URL과 '현재 상태고' 사진 안내 문구는 뺌.",
+   "postVersion": "",
+   "case": "hmp-3999588",
+   "area": "농장·장치",
+   "question": "싱글로 돌릴땐 됐는데, 쿼드코어로 만들었는데 구동이 안됨 1. 주민이 잠 잘잠 2. 좀비한테 패닉 반복함.(낮에는 침대위 <-> 바닥 왔다갔다 / 밤에는 침대 누웠다 풀렸다 반복) 어떤게 문제인지 잘 모르겟음 1.21.1버전",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 0.6,
+   "answer": "침대 머리 기준 가로 8칸, 세로 5칸 안에 몬스터가 있으면 '지금은 쉴 수 없어요. 근처에 몬스터가 있습니다'가 뜨고 잘 수 없어요. 그 몬스터를 처치하거나 멀어질 때까지 기다리거나, 침대 주변을 벽으로 막고 밝혀서 몬스터가 다가오지 못하게 해요. 불이 붙었거나 독·굶주림으로 피해를 받으면 잠이 깨요.",
+   "sources": [
+    "wiki_overworld_bed"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "침대 머리 기준 가로 8칸, 세로 5칸 안에 몬스터가 있으면 '지금은 쉴 수 없습니다.",
+      "source": "wiki_overworld_bed",
+      "pick": "k1-2"
+     },
+     {
+      "sentence": "근처에 몬스터가 있습니다'가 뜨고 잘 수 없다.",
+      "source": "wiki_overworld_bed",
+      "pick": "k1-3"
+     },
+     {
+      "sentence": "그 몬스터를 처치하거나 멀어질 때까지 기다리거나, 침대 주변을 벽으로 막고 밝혀서 몬스터가 다가오지 못하게 한다.",
+      "source": "wiki_overworld_bed",
+      "pick": "k1-4"
+     },
+     {
+      "sentence": "불이 붙었거나 독·굶주림으로 피해를 받으면 잠이 깬다.",
+      "source": "wiki_overworld_bed",
+      "pick": "k1-5"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.0002999986463692039,
+    "rulesMs": 0.0030000010156072676,
+    "retrievalMs": 53.48769999909564,
+    "llmMs": 523.8476999984414,
+    "backendTotalMs": 577.9742999984592
+   }
+  },
+  {
+   "id": "hmp-3981051",
+   "url": "https://www.koreaminecraft.net/qna/3981051",
+   "posted": "2025-02-06",
+   "topic": "주민·마을",
+   "stateNote": "본문 앞의 유튜브 쇼츠 URL은 뺌.",
+   "postVersion": "",
+   "case": "hmp-3981051",
+   "area": "주민·마을",
+   "question": "이 영상보고 농장을 만들었는데요..발광석을 블록으로 바꾸고 횃불 4개설치한거 빼고 다 똑같이 했습니다. 근데 왜 주민이 수확을 안할까요..?다른 농부주민은 밀로 만들면 수확하던데 이 농장만 감자로 만들었더니 수확을 안하네요..도와주세요",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "그 질문에 딱 맞는 내용은 아직 제가 잘 몰라요. 아이템·몹·블록 이름을 넣어서 조금 더 구체적으로 물어봐 주세요.",
+   "sources": [
+    "wiki_nether_anchor",
+    "basic_torch"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00039999940781854093,
+    "rulesMs": 0.0031000017770566046,
+    "retrievalMs": 32.20369999689865,
+    "llmMs": 167.0297999989998,
+    "backendTotalMs": 199.9442000014824
+   }
+  },
+  {
+   "id": "hmp-3927536",
+   "url": "https://www.koreaminecraft.net/qna/3927536",
+   "posted": "2024-11-26",
+   "topic": "주민·마을",
+   "stateNote": "",
+   "postVersion": "",
+   "case": "hmp-3927536",
+   "area": "주민·마을",
+   "question": "사서 주민에게 마법부여 책 얻으려고 필요한 인챈트북마다 가둬놓으니 나머지 주민들이 번식을안합니다 침대 개수는 주민이 8마리인데 20개 넘고 빵도 100개 넘게 줘도 할 생각을 안하는데 갇혀있는 주민도 인식해서 번식을 안하는걸까요? 주민이 살고있는 집과 사서를 가둬놓은 공간과의 거리는 1청크 정도됩니다",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 0.5,
+   "answer": "그 질문에 딱 맞는 내용은 아직 제가 잘 몰라요. 아이템·몹·블록 이름을 넣어서 조금 더 구체적으로 물어봐 주세요.",
+   "sources": [
+    "wiki_overworld_bed",
+    "wiki_breeding",
+    "wiki_chunk_loading"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00039999940781854093,
+    "rulesMs": 0.0036000019463244826,
+    "retrievalMs": 187.49889999890001,
+    "llmMs": 195.8928999993077,
+    "backendTotalMs": 384.1796000015165
+   }
+  },
+  {
+   "id": "hmp-3898735",
+   "url": "https://www.koreaminecraft.net/qna/3898735",
+   "posted": "2024-10-09",
+   "topic": "구조물",
+   "stateNote": "",
+   "postVersion": "",
+   "case": "hmp-3898735",
+   "area": "구조물",
+   "question": "스펀지 캘려고 바다 유적을 돌아 다니는데 기존 1.20.4 에선 바다유적에 스펀지 방이 3개가 있었는데 이번엔 방 1개가 있고 몇군데 4군대 더 가봤는데 스펀지방이 1군데 있는 곳 하나 스펀지방이 1군데도 없는곳을 두곳을 봤는데 업뎃으로 스펀지방이 줄은 건가요 ?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 0.6,
+   "answer": "그 질문에 딱 맞는 내용은 아직 제가 잘 몰라요. 아이템·몹·블록 이름을 넣어서 조금 더 구체적으로 물어봐 주세요.",
+   "sources": [
+    "wiki_monument_fatigue",
+    "game_loot_candidates_chests_underwater_ruin_big_0",
+    "game_loot_candidates_chests_underwater_ruin_small_0"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.0002999986463692039,
+    "rulesMs": 0.0024000000848900527,
+    "retrievalMs": 270.7095000005211,
+    "llmMs": 202.7838000030897,
+    "backendTotalMs": 474.17420000056154
+   }
+  },
+  {
+   "id": "hmp-3894701",
+   "url": "https://www.koreaminecraft.net/qna/3894701",
+   "posted": "2024-10-05",
+   "topic": "주민·마을",
+   "stateNote": "",
+   "postVersion": "",
+   "case": "hmp-3894701",
+   "area": "주민·마을",
+   "question": "주민 불리려고 유튜브보고 장치 만들었는데 작동이 이상하네요당근은 3세트정도 던져줬습니다.당근을 자기가 던져놓고 자기가 먹어서 교배를 안해요해결법 아시는분 있나요 ㅜㅜ애기 하나낳고 계속 저러네요",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 0.7,
+   "answer": "같은 종류의 동물 두 마리에게 좋아하는 먹이를 주면 사랑 모드가 되어 새끼를 낳아요. 먹이는 동물마다 다르며(소·양은 밀, 돼지는 당근·감자·비트, 닭은 씨앗 등) 번식 중에도 경험치를 줘요.",
+   "sources": [
+    "wiki_breeding"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "같은 종류의 동물 두 마리에게 좋아하는 먹이를 주면 사랑 모드가 되어 새끼를 낳는다.",
+      "source": "wiki_breeding",
+      "pick": "k1-1"
+     },
+     {
+      "sentence": "먹이는 동물마다 다르며(소·양은 밀, 돼지는 당근·감자·비트, 닭은 씨앗 등) 번식 중에도 경험치를 준다.",
+      "source": "wiki_breeding",
+      "pick": "k1-5"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.0005000001692678779,
+    "rulesMs": 0.0030999981390777975,
+    "retrievalMs": 96.14450000299257,
+    "llmMs": 331.97800000198185,
+    "backendTotalMs": 429.08449999958975
+   }
+  },
+  {
+   "id": "hmp-3885311",
+   "url": "https://www.koreaminecraft.net/qna/3885311",
+   "posted": "2024-09-22",
+   "topic": "몹 스폰",
+   "stateNote": "",
+   "postVersion": "",
+   "case": "hmp-3885311",
+   "area": "몹 스폰",
+   "question": "크리퍼 팜을 만들려고 하는데 총 3층으로 만들었는데 1층 2층은 밝기가 0이 나오는데 3층도 똑같은 구조로 만들었는데3층만 밝기가 안 줄어드네요 이유가 뭘까요?? 천장은 철 다락문 두르고 그 위에 철블록으로 다 덮었고 벽도 다 철블록입니다",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 0.5,
+   "answer": "그 질문에 딱 맞는 내용은 아직 제가 잘 몰라요. 아이템·몹·블록 이름을 넣어서 조금 더 구체적으로 물어봐 주세요.",
+   "sources": [
+    "wiki_creeper_farm",
+    "game_loot_candidates_blocks_iron_trapdoor_0",
+    "game_loot_condition_blocks_iron_trapdoor_0_0"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.0005000001692678779,
+    "rulesMs": 0.0035000011848751456,
+    "retrievalMs": 219.27489999870886,
+    "llmMs": 180.76129999826662,
+    "backendTotalMs": 400.9616000003007
+   }
+  },
+  {
+   "id": "hmp-3872211",
+   "url": "https://www.koreaminecraft.net/qna/3872211",
+   "posted": "2024-09-01",
+   "topic": "엔드",
+   "stateNote": "",
+   "postVersion": "",
+   "case": "hmp-3872211",
+   "area": "엔드",
+   "question": "엔드에서 알을 얻으려고 알을 클릭했는데 1칸 옆으로 떨어져서 오버월드로 가벼렸어요...어떻게 찾을수 있나요?아니면 어디 있는지 알려주실수 있나요?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 0.4,
+   "answer": "가방을 보니 먹을 음식 0개, 쓸 수 있는 곡괭이 1개, 횃불 0개가 있어요.\n그 질문에 딱 맞는 내용은 아직 제가 잘 몰라요. 아이템·몹·블록 이름을 넣어서 조금 더 구체적으로 물어봐 주세요.",
+   "sources": [
+    "wiki_end_preparation"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "음식의 부작용, 곡괭이 등급, 다른 조명과 주변 위험까지는 보지 않았어요. 개수만으로 안전하다고 말할 수는 없어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.0005000001692678779,
+    "rulesMs": 0.0031000017770566046,
+    "retrievalMs": 80.55389999935869,
+    "llmMs": 172.28590000013355,
+    "backendTotalMs": 253.37410000065574
+   }
+  },
+  {
+   "id": "hmp-3858822",
+   "url": "https://www.koreaminecraft.net/qna/3858822",
+   "posted": "2024-08-13",
+   "topic": "주민·마을",
+   "stateNote": "",
+   "postVersion": "",
+   "case": "hmp-3858822",
+   "area": "주민·마을",
+   "question": "마인크래프트 주민 자동 농장을 만들었는데농부가 수확만 하고 템을 안줍습니다.128개 까지는 상자에 잘 들어왔는데 갑자기 이러네요 왜 이러는 건가요?",
+   "mode": "basic",
+   "outcome": "failed(unavailable)",
+   "client_timeout_65s": false,
+   "seconds": 0.7,
+   "answer": "그 부분은 아직 제가 잘 몰라요. 아이템·몹·블록 이름을 넣어서 다시 물어봐 주세요.",
+   "sources": [],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "이 질문에 맞는 내용은 아직 배우지 못했어요. 인터넷 연결 문제는 아니에요.",
+    "아직 배운 내용이 없는 질문이라, 추측으로 답하지 않도록 AI 설명은 생략했어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": {
+    "keywords": [],
+    "proposed": [
+     "농부",
+     "템 주기",
+     "상자",
+     "템 수량 한도"
+    ]
+   },
+   "timings": {
+    "graphMs": 0.00039999940781854093,
+    "rulesMs": 0.0030000010156072676,
+    "retrievalMs": 482.04709999845363,
+    "llmMs": 0.11549999908311293,
+    "backendTotalMs": 482.63519999818527
+   }
+  },
+  {
+   "id": "hmp-3848470",
+   "url": "https://www.koreaminecraft.net/qna/3848470",
+   "posted": "2024-07-31",
+   "topic": "농장·장치",
+   "stateNote": "제목: 1.21 레이드팜 만들었는데 작동이 안되네요... 영상 URL은 뺌.",
+   "postVersion": "",
+   "case": "hmp-3848470",
+   "area": "농장·장치",
+   "question": "이 영상 보면서 만들었는데다만들고 실행해보았는데 습격 보스바 뜨면서 점점 차다가 다차면 사라지는데뭐가 문제일까요...",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 0.4,
+   "answer": "오래된 대장 처치 즉시 흉조 부여 설명을 그대로 적용하지 않아요. 습격 징조가 끝나기 전 효과를 제거하는 것과 이미 시작된 습격을 끝내는 것은 달라요.",
+   "sources": [
+    "wiki_raid_omen_current"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "오래된 대장 처치 즉시 흉조 부여 설명을 그대로 적용하지 않는다.",
+      "source": "wiki_raid_omen_current",
+      "pick": "k1-1"
+     },
+     {
+      "sentence": "습격 징조가 끝나기 전 효과를 제거하는 것과 이미 시작된 습격을 끝내는 것은 다르다.",
+      "source": "wiki_raid_omen_current",
+      "pick": "k1-2"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00039999940781854093,
+    "rulesMs": 0.004099998477613553,
+    "retrievalMs": 40.979900000820635,
+    "llmMs": 312.00170000010985,
+    "backendTotalMs": 353.4070999994583
+   }
+  },
+  {
+   "id": "hmp-3822394",
+   "url": "https://www.koreaminecraft.net/qna/3822394",
+   "posted": "2024-06-27",
+   "topic": "나무·작물",
+   "stateNote": "인사말·맺음말과 위키 링크 문구만 뺌. 한 글에 질문 다섯 개(5번은 베드락)가 섞인 실제 사례로 그대로 둔다.",
+   "postVersion": "",
+   "question": "마크시작한지 얼마안된 초보입니다. 나무가 많이필요해서 나무농장 직접해보다가 궁금점이 생겨 질문드립니다.제가 파악하고있는 바로는 거대가문비나무기준으로묘목 위로7개의 공간 + 옆으로 3x3 공간필요 라고 알고있습니다.하지만 직접 심어보니 옆으로공간없어도 2x2 거대나무가 잘만자라더군요또 저렇게 계속 두껍게 무한정으로 자라다가도 특정자리는 뼛가루뿌려도 죽어도 안자라더라구요궁금한점은 1.  거대 가문비나무 정확한 성장조건 (위로7개공간 및 옆으로필요한공간, 뼛가루나 촛불등 반드시필요한지)2. 2x2거대 가문비나무 옆으로 같은 거대가문비나무가 계속자라는데 이유3. 2번과같이 겹쳐서 계속자라다가 특정위치에서(세번째 사진)는 죽어도안자라는 이유 (네번째사진과 같이 위로 가지치기는 해놓은상태)4. 거대가문비나무 농장최적화 이런것처럼 최적화 배치가있을지, 촛불이 안필요할지이렇게 네가지(자바기준)에다 5. 베드락기준 멀티에서 닉네임안보이게 설정하는법 (지인 A와 함께짜고 B를 놀래키려는중)이렇게 다섯가지입니다.",
+   "mode": "-",
+   "outcome": "rejected(422)",
+   "seconds": 0,
+   "answer": "",
+   "sources": []
+  },
+  {
+   "id": "hmp-3816591",
+   "url": "https://www.koreaminecraft.net/qna/3816591",
+   "posted": "2024-06-19",
+   "topic": "주민·마을",
+   "stateNote": "",
+   "postVersion": "",
+   "case": "hmp-3816591",
+   "area": "주민·마을",
+   "question": "제가 이번에 1.21 버전이 나온 기념으로 새 월드(하드코어)로  시작하여 주민 거래작 하려고 세팅하고 거래 목록을 초기화 작업하던 도중강타 / 밀어내기 / 살충 이 3가지만 나오는거 같은데 버그인걸까요? 아니면 제가 패치를 잘 모르는걸까요?진심 4시간동안 거래 목록 초기화만 한거같습니다.도와주십쇼,,,ㅠㅠ",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 1.1,
+   "answer": "주민은 직업 블록에 따라 직업을 얻고 에메랄드로 거래해요. 한 번도 거래하지 않은 주민은 직업 블록을 바꿔 거래 목록을 다시 정할 수 있어요. 직업 블록: 퇴비통=농부, 독서대=사서, 용광로=갑옷 대장장이, 훈연기=도살업자, 지도 제작대=지도 제작자, 양조기=성직자, 통=어부, 화살 제작대=화살 제작자, 가마솥=가죽 세공인, 석재 절단기=석공, 베틀=양치기, 대장장이 작업대=도구 대장장이, 숫돌=무기 대장장이. 한 번이라도 거래한 주민은 직업이 고정돼요.",
+   "sources": [
+    "wiki_trading_basics",
+    "wiki_villager_restock",
+    "wiki_villager_use"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "주민은 직업 블록에 따라 직업을 얻고 에메랄드로 거래한다.",
+      "source": "wiki_trading_basics",
+      "pick": "k1-1"
+     },
+     {
+      "sentence": "한 번도 거래하지 않은 주민은 직업 블록을 바꿔 거래 목록을 다시 정할 수 있다.",
+      "source": "wiki_trading_basics",
+      "pick": "k1-3"
+     },
+     {
+      "sentence": "직업 블록: 퇴비통=농부, 독서대=사서, 용광로=갑옷 대장장이, 훈연기=도살업자, 지도 제작대=지도 제작자, 양조기=성직자, 통=어부, 화살 제작대=화살 제작자, 가마솥=가죽 세공인, 석재 절단기=석공, 베틀=양치기, 대장장이 작업대=도구 대장장이, 숫돌=무기 대장장이.",
+      "source": "wiki_villager_use",
+      "pick": "k3-1"
+     },
+     {
+      "sentence": "한 번이라도 거래한 주민은 직업이 고정된다.",
+      "source": "wiki_villager_use",
+      "pick": "k3-3"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.0005000001692678779,
+    "rulesMs": 0.0032999996619764715,
+    "retrievalMs": 236.06069999732426,
+    "llmMs": 694.9559999993653,
+    "backendTotalMs": 932.0487000004505
+   }
+  },
+  {
+   "id": "hmp-3808787",
+   "url": "https://www.koreaminecraft.net/qna/3808787",
+   "posted": "2024-06-09",
+   "topic": "몹 스폰",
+   "stateNote": "",
+   "postVersion": "",
+   "case": "hmp-3808787",
+   "area": "몹 스폰",
+   "question": "난이도가 평화로움이면 엔더진주를 던졌을떄 엔더마이트가 소환이 안되나요? 일정 확률인건 압니다.혹시 소환이 안된다면 이름표를 붙이고도 평화로움으로 하면 사라질까요?",
+   "mode": "engineering",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "그 질문에 딱 맞는 내용은 아직 제가 잘 몰라요. 아이템·몹·블록 이름을 넣어서 조금 더 구체적으로 물어봐 주세요.",
+   "sources": [
+    "engineering_furnace_fuel"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "주변에서 장치를 찾지 못해 일반 원리만 설명했어요. 실제 회로나 장치 상태는 진단하지 않았어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.012799999240087345,
+    "rulesMs": 0.009899998985929415,
+    "retrievalMs": 4.484600001887884,
+    "llmMs": 199.74200000069686,
+    "backendTotalMs": 204.31839999946533
+   }
+  },
+  {
+   "id": "hmp-3791830",
+   "url": "https://www.koreaminecraft.net/qna/3791830",
+   "posted": "2024-05-19",
+   "topic": "몹 스폰",
+   "stateNote": "",
+   "postVersion": "",
+   "case": "hmp-3791830",
+   "area": "몹 스폰",
+   "question": "1.20.1 버전입니다. 눈 덮인 타이가에서 y -62 이고 눈 위에서 여우가 스폰되지를 않습니다. 여우가 스폰되지 않는 원인이 궁급합니다. 다른 조건이 있나요? 참고로 위에는 점적석 동굴 바이옴이 있습니다.",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 0.6,
+   "answer": "가방을 보니 먹을 음식 0개, 쓸 수 있는 곡괭이 1개, 횃불 0개가 있어요.\n현재 차원이 오버월드라는 사실이나 Y좌표만으로 동굴 내부의 몹·밝기·안전한 길을 알 수 없어요. 동굴에는 낙하, 어둠 속 몹, 용암, 물과 갈라진 통로 위험이 있어요. 음식·조명·곡괭이·이동용 블록과 귀환 경로를 준비해요.",
+   "sources": [
+    "wiki_cave_preparation"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "음식의 부작용, 곡괭이 등급, 다른 조명과 주변 위험까지는 보지 않았어요. 개수만으로 안전하다고 말할 수는 없어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "현재 차원이 오버월드라는 사실이나 Y좌표만으로 동굴 내부의 몹·밝기·안전한 길을 알 수 없다.",
+      "source": "wiki_cave_preparation",
+      "pick": "k1-3"
+     },
+     {
+      "sentence": "동굴에는 낙하, 어둠 속 몹, 용암, 물과 갈라진 통로 위험이 있다.",
+      "source": "wiki_cave_preparation",
+      "pick": "k1-1"
+     },
+     {
+      "sentence": "음식·조명·곡괭이·이동용 블록과 귀환 경로를 준비한다.",
+      "source": "wiki_cave_preparation",
+      "pick": "k1-2"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00039999940781854093,
+    "rulesMs": 0.0032999996619764715,
+    "retrievalMs": 74.63199999983772,
+    "llmMs": 521.4187000019592,
+    "backendTotalMs": 596.906199996738
+   }
+  },
+  {
+   "id": "hmp-3764010",
+   "url": "https://www.koreaminecraft.net/qna/3764010",
+   "posted": "2024-04-07",
+   "topic": "몹",
+   "stateNote": "",
+   "postVersion": "",
+   "case": "hmp-3764010",
+   "area": "몹",
+   "question": "5%로 칼이나 삽을 주울 수 있는 좀비가 있다고 들었습니다1.20.1 버전 하고있는데 몇일밤동안 한마리도 못만났는데, 제가 모르는 뭔가 더 있는걸까요?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 0.7,
+   "answer": "좀비는 밤과 어두운 곳에서 생기고 햇빛을 받으면 불타요(투구를 쓰면 타지 않음). 썩은 살점과 가끔 철 주괴·당근·감자를 떨어뜨려요.",
+   "sources": [
+    "wiki_zombie_basic",
+    "wiki_shovel_use"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "좀비는 밤과 어두운 곳에서 생기고 햇빛을 받으면 불탄다(투구를 쓰면 타지 않음).",
+      "source": "wiki_zombie_basic",
+      "pick": "k1-1"
+     },
+     {
+      "sentence": "썩은 살점과 가끔 철 주괴·당근·감자를 떨어뜨린다.",
+      "source": "wiki_zombie_basic",
+      "pick": "k1-5"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.0002999986463692039,
+    "rulesMs": 0.0036000019463244826,
+    "retrievalMs": 47.89049999817507,
+    "llmMs": 424.81620000035036,
+    "backendTotalMs": 473.19490000154474
+   }
+  },
+  {
+   "id": "hmp-3745150",
+   "url": "https://www.koreaminecraft.net/qna/3745150",
+   "posted": "2024-03-15",
+   "topic": "블록",
+   "stateNote": "",
+   "postVersion": "",
+   "case": "hmp-3745150",
+   "area": "블록",
+   "question": "바다나 강에 마그마 블럭이 있는 이유가 뭔가요?? 보트가 막 흔들리던데",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 0.4,
+   "answer": "그 질문에 딱 맞는 내용은 아직 제가 잘 몰라요. 아이템·몹·블록 이름을 넣어서 조금 더 구체적으로 물어봐 주세요.",
+   "sources": [
+    "wiki_boat_minecart"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.0006000009307172149,
+    "rulesMs": 0.0034999975468963385,
+    "retrievalMs": 32.53640000184532,
+    "llmMs": 258.55139999839594,
+    "backendTotalMs": 291.4600000003702
+   }
+  },
+  {
+   "id": "hmp-3740722",
+   "url": "https://www.koreaminecraft.net/qna/3740722",
+   "posted": "2024-03-10",
+   "topic": "구조물·조합",
+   "stateNote": "",
+   "postVersion": "",
+   "case": "hmp-3740722",
+   "area": "구조물·조합",
+   "question": "1.20 업뎃이 되어서 네더라이트 강화 형판이 필요하게되었습니다. 혹시 네더라이트 강화 형판이 어디서 나오는지와 조합법을 알려주시면 감사하겠습니다~~~",
+   "mode": "basic",
+   "outcome": "failed(unavailable)",
+   "client_timeout_65s": false,
+   "seconds": 0.9,
+   "answer": "그 부분은 아직 제가 잘 몰라요. 아이템·몹·블록 이름을 넣어서 다시 물어봐 주세요.",
+   "sources": [],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "이 질문에 맞는 내용은 아직 배우지 못했어요. 인터넷 연결 문제는 아니에요.",
+    "1.21.10 제작법을 찾지 못해서, 틀린 제작법을 지어내지 않도록 AI 설명은 생략했어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": {
+    "keywords": [],
+    "proposed": [
+     "네더라이트 강화 형판",
+     "형판",
+     "강화 형판",
+     "네더라이트",
+     "형성법",
+     "제작법"
+    ]
+   },
+   "timings": {
+    "graphMs": 0.00039999940781854093,
+    "rulesMs": 0.0030999981390777975,
+    "retrievalMs": 810.5404000016279,
+    "llmMs": 0.008700000762473792,
+    "backendTotalMs": 810.9217999990506
+   }
+  },
+  {
+   "id": "hmp-3724091",
+   "url": "https://www.koreaminecraft.net/qna/3724091",
+   "posted": "2024-02-22",
+   "topic": "나무·작물",
+   "stateNote": "",
+   "postVersion": "",
+   "case": "hmp-3724091",
+   "area": "나무·작물",
+   "question": "찾아보니까 랜덤틱 영향을 받는 것들은 플레이어가 범위 안에 있어야 된다고 하던데  멀리 있어도 농작물이 성장하게 하는 방법이나 모드같은 것은 없을까요??",
+   "mode": "basic",
+   "outcome": "failed(unavailable)",
+   "client_timeout_65s": false,
+   "seconds": 0.7,
+   "answer": "그 부분은 아직 제가 잘 몰라요. 아이템·몹·블록 이름을 넣어서 다시 물어봐 주세요.",
+   "sources": [],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "이 질문에 맞는 내용은 아직 배우지 못했어요. 인터넷 연결 문제는 아니에요.",
+    "아직 배운 내용이 없는 질문이라, 추측으로 답하지 않도록 AI 설명은 생략했어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": {
+    "keywords": [],
+    "proposed": [
+     "랜덤틱 영향",
+     "농작물 자동 성장",
+     "플레이어 범위 제한"
+    ]
+   },
+   "timings": {
+    "graphMs": 0.00039999940781854093,
+    "rulesMs": 0.0041000021155923605,
+    "retrievalMs": 603.4350999980234,
+    "llmMs": 0.15580000035697594,
+    "backendTotalMs": 604.1956000008213
+   }
+  },
+  {
+   "id": "dc-229016",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=229016",
+   "posted": "2026-12-04",
+   "topic": "입문",
+   "stateNote": "제목: 마크 힐링 어캐 하는거임? 앱 서명 '- dc official App'은 뺌.",
+   "postVersion": "",
+   "case": "dc-229016",
+   "area": "입문",
+   "question": "밤만되면 개쌘 애들 튀나오고 광물 캐려고해도 나오고 마크 힐링겜 아님??",
+   "mode": "basic",
+   "outcome": "failed(unavailable)",
+   "client_timeout_65s": false,
+   "seconds": 0.9,
+   "answer": "그 부분은 아직 제가 잘 몰라요. 아이템·몹·블록 이름을 넣어서 다시 물어봐 주세요.",
+   "sources": [],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "이 질문에 맞는 내용은 아직 배우지 못했어요. 인터넷 연결 문제는 아니에요.",
+    "아직 배운 내용이 없는 질문이라, 추측으로 답하지 않도록 AI 설명은 생략했어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": {
+    "keywords": [],
+    "proposed": [
+     "야생 늑대",
+     "광물 채굴",
+     "마크 힐링",
+     "야간 활동"
+    ]
+   },
+   "timings": {
+    "graphMs": 0.0004999965312890708,
+    "rulesMs": 0.0034000004234258085,
+    "retrievalMs": 715.1573000010103,
+    "llmMs": 0.10610000026645139,
+    "backendTotalMs": 715.7244999980321
+   }
+  },
+  {
+   "id": "dc-228669",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=228669",
+   "posted": "2026-11-29",
+   "topic": "구조물",
+   "stateNote": "본문만으로는 대상('구리던전')이 없어 제목을 앞에 붙임. 구리던전은 시련의 회당을 부르는 커뮤니티 말.",
+   "postVersion": "",
+   "case": "dc-228669",
+   "area": "구조물",
+   "question": "구리던전 비밀방 질문 비밀방 존재하나요?존재한다면 어떻게 찾아야하나요",
+   "mode": "basic",
+   "outcome": "failed(unavailable)",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "Java 1.21.10 게임 제작법에서 구리 주괴를 재료로 쓰는 것: 구리 도구(곡괭이·도끼·삽·괭이·검)와 구리 갑옷(투구·흉갑·레깅스·부츠), 피뢰침, 망원경, 솔, 구리 블록, 구리 상자, 구리 문·다락문·창살·사슬, 구리 조각, 갑옷 장식 재료. 구리 도구·갑옷은 1.21.9에 추가되었어요. 구리 광석은 돌 곡괭이 이상으로 캘 수 있고 구운 구리 원석이 구리 주괴가 돼요. 구리 블록은 시간이 지나면 산화되며 밀랍으로 막을 수 있어요.",
+   "sources": [
+    "game_copper_ingot_uses"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI 설명이 확인 검사를 통과하지 못해서, 확인된 내용으로만 안내했어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.0005000001692678779,
+    "rulesMs": 0.0036999990697950125,
+    "retrievalMs": 59.94920000011916,
+    "llmMs": 0.22149999858811498,
+    "backendTotalMs": 60.51839999781805
+   }
+  },
+  {
+   "id": "dc-228581",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=228581",
+   "posted": "2026-11-29",
+   "topic": "조작",
+   "stateNote": "",
+   "postVersion": "",
+   "case": "dc-228581",
+   "area": "조작",
+   "question": "스페이스바 두 번으로 날기 하고 높이 조정하려면 왼쪽 시프트 눌러서 하는게 아니었나요? 오랜만에 하려고 접속했는데 왼쪽 시프트를 누르면 웅크리기 되면서 바닥으로 떨어지네요…",
+   "mode": "basic",
+   "outcome": "failed(unavailable)",
+   "client_timeout_65s": false,
+   "seconds": 0.6,
+   "answer": "그 부분은 아직 제가 잘 몰라요. 아이템·몹·블록 이름을 넣어서 다시 물어봐 주세요.",
+   "sources": [],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "이 질문에 맞는 내용은 아직 배우지 못했어요. 인터넷 연결 문제는 아니에요.",
+    "아직 배운 내용이 없는 질문이라, 추측으로 답하지 않도록 AI 설명은 생략했어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": {
+    "keywords": [],
+    "proposed": [
+     "날기",
+     "날기 조정",
+     "시프트",
+     "날기 제어"
+    ]
+   },
+   "timings": {
+    "graphMs": 0.00039999940781854093,
+    "rulesMs": 0.0031000017770566046,
+    "retrievalMs": 464.4135999988066,
+    "llmMs": 0.12960000094608404,
+    "backendTotalMs": 465.0818000009167
+   }
+  },
+  {
+   "id": "dc-228429",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=228429",
+   "posted": "2026-11-27",
+   "topic": "네더",
+   "stateNote": "제목: 지옥에서 침대 왜 터지는거임",
+   "postVersion": "",
+   "case": "dc-228429",
+   "area": "네더",
+   "question": "지옥은 밤낮 개념이 없어서 잠을 잘 수가 없다면 그냥 못자게 해두면 되는데 왜 폭탄처럼 터짐설마 지옥에서 편하게 쉰다는거 자체가 허용되지 않는다는 건가",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 0.9,
+   "answer": "하루는 20분(24,000틱)이고 낮이 약 10분, 해 질 녘과 밤, 새벽이 이어져요. 밤에는 하늘 밝기가 낮아져 지상에도 적대 몹이 생성돼요. 침대에서 자면 밤이나 뇌우를 건너뛰고 스폰 지점이 설정돼요. 주변에 적대 몹이 있으면 잘 수 없어요.",
+   "sources": [
+    "wiki_daylight_cycle",
+    "wiki_nether_preparation"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "하루는 20분(24,000틱)이고 낮이 약 10분, 해 질 녘과 밤, 새벽이 이어진다.",
+      "source": "wiki_daylight_cycle",
+      "pick": "k1-1"
+     },
+     {
+      "sentence": "밤에는 하늘 밝기가 낮아져 지상에도 적대 몹이 생성된다.",
+      "source": "wiki_daylight_cycle",
+      "pick": "k1-2"
+     },
+     {
+      "sentence": "침대에서 자면 밤이나 뇌우를 건너뛰고 스폰 지점이 설정된다.",
+      "source": "wiki_daylight_cycle",
+      "pick": "k1-3"
+     },
+     {
+      "sentence": "주변에 적대 몹이 있으면 잘 수 없다.",
+      "source": "wiki_daylight_cycle",
+      "pick": "k1-4"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00039999940781854093,
+    "rulesMs": 0.0030000010156072676,
+    "retrievalMs": 52.172299998346716,
+    "llmMs": 636.6981999999552,
+    "backendTotalMs": 689.3903000018327
+   }
+  },
+  {
+   "id": "dc-228199",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=228199",
+   "posted": "2026-11-24",
+   "topic": "구조물",
+   "stateNote": "제목: 자갈캐는데 쨍그랑소리 머지?",
+   "postVersion": "",
+   "case": "dc-228199",
+   "area": "구조물",
+   "question": "그 바다 폐허인디 물꼬기잇는곳 말고 좀비지키고잇는 쪼끄만거상자찾으려고 자갈캐는데 가끔 쨍그랑소리나네근데이거 구조물하나당 상자하나 무조건임? 아니면 업을수도잇나",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 0.6,
+   "answer": "상자를 부수면 상자가 나올 수 있어요. 항상 나오는 건 아니에요.",
+   "sources": [
+    "game_loot_candidates_blocks_chest_0",
+    "game_loot_candidates_blocks_gravel_0",
+    "game_loot_candidates_entities_zombie_0"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "상자를 부수면 상자가 나올 수 있어요. 항상 나오는 건 아니에요.",
+      "source": "game_loot_candidates_blocks_chest_0",
+      "pick": "k1-1"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00039999940781854093,
+    "rulesMs": 0.0031000017770566046,
+    "retrievalMs": 233.52729999896837,
+    "llmMs": 319.20650000029127,
+    "backendTotalMs": 553.3240000004298
+   }
+  },
+  {
+   "id": "dc-227766",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=227766",
+   "posted": "2026-11-18",
+   "topic": "조작",
+   "stateNote": "",
+   "postVersion": "",
+   "case": "dc-227766",
+   "area": "조작",
+   "question": "마크게임중에 바탕화면가면 게임 메뉴 나오는거 일시정지 비슷한거 이거 못끔?",
+   "mode": "basic",
+   "outcome": "failed(unavailable)",
+   "client_timeout_65s": false,
+   "seconds": 0.9,
+   "answer": "그 부분은 아직 제가 잘 몰라요. 아이템·몹·블록 이름을 넣어서 다시 물어봐 주세요.",
+   "sources": [],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "이 질문에 맞는 내용은 아직 배우지 못했어요. 인터넷 연결 문제는 아니에요.",
+    "아직 배운 내용이 없는 질문이라, 추측으로 답하지 않도록 AI 설명은 생략했어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": {
+    "keywords": [],
+    "proposed": [
+     "게임 중단",
+     "메뉴 호출 중지",
+     "바탕화면 호출 중지"
+    ]
+   },
+   "timings": {
+    "graphMs": 0.00039999940781854093,
+    "rulesMs": 0.0035000011848751456,
+    "retrievalMs": 766.694699999789,
+    "llmMs": 0.11919999815290794,
+    "backendTotalMs": 767.9977000007057
+   }
+  },
+  {
+   "id": "dc-226797",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=226797",
+   "posted": "2026-11-10",
+   "topic": "몹 스폰",
+   "stateNote": "제목: 몬스터 팜 질문. 영상은 보지 않음(지시어 그대로).",
+   "postVersion": "",
+   "case": "dc-226797",
+   "area": "몹 스폰",
+   "question": "이분 영상 보고 만들었는데 잠수 어디서 타야 할까요? 몬스터가 안 나오네요",
+   "mode": "basic",
+   "outcome": "failed(unavailable)",
+   "client_timeout_65s": false,
+   "seconds": 0.9,
+   "answer": "그 부분은 아직 제가 잘 몰라요. 아이템·몹·블록 이름을 넣어서 다시 물어봐 주세요.",
+   "sources": [],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "이 질문에 맞는 내용은 아직 배우지 못했어요. 인터넷 연결 문제는 아니에요.",
+    "아직 배운 내용이 없는 질문이라, 추측으로 답하지 않도록 AI 설명은 생략했어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": {
+    "keywords": [],
+    "proposed": [
+     "잠수",
+     "잠수장",
+     "물속 이동",
+     "수중 이동"
+    ]
+   },
+   "timings": {
+    "graphMs": 0.00039999940781854093,
+    "rulesMs": 0.004099998477613553,
+    "retrievalMs": 694.8870000014722,
+    "llmMs": 0.08049999814829789,
+    "backendTotalMs": 695.7134000003862
+   }
+  },
+  {
+   "id": "dc-224037",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=224037",
+   "posted": "2026-10-12",
+   "topic": "몹 스폰",
+   "stateNote": "제목: 마린이 질문드립니다 형님들 몹타워 지으려는데..",
+   "postVersion": "",
+   "case": "dc-224037",
+   "area": "몹 스폰",
+   "question": "바다위에 집이랑 주민팜이랑 철공장 지어놨는데 이제 몹타워 만드려고 하는데 철공장이랑 몇청크 혹은 몇블럭이상에 만들면될까요",
+   "mode": "engineering",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 0.2,
+   "answer": "그 질문에 딱 맞는 내용은 아직 제가 잘 몰라요. 아이템·몹·블록 이름을 넣어서 조금 더 구체적으로 물어봐 주세요.",
+   "sources": [
+    "engineering_hopper_transfer"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "주변에서 장치를 찾지 못해 일반 원리만 설명했어요. 실제 회로나 장치 상태는 진단하지 않았어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": null,
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.014299999747890979,
+    "rulesMs": 0.010799998563015833,
+    "retrievalMs": 4.649599999538623,
+    "llmMs": 199.57499999873107,
+    "backendTotalMs": 204.31229999667266
+   }
+  },
+  {
+   "id": "dc-222704",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=222704",
+   "posted": "2026-10-01",
+   "topic": "주민·마을",
+   "stateNote": "본문이 제목에 이어지는 말이라 제목을 앞에 붙임.",
+   "postVersion": "",
+   "case": "dc-222704",
+   "area": "주민·마을",
+   "question": "아니 마크 주민 거래 왜이럼... 이새키 팬적도 없는데 왜 막대기 거래가격만 존나 비싸진거임...",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 0.9,
+   "answer": "주민은 직업 블록에 따라 직업을 얻고 에메랄드로 거래해요. 한 번도 거래하지 않은 주민은 직업 블록을 바꿔 거래 목록을 다시 정할 수 있어요. 직업 블록: 퇴비통=농부, 독서대=사서, 용광로=갑옷 대장장이, 훈연기=도살업자, 지도 제작대=지도 제작자, 양조기=성직자, 통=어부, 화살 제작대=화살 제작자, 가마솥=가죽 세공인, 석재 절단기=석공, 베틀=양치기, 대장장이 작업대=도구 대장장이, 숫돌=무기 대장장이. 한 번이라도 거래한 주민은 직업이 고정돼요.",
+   "sources": [
+    "wiki_trading_basics",
+    "wiki_villager_restock",
+    "wiki_villager_use"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "주민은 직업 블록에 따라 직업을 얻고 에메랄드로 거래한다.",
+      "source": "wiki_trading_basics",
+      "pick": "k1-1"
+     },
+     {
+      "sentence": "한 번도 거래하지 않은 주민은 직업 블록을 바꿔 거래 목록을 다시 정할 수 있다.",
+      "source": "wiki_trading_basics",
+      "pick": "k1-3"
+     },
+     {
+      "sentence": "직업 블록: 퇴비통=농부, 독서대=사서, 용광로=갑옷 대장장이, 훈연기=도살업자, 지도 제작대=지도 제작자, 양조기=성직자, 통=어부, 화살 제작대=화살 제작자, 가마솥=가죽 세공인, 석재 절단기=석공, 베틀=양치기, 대장장이 작업대=도구 대장장이, 숫돌=무기 대장장이.",
+      "source": "wiki_villager_use",
+      "pick": "k3-1"
+     },
+     {
+      "sentence": "한 번이라도 거래한 주민은 직업이 고정된다.",
+      "source": "wiki_villager_use",
+      "pick": "k3-3"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0034000004234258085,
+    "retrievalMs": 86.94589999868185,
+    "llmMs": 612.6775000011548,
+    "backendTotalMs": 700.3187000009348
+   }
+  },
+  {
+   "id": "dc-222461",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=222461",
+   "posted": "2026-09-29",
+   "topic": "주민·마을",
+   "stateNote": "제목: 뉴비인데요 혹시 주민교배?그거 왜 안될까요",
+   "postVersion": "",
+   "case": "dc-222461",
+   "area": "주민·마을",
+   "question": "음식도 넉넉히줬고 하트뜨는거랑 침대도 설치해놨는데 교배해도 안낳아요왜그런건가요?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 0.8,
+   "answer": "오버월드에서 침대는 밤이나 뇌우 때 잘 수 있고 리스폰 지점도 정해요. 침대 머리 기준 가로 8칸, 세로 5칸 안에 몬스터가 있으면 '지금은 쉴 수 없어요. 근처에 몬스터가 있습니다'가 뜨고 잘 수 없어요. 그 몬스터를 처치하거나 멀어질 때까지 기다리거나, 침대 주변을 벽으로 막고 밝혀서 몬스터가 다가오지 못하게 해요.",
+   "sources": [
+    "wiki_overworld_bed"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "오버월드에서 침대는 밤이나 뇌우 때 잘 수 있고 리스폰 지점도 정한다.",
+      "source": "wiki_overworld_bed",
+      "pick": "k1-1"
+     },
+     {
+      "sentence": "침대 머리 기준 가로 8칸, 세로 5칸 안에 몬스터가 있으면 '지금은 쉴 수 없습니다.",
+      "source": "wiki_overworld_bed",
+      "pick": "k1-2"
+     },
+     {
+      "sentence": "근처에 몬스터가 있습니다'가 뜨고 잘 수 없다.",
+      "source": "wiki_overworld_bed",
+      "pick": "k1-3"
+     },
+     {
+      "sentence": "그 몬스터를 처치하거나 멀어질 때까지 기다리거나, 침대 주변을 벽으로 막고 밝혀서 몬스터가 다가오지 못하게 한다.",
+      "source": "wiki_overworld_bed",
+      "pick": "k1-4"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.00039999940781854093,
+    "rulesMs": 0.0030999981390777975,
+    "retrievalMs": 42.537700002867496,
+    "llmMs": 661.9160000009288,
+    "backendTotalMs": 704.8666999980924
+   }
+  },
+  {
+   "id": "dc-221638",
+   "url": "https://gall.dcinside.com/board/view/?id=minecraft&no=221638",
+   "posted": "2026-09-22",
+   "topic": "몹 스폰",
+   "stateNote": "제목: 몬스터팜 질문드립니다. 앱 서명만 뺌.",
+   "postVersion": "",
+   "case": "dc-221638",
+   "area": "몹 스폰",
+   "question": "첫번째 사진은 밝기 강제로 올린 사진이고, 원본은 완전히 암막 상태입니다.  두번째 사진에 보이는것처럼 주변에 딱히 방해될만한 요소는 없습니다. 1층 몬스터 생성 좌표는 y218이고, 대기하는곳 좌표는 y192라서 생성 자체에는 아무 문제 없는거같은데 몇시간째 몬스터 한마리가 안나옵니다.  이거 어떻게 고칠수 있을까요?",
+   "mode": "basic",
+   "outcome": "generated",
+   "client_timeout_65s": false,
+   "seconds": 1.9,
+   "answer": "몬스터에는 몹 수 제한(기본 70)이 있어 어두운 동굴이 많으면 몹 농장 효율이 떨어져요. 즉 횃불 빛이 1이라도 닿으면 대부분의 적대 몹이 생기지 않아요. 오버월드 적대 몹은 블록 밝기가 0인 곳에서 생기므로 바닥에 밝기 0인 칸이 없게 광원을 배치해요.",
+   "sources": [
+    "wiki_mob_spawning",
+    "basic_torch",
+    "wiki_light_level"
+   ],
+   "limitations": [
+    "질문하신 순간의 모습만 보고 답했어요.",
+    "AI가 쓴 설명이라 틀린 부분이 있을 수 있어요."
+   ],
+   "reasoning": null,
+   "answerChecks": {
+    "removedSentences": [],
+    "citations": [
+     {
+      "sentence": "몬스터에는 몹 수 제한(기본 70)이 있어 어두운 동굴이 많으면 몹 농장 효율이 떨어진다.",
+      "source": "wiki_mob_spawning",
+      "pick": "k1-4"
+     },
+     {
+      "sentence": "즉 횃불 빛이 1이라도 닿으면 대부분의 적대 몹이 생기지 않는다.",
+      "source": "wiki_mob_spawning",
+      "pick": "k1-1"
+     },
+     {
+      "sentence": "오버월드 적대 몹은 블록 밝기가 0인 곳에서 생기므로 바닥에 밝기 0인 칸이 없게 광원을 배치한다.",
+      "source": "wiki_light_level",
+      "pick": "k3-4"
+     }
+    ]
+   },
+   "queryRewrite": null,
+   "timings": {
+    "graphMs": 0.000300002284348011,
+    "rulesMs": 0.0031999989005271345,
+    "retrievalMs": 24.138500000844942,
+    "llmMs": 1751.1049999993702,
+    "backendTotalMs": 1775.9105000004638
+   }
+  }
+ ]
+}

@@ -1,0 +1,109 @@
+{
+  "recoveredFilesVerified": 63,
+  "communityAIGrades": {
+    "8b": {
+      "Claude 예비 판정: 엉뚱": 12,
+      "Claude 예비 판정: 부분": 21,
+      "Claude 예비 판정: 맞음": 10,
+      "Claude 예비 판정: 모름": 17,
+      "Claude 예비 판정: 틀림": 1
+    },
+    "4b-norule": {
+      "Claude 예비 판정: 엉뚱": 22,
+      "Claude 예비 판정: 부분": 18,
+      "Claude 예비 판정: 맞음": 12,
+      "Claude 예비 판정: 모름": 8,
+      "Claude 예비 판정: 틀림": 1
+    },
+    "ft4b": {
+      "Claude 예비 판정: 엉뚱": 17,
+      "Claude 예비 판정: 부분": 17,
+      "Claude 예비 판정: 맞음": 9,
+      "Claude 예비 판정: 모름": 17,
+      "Claude 예비 판정: 틀림": 1
+    },
+    "ft4bv4": {
+      "Claude 예비 판정: 엉뚱": 15,
+      "Claude 예비 판정: 부분": 18,
+      "Claude 예비 판정: 모름": 17,
+      "Claude 예비 판정: 맞음": 10,
+      "Claude 예비 판정: 틀림": 1
+    },
+    "Q3_K_M": {
+      "Claude 예비 판정: 엉뚱": 18,
+      "Claude 예비 판정: 부분": 20,
+      "Claude 예비 판정: 맞음": 10,
+      "Claude 예비 판정: 모름": 12,
+      "Claude 예비 판정: 틀림": 1
+    }
+  },
+  "regressionRecount": {
+    "live-4b-norule.json": {
+      "recordedCases": 158,
+      "fixedScoredCases": 128,
+      "excludedWithoutRubric": 30,
+      "grades": {
+        "correct": 109,
+        "wrong": 12,
+        "partial": 4,
+        "no_answer": 3
+      }
+    },
+    "live-4b.json": {
+      "recordedCases": 158,
+      "fixedScoredCases": 128,
+      "excludedWithoutRubric": 30,
+      "grades": {
+        "correct": 93,
+        "partial": 13,
+        "wrong": 20,
+        "no_answer": 2
+      }
+    },
+    "live-8b-q3.json": {
+      "recordedCases": 158,
+      "fixedScoredCases": 128,
+      "excludedWithoutRubric": 30,
+      "grades": {
+        "correct": 115,
+        "partial": 5,
+        "wrong": 7,
+        "no_answer": 1
+      }
+    },
+    "live-8b.json": {
+      "recordedCases": 158,
+      "fixedScoredCases": 128,
+      "excludedWithoutRubric": 30,
+      "grades": {
+        "correct": 111,
+        "partial": 5,
+        "wrong": 10,
+        "no_answer": 2
+      }
+    },
+    "live-ft4b.json": {
+      "recordedCases": 158,
+      "fixedScoredCases": 128,
+      "excludedWithoutRubric": 30,
+      "grades": {
+        "correct": 103,
+        "wrong": 15,
+        "partial": 9,
+        "no_answer": 1
+      }
+    },
+    "live-ft4bv4.json": {
+      "recordedCases": 158,
+      "fixedScoredCases": 128,
+      "excludedWithoutRubric": 30,
+      "grades": {
+        "correct": 109,
+        "wrong": 11,
+        "partial": 6,
+        "no_answer": 2
+      }
+    }
+  },
+  "modelInferencePerformed": false
+}
